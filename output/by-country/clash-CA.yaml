@@ -1,0 +1,35 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇨🇦 加拿大 (Canada) 01
+  server: 149.248.55.175
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 758a3b08-dbf2-4ab6-9f32-92cceafe6d6d
+  tls: true
+  servername: e6pk0ecg.easyiran.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: e6pk0ecg.easyiran.org
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇨🇦 加拿大 (Canada) 01
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇦 加拿大 (Canada) 01
+rules:
+- MATCH,PROXIES
