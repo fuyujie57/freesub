@@ -180,9 +180,9 @@ PROBE_RETRY_TIMEOUT    = 4       # 活性重试超时 (秒) — 死节点快速�
 PORT_KNOCK_TIMEOUT     = 2.5     # 端口预检超时
 IP_ECHO_TIMEOUT        = 6.0     # 出口 IP 检测超时
 SPEED_TEST_BYTES       = 2_500_000   # 2.5MB 下载测速
-SPEED_TEST_BUDGET      = 15.0        # 测速时间预算 (秒) — 放宽到 15s, 让 200KB/s 节点能下完 2.5MB 并被准确计速
-SPEED_MIN_BYTES_PER_S  = 200_000     # ★ 用户硬门槛: 吞吐 < 200KB/s 一律淘汰 (家宽同样适用, 不留宽松档)
-SPEED_MIN_NORMAL_BYTES_PER_S = 200_000  # ★ 统一 200KB/s 门槛: 普通/家宽一视同仁
+SPEED_TEST_BUDGET      = 6.0         # 测速时间预算 (秒) — A方案: 只判"能否传数据", 速度不作为筛选依据
+SPEED_MIN_BYTES_PER_S  = 10_000      # ★ 断流兜底线: 仅淘汰 <10KB/s 假活节点 (不按美国网速卡节点)
+SPEED_MIN_NORMAL_BYTES_PER_S = 10_000  # ★ A方案: GitHub 只保活+安全; 快慢交给本地 Clash Verge 自动选择实测
 MAX_TEST_NODES         = 5000        # ★ 用户指定: 每轮实测上限 5000 (配合 90min 超时); 0=不限量全测
                                      #   随机抽样本轮实测 (每轮不同, 多轮累积覆盖全部), 设 0 = 不限量全测
 # ★ 插队策略: 上轮高速节点下轮优先进测活名单 (仍要重新测, 不是免测放行)
@@ -1594,7 +1594,7 @@ def test_single_node(item, keep_alive_check=True):
                 continue
         # 全部端点都失败 (下载0字节) → 视为断流 (活性已过但无法承载数据流)
 
-        # 断流判定: 达不到 200KB/s 硬门槛 → 淘汰 (用户要求: 低于 200KB/s 一律不要)
+        # 断流判定 (A方案): 只淘汰 <10KB/s 的假活/断流节点; 速度快慢交给本地软件实测
         is_stalled = speed_bps < SPEED_MIN_BYTES_PER_S
 
         result = {
@@ -2352,13 +2352,14 @@ def classify_and_export(test_results: list):
     safe_nodes = [n for n in safe_nodes if not n["is_stalled"]]
     print(f"[*] MITM 劫持高风险节点已剔除: {mitm_dropped}")
 
-    # ★ 统一硬门槛 200KB/s: 普通/家宽一视同仁, 全部达标才入库
+    # ★ A方案: 不按 GitHub(美国)网速卡节点 — 只保留"能传数据"的活节点
+    #   速度快慢由用户本地 Clash Verge 自动选择组实时实测决定, 与出口环境一致
     before_speed_filter = len(safe_nodes)
     safe_nodes = [
         n for n in safe_nodes
         if n["speed_bps"] >= SPEED_MIN_NORMAL_BYTES_PER_S
     ]
-    print(f"[*] 统一硬门槛 200KB/s: 剔除 {before_speed_filter - len(safe_nodes)} 个未达标节点")
+    print(f"[*] 保活过滤 (仅淘汰 <10KB/s 断流节点): 剔除 {before_speed_filter - len(safe_nodes)} 个")
 
     # ── Scamalytics 风控评分 (免费 HTML, 逐个; 只查家宽候选 + 抽样普通节点) ──
     # 家宽候选: 全查 (宁缺毋滥); 普通节点: 每 IP 查一次 (通常 <= 出口 IP 数)
@@ -2786,7 +2787,7 @@ export default {{
 
 ## 🛠️ 项目使用说明
 1. **自动更新机制**：GitHub Actions 每 3 小时全自动运行并刷新上述全部订阅与数据（一天 8 次）。
-2. **测活标准**：节点必须通过 ① 端口预检 ② sing-box 实际隧道 3 个 generate_204 探测 ③ 真实出口 IP 穿透获取 ④ Cloudflare 2.5MB 限时下载 (统一硬门槛 ≥ 200KB/s, 家宽同样适用, 15 秒预算) ⑤ TLS 证书校验非 MITM, 方可入库。每轮取速度前十及香港/新加坡 ≥5M 节点进入下轮优先测活名单。
+2. **测活标准**：节点必须通过 ① 端口预检 ② sing-box 实际隧道 3 个 generate_204 探测 ③ 真实出口 IP 穿透获取 ④ Cloudflare 2.5MB 限时下载 (仅淘汰 <10KB/s 断流节点, 6 秒预算) ⑤ TLS 证书校验非 MITM, 方可入库。GitHub 只保活+安全, 速度快慢由订阅方的 Clash Verge 在本地"自动选择"组实时实测挑选。
 3. **多客户端兼容**：Clash / v2rayN / sing-box 全格式订阅。
 """
     with open(os.path.join(BASEDIR, "README.md"), "w", encoding="utf-8") as f:
