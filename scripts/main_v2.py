@@ -24,6 +24,7 @@ import os
 import re
 import io
 import sys
+import glob
 import json
 import time
 import uuid
@@ -53,7 +54,6 @@ except ImportError as e:
 # ══════════════════════════════════════════════════════════════════
 
 SOURCE_URLS = [
-    "https://wild-cloud-9893.heleimail.workers.dev",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TW.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-US.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-SG.txt",
@@ -67,7 +67,6 @@ SOURCE_URLS = [
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-FR.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-GB.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-MY.txt",
-    "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-RO.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-PL.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-AU.txt",
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-SE.txt",
@@ -79,10 +78,8 @@ SOURCE_URLS = [
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt",
     "https://raw.githubusercontent.com/WLget/V2Ray_configs_64/refs/heads/master/ConfigSub_list.txt",
     "https://raw.githubusercontent.com/kooker/FreeSubsCheck/refs/heads/main/base64.txt",
-    "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_base64_Sub.txt",
     "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub1.txt",
     "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt",
-    "https://open.heleimail.workers.dev/",
     "https://www.ermao.net/sub/v2ray/ermao.net",
     "https://node.freeclashnode.com/uploads/2026/09/0-20260912.txt",
     "https://www.xrayvip.com/free.txt",
@@ -102,7 +99,6 @@ SOURCE_URLS = [
     "https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/mixed_iran.txt",
     "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/v2ray",
     # ===== 用户自有订阅源（5 条）=====
-    "https://xmxosfepggzm.503403.xyz",
     "https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/clash.yaml",
     "https://raw.githubusercontent.com/go4sharing/sub/main/sub.yaml",
     "https://raw.githubusercontent.com/hello-world-1989/cn-news/main/clash-free.yaml",
@@ -124,23 +120,17 @@ SOURCE_URLS = [
     "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml",
     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-KR.yaml",
     "https://raw.githubusercontent.com/su9566890-max/residential-pool/main/residential.txt",
-    "https://raw.githubusercontent.com/free-nodes/clashfree/main/README.md",
+    "https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml",
     "https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml",
-    "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-TW.yaml",
     "https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
     "https://raw.githubusercontent.com/ts-sf/fly/main/addition/clash_7",
     "https://raw.githubusercontent.com/ts-sf/fly/main/clash",
     # ===== 子代理从 GitHub 新挖 44 源 (与现有池去重后并入, 2026-12-07) =====
     "https://cdn.jsdelivr.net/gh/hamzawih0/zorVPN/ZorVPN.yaml",
-    "https://cdn.jsdelivr.net/gh/longyang1233/free-nodes-sub@main/clash.yaml",
     "https://cdn.jsdelivr.net/gh/vxiaov/free_proxies@main/clash/clash.provider.yaml",
     "https://cdn.jsdelivr.net/gh/xiaoji235/airport-free/clash/clashnodecc.txt",
-    "https://cdn.jsdelivr.net/gh/xiaoji235/airport-free/clash/v2rayshare.txt",
     "https://cdn.jsdelivr.net/gh/xiaoji235/airport-free/v2ray.txt",
     "https://cdn.jsdelivr.net/gh/xiaoji235/airport-free/v2ray/clashnodecc.txt",
-    "https://cdn.jsdelivr.net/gh/yuluo688/clash-hot-countries@master/clash-hot-countries.yaml",
-    "https://cdn.jsdelivr.net/gh/yuluo688/clash-hot-countries@master/clash-hot-countries-en.yaml",
-    "https://cdn.jsdelivr.net/gh/yuluo688/clash-hot-countries@master/clash-hot-countries-zh.yaml",
     "https://raw.githubusercontent.com/freenodess/freenodess/refs/heads/main/output/clash.yaml",
     "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml",
     "https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/trojan/443.txt",
@@ -148,7 +138,6 @@ SOURCE_URLS = [
     "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt",
     "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt",
     "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/verified.txt",
-    "https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub.yaml",
     "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/all.txt",
     "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/best.txt",
     "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/hysteria2.txt",
@@ -163,16 +152,12 @@ SOURCE_URLS = [
     "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-engine/allxray.txt",
     "https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-15.txt",
     "https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-21.txt",
-    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1225clash.yml",
-    "https://raw.githubusercontent.com/SnapdragonLee/SystemProxy/master/dist/clash_config.yaml",
     "https://raw.githubusercontent.com/SnapdragonLee/SystemProxy/master/dist/clash_config_extra.yaml",
     "https://raw.githubusercontent.com/SnapdragonLee/SystemProxy/master/dist/clash_config_extra_US.yaml",
     "https://raw.githubusercontent.com/thealiiakbarii-ai/VCC/main/configs/vless.txt",
     "https://raw.githubusercontent.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/main/combine/clash.config.yaml",
     "https://raw.githubusercontent.com/vxiaov/free_proxies/main/clash/clash.provider.yaml",
     "https://raw.githubusercontent.com/xifan001-lab/clash-sub/main/clash.yaml",
-    "https://raw.githubusercontent.com/yuluo688/clash-hot-countries/master/clash-hot-countries-en.yaml",
-    "https://raw.githubusercontent.com/yuluo688/clash-hot-countries/master/clash-hot-countries-zh.yaml",
     "https://raw.githubusercontent.com/zhangdunlong/free-v2ray-nodes/main/unique_nodes.txt",
     "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
 ]
@@ -196,9 +181,15 @@ PORT_KNOCK_TIMEOUT     = 2.5     # 端口预检超时
 IP_ECHO_TIMEOUT        = 6.0     # 出口 IP 检测超时
 SPEED_TEST_BYTES       = 2_500_000   # 2.5MB 下载测速
 SPEED_TEST_BUDGET      = 15.0        # 测速时间预算 (秒) — 放宽到 15s, 让 200KB/s 节点能下完 2.5MB 并被准确计速
-SPEED_MIN_BYTES_PER_S  = 200_000     # ★ 用户指定: 吞吐 < 200KB/s 直接淘汰 (2.5MB/200KB/s≈12.5s, 15s 预算留余量)
-MAX_TEST_NODES         = 2000        # ★ 每轮限量保护: 116 源全抓可达数万节点, 全测会超 50min 并烧光 GitHub 额度.
+SPEED_MIN_BYTES_PER_S  = 150_000     # ★ 绝对底线: 吞吐 < 150KB/s 直接淘汰 (家宽候选可低至150KB/s)
+SPEED_MIN_NORMAL_BYTES_PER_S = 200_000  # ★ 普通(机房/CDN)节点门槛: 仍需 ≥ 200KB/s; 家宽候选享受 150KB/s 宽松档
+MAX_TEST_NODES         = 5000        # ★ 用户指定: 每轮实测上限 5000 (配合 90min 超时); 0=不限量全测
                                      #   随机抽样本轮实测 (每轮不同, 多轮累积覆盖全部), 设 0 = 不限量全测
+# ★ 插队策略: 上轮高速节点下轮优先进测活名单 (仍要重新测, 不是免测放行)
+PRIORITY_TOP_N         = 10          # 每轮速度前十节点进入插队名单
+PRIORITY_HK_SG_MIN_BPS = 5_000_000   # 香港/SG 速度 ≥5M 的节点也进插队名单 (用户常用这两个地区)
+PRIORITY_MAX_SHARE     = 0.5         # 插队节点最多占本轮名额的一半, 给新节点留机会 (滚雪球但不变质)
+PRIORITY_FILE          = os.path.join(OUTPUT_DIR, "priority_nodes.json")  # 历史成绩对照表 (存仓库, 随提交更新)
 IP_ECHO_URLS = [                    # 经代理获取出口 IP (多路冗余)
     "https://api.ip.sb/geoip",                         # JSON: country_code/asn/isp
     "https://ipinfo.io/json",                          # JSON: country/org
@@ -1295,6 +1286,57 @@ def knock_port(server: str, port: int, protocol_type: str) -> bool:
         return False
 
 
+def _node_identity(server: str, port, proto: str) -> str:
+    """节点身份指纹: 上游更新后只要 server+port+proto 没变就能对上历史成绩"""
+    return f"{(server or '').lower().strip()}|{port}|{proto}"
+
+
+def load_priority_map() -> dict:
+    """读取上轮保存的 {身份指纹: 速度bps} 对照表; 文件不存在/损坏返回空"""
+    path = os.path.join(BASEDIR, PRIORITY_FILE)
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+        if isinstance(data, dict):
+            print(f"[+] 插队名单已载入: {len(data)} 条历史高速记录")
+            return data
+    except FileNotFoundError:
+        pass
+    except Exception as e:
+        print(f"[!] 插队名单读取失败(忽略): {e}")
+    return {}
+
+
+def save_priority_map(test_results: list):
+    """本轮结束后, 取速度前十 + 香港/SG ≥5M, 存成身份指纹对照表"""
+    # 只保留真活且非断流的
+    ok = [r for r in test_results if r.get("alive") and not r.get("is_stalled")]
+    ranked = sorted(ok, key=lambda r: -(r.get("speed_bps") or 0))
+
+    chosen = {}  # identity -> bps
+    # a) 速度前十
+    for r in ranked[:PRIORITY_TOP_N]:
+        ident = _node_identity(r.get("server"), r.get("port"), r.get("proto"))
+        if ident.strip("|"):
+            chosen[ident] = r.get("speed_bps") or 0
+    # b) 香港/SG ≥5M
+    for r in ranked:
+        cc = (r.get("exit_country_online") or r.get("country") or "").upper()
+        if cc in ("HK", "SG", "HONG KONG", "SINGAPORE") and (r.get("speed_bps") or 0) >= PRIORITY_HK_SG_MIN_BPS:
+            ident = _node_identity(r.get("server"), r.get("port"), r.get("proto"))
+            if ident.strip("|"):
+                chosen[ident] = r.get("speed_bps") or 0
+
+    path = os.path.join(BASEDIR, PRIORITY_FILE)
+    try:
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(chosen, f, ensure_ascii=False, indent=2)
+        print(f"[+] 插队名单已保存: {len(chosen)} 条 (前十 {min(PRIORITY_TOP_N,len(ranked))} + 港SG≥5M), 供下轮优先测")
+    except Exception as e:
+        print(f"[!] 插队名单保存失败(不影响本轮): {e}")
+
+
 def prefilter_candidates(candidates: list) -> list:
     """端口预检: 通过者优先, 未通过者降级保留 (防止本地网络/GFW 视角误杀;
     真正生死由阶段B sing-box 全流程测活裁决 — Actions 海外视角)"""
@@ -2310,6 +2352,16 @@ def classify_and_export(test_results: list):
     safe_nodes = [n for n in safe_nodes if not n["is_stalled"]]
     print(f"[*] MITM 劫持高风险节点已剔除: {mitm_dropped}")
 
+    # ★ 分层测速门槛: 普通(机房/CDN)节点仍需 ≥200KB/s; 家宽候选享受 150KB/s 宽松档
+    #    (测速阶段已用 150KB/s 绝对底线淘汰, 这里补一刀把 150~200 档的非家宽剔除)
+    before_speed_filter = len(safe_nodes)
+    safe_nodes = [
+        n for n in safe_nodes
+        if n["speed_bps"] >= SPEED_MIN_NORMAL_BYTES_PER_S
+        or n["net_type"] in ("residential", "mobile")
+    ]
+    print(f"[*] 分层门槛: 普通节点<200KB/s 剔除 {before_speed_filter - len(safe_nodes)} 个 (家宽保留150KB/s档)")
+
     # ── Scamalytics 风控评分 (免费 HTML, 逐个; 只查家宽候选 + 抽样普通节点) ──
     # 家宽候选: 全查 (宁缺毋滥); 普通节点: 每 IP 查一次 (通常 <= 出口 IP 数)
     scam_candidates = set()
@@ -2706,8 +2758,8 @@ export default {{
 ---
 
 ## 🛠️ 项目使用说明
-1. **自动更新机制**：GitHub Actions 每 6 小时全自动运行并刷新上述全部订阅与数据。
-2. **测活标准**：节点必须通过 ① 端口预检 ② sing-box 实际隧道 3 个 generate_204 探测 ③ 真实出口 IP 穿透获取 ④ Cloudflare 2.5MB 限时下载 (吞吐 ≥ 200KB/s, 15 秒预算) ⑤ TLS 证书校验非 MITM, 方可入库。
+1. **自动更新机制**：GitHub Actions 每 3 小时全自动运行并刷新上述全部订阅与数据（一天 8 次）。
+2. **测活标准**：节点必须通过 ① 端口预检 ② sing-box 实际隧道 3 个 generate_204 探测 ③ 真实出口 IP 穿透获取 ④ Cloudflare 2.5MB 限时下载 (普通节点 ≥ 200KB/s、家宽候选 ≥ 150KB/s, 15 秒预算) ⑤ TLS 证书校验非 MITM, 方可入库。每轮取速度前十及香港/新加坡 ≥5M 节点进入下轮优先测活名单。
 3. **多客户端兼容**：Clash / v2rayN / sing-box 全格式订阅。
 """
     with open(os.path.join(BASEDIR, "README.md"), "w", encoding="utf-8") as f:
@@ -2795,13 +2847,26 @@ def main():
     # 3. 端口预检
     candidates = prefilter_candidates(candidates)
 
-    # 3.5 ★ 每轮限量保护: 随机抽样, 防 116 源海量节点测爆 GitHub 50min 超时
-    #     (每轮 random.shuffle 用系统熵, 样本不同 → 多轮累积覆盖全部节点)
+    # 3.5 ★ 每轮限量保护: 插队节点优先 + 随机抽样, 防海量节点测爆 GitHub 90min 超时
+    #     插队节点(上轮前十/港SG≥5M)优先进入, 但最多占一半名额; 其余随机抽 (多轮累积覆盖全部)
     if MAX_TEST_NODES and len(candidates) > MAX_TEST_NODES:
-        print(f"[*] 限量保护: 预检后 {len(candidates)} 个 > 上限 {MAX_TEST_NODES}, 随机抽样本轮实测")
         import random as _rnd
-        _rnd.shuffle(candidates)
-        candidates = candidates[:MAX_TEST_NODES]
+        priority_map = load_priority_map()
+        priority_hit, rest = [], []
+        for item in candidates:
+            _u, _ob, _s, _p, _pr = item
+            if _node_identity(_s, _p, _pr) in priority_map:
+                priority_hit.append(item)
+            else:
+                rest.append(item)
+        _rnd.shuffle(rest)
+        max_priority = int(MAX_TEST_NODES * PRIORITY_MAX_SHARE)
+        if len(priority_hit) > max_priority:
+            _rnd.shuffle(priority_hit)
+            priority_hit = priority_hit[:max_priority]
+        picked = priority_hit + rest[:MAX_TEST_NODES - len(priority_hit)]
+        print(f"[*] 限量保护: 预检后 {len(candidates)} 个 > 上限 {MAX_TEST_NODES} | 插队命中 {len(priority_map)} 条, 本轮插队 {len(priority_hit)} 个 + 随机补 {len(picked)-len(priority_hit)} 个")
+        candidates = picked
 
     # 4. 真实测活 (只测去重后的代表节点)
     test_results = run_liveness_test(candidates)
@@ -2846,6 +2911,9 @@ def main():
         return
     total, res = export_all(unique_nodes, residential, non_residential)
     update_readme(total, res)
+
+    # ★ 保存插队名单供下轮优先测
+    save_priority_map(test_results)
 
     # ★ CDN 缓存刷新: jsdelivr 边缘节点缓存滞后导致 "CDN 订阅比 RAW 少节点"
     #    (实测 TW CDN=2 vs RAW=4, purge 后立即一致) — CI 每次跑完主动刷新
