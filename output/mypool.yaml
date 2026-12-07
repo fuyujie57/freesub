@@ -1,0 +1,287 @@
+proxies:
+    - alterId: "0"
+      cipher: auto
+      name: "\U0001F1EF\U0001F1F5JP_1|320KB/s|YT-JP|GPT⁺-JP|NF-JP|freesub-alive"
+      network: tcp
+      port: "443"
+      server: 116.206.92.180
+      skip-cert-verify: false
+      sub_tag: freesub-alive
+      tls: false
+      type: vmess
+      udp: true
+      uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+      xudp: true
+    - alpn:
+        - h2
+        - http/1.1
+      client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1EB\U0001F1EEFI_1|265KB/s|freesub-alive"
+      network: tcp
+      port: "443"
+      server: 37.48.253.188
+      servername: knrkqomrwmgogjuzpp.fcloudservices.site
+      sub_tag: freesub-alive
+      tls: true
+      type: vless
+      udp: true
+      uuid: 00000000-0000-0001-0000-000000000000
+      xudp: true
+    - alpn:
+        - ""
+      alterId: "0"
+      cipher: auto
+      name: "\U0001F1EC\U0001F1E7GB_1|279KB/s|YT-RU|GPT⁺-GB|NF-GB|freesub-alive"
+      network: ws
+      port: "443"
+      server: uk01a.anyco.vip
+      servername: uk01a.anyco.vip
+      skip-cert-verify: false
+      sub_tag: freesub-alive
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+      ws-opts:
+        headers:
+            Host: www.bing.com
+        path: /ccLS/fsldse_192.m3u8
+      xudp: true
+    - cipher: 2022-blake3-chacha20-poly1305
+      name: "\U0001F1E9\U0001F1EADE_1|200KB/s|YT-US|GPT⁺-DE|NF-HU|freesub-alive"
+      password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+      port: "443"
+      server: 47.254.149.88
+      sub_tag: freesub-alive
+      type: ss
+      udp: true
+    - cipher: 2022-blake3-chacha20-poly1305
+      name: "\U0001F1E9\U0001F1EADE_2|387KB/s|YT-US|GPT⁺-DE|NF-PL|freesub-alive"
+      password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+      port: "443"
+      server: 47.254.149.216
+      sub_tag: freesub-alive
+      type: ss
+      udp: true
+    - alterId: "0"
+      cipher: auto
+      name: "\U0001F1FA\U0001F1F8US_1|263KB/s|YT-US|GPT⁺-US|NF-MX|freesub-alive"
+      network: tcp
+      port: "443"
+      server: 172.236.252.162
+      skip-cert-verify: false
+      sub_tag: freesub-alive
+      tls: false
+      type: vmess
+      udp: true
+      uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+      xudp: true
+    - cipher: aes-256-gcm
+      name: "\U0001F1EE\U0001F1F9IT_1|205KB/s|YT-CN|GPT⁺-IT|NF-IT|freesub-alive"
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: "19999"
+      server: 202.50.253.36
+      sub_tag: freesub-alive
+      type: ss
+      udp: true
+    - cipher: 2022-blake3-chacha20-poly1305
+      name: "\U0001F1E9\U0001F1EADE_3|217KB/s|YT-US|GPT⁺-DE|NF-HU|residential"
+      password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+      port: "443"
+      server: 89.127.3.124
+      sub_tag: residential
+      type: ss
+      udp: true
+    - fingerprint: ""
+      name: "\U0001F1EB\U0001F1F7FR_1|546KB/s|YT-US|GPT⁺-FR|NF-FR|lemonnova"
+      password: dongtaiwang.com
+      port: "23550"
+      server: ip5.934618.xyz
+      skip-cert-verify: false
+      sni: ip5.934618.xyz
+      sub_tag: lemonnova
+      type: anytls
+      udp: true
+      username: dongtaiwang.com
+    - client-fingerprint: firefox
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EB\U0001F1F7FR_2|285KB/s|YT-RU|GPT⁺-FR|NF-IT|lemonnova"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+        short-id: ""
+      server: nl-ams-ovh-01.kolhoz.fuck-rkn.xyz
+      servername: crops-video.download
+      sub_tag: lemonnova
+      tls: true
+      type: vless
+      udp: true
+      uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+      xudp: true
+    - client-fingerprint: firefox
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EB\U0001F1F7FR_3|419KB/s|YT-RU|GPT⁺-FR|NF-IT|lemonnova"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+        short-id: ""
+      server: nl-ams-ovh-02.kolhoz.fuck-rkn.xyz
+      servername: crops-video.download
+      sub_tag: lemonnova
+      tls: true
+      type: vless
+      udp: true
+      uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+      xudp: true
+    - cipher: aes-256-cfb
+      name: "\U0001F1F2\U0001F1FEMY_1|234KB/s|YT-MY|GPT⁺-MY|NF-MY|lemonnova"
+      password: amazonskr05
+      port: "443"
+      server: 47.250.37.244
+      sub_tag: lemonnova
+      type: ss
+      udp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1F8\U0001F1EASE_1|320KB/s|YT-RU|GPT⁺-SE|NF-SE|lemonnova"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+        short-id: 1c3e8241a8743df9
+      server: 94.185.83.38
+      servername: brointelengence.com
+      sub_tag: lemonnova
+      tls: true
+      type: vless
+      udp: true
+      uuid: c1e03378-a52a-0002-898a-1edd57c26ed5
+      xudp: true
+    - fingerprint: ""
+      name: "\U0001F1F9\U0001F1FCTW_1|322KB/s|YT-TW|GPT⁺-TW|NF-TW|lemonnova"
+      password: 2902c46c8493
+      port: "443"
+      server: er8u54dh.df6h451rh.xin
+      skip-cert-verify: true
+      sni: px.ads.linkedin.com
+      sub_tag: lemonnova
+      type: anytls
+      udp: true
+      username: 2902c46c8493
+    - fingerprint: ""
+      name: "\U0001F1FA\U0001F1F8US_2|325KB/s|YT-US|GPT⁺-US|NF-US|lemonnova"
+      password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+      port: "443"
+      server: us010.fjolskylduoryggisverndar.com
+      skip-cert-verify: true
+      sni: us010.fjolskylduoryggisverndar.com
+      sub_tag: lemonnova
+      type: anytls
+      udp: true
+      username: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+    - fingerprint: ""
+      name: "\U0001F1E9\U0001F1EADE_4|268KB/s|GPT⁺-DE|NF-US|github-free"
+      password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+      port: "443"
+      server: de004.fjolskylduoryggisverndar.com
+      skip-cert-verify: false
+      sni: de004.fjolskylduoryggisverndar.com
+      sub_tag: github-free
+      type: anytls
+      udp: true
+      username: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+    - client-fingerprint: firefox
+      grpc-opts:
+        grpc-service-name: fd7b2ebfdde7
+      name: "\U0001F1EA\U0001F1F8ES_1|300KB/s|YT-RU|GPT⁺-ES|NF-US|github-free"
+      network: grpc
+      port: "443"
+      reality-opts:
+        public-key: oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU
+        short-id: a682bd9b1dc20feb
+      server: 035677g.es2.hopnode.icu
+      servername: 035677g.es2.hopnode.icu
+      sub_tag: github-free
+      tls: true
+      type: vless
+      udp: true
+      uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+      xudp: true
+    - name: "\U0001F1EB\U0001F1EEFI_2|502KB/s|best58"
+      password: 521d594f-404e-0001-be80-370811572b9f
+      port: 443
+      server: 176.114.83.152
+      skip-cert-verify: true
+      sni: jtchadonbqilwqtxuk.fcloudservices.site
+      sub_tag: best58
+      type: hysteria2
+      udp: true
+    - client-fingerprint: firefox
+      grpc-opts:
+        grpc-service-name: 61545b06ab79
+      name: "\U0001F1EB\U0001F1EEFI_3|207KB/s|YT-GB|GPT⁺-FI|NF-FI|best58"
+      network: grpc
+      port: 443
+      reality-opts:
+        public-key: TGOmiUnget78dwEpYneFUHdGj99FAyPK4HRnD_Pern4
+        short-id: 18dbafd9c9c8a645
+      server: 1d26beg.fi20.nodegate.club
+      servername: 1d26beg.fi20.nodegate.club
+      sub_tag: best58
+      tls: true
+      type: vless
+      udp: true
+      uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+    - name: "\U0001F1F3\U0001F1F1NL_1|325KB/s|YT-NL|GPT⁺-NL|NF-NL|best58"
+      password: None
+      port: 9002
+      server: 84.17.47.123
+      skip-cert-verify: true
+      sub_tag: best58
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_2|326KB/s|YT-NL|GPT⁺-NL|NF-NL|best58"
+      password: None
+      port: 9002
+      server: 84.17.47.125
+      skip-cert-verify: true
+      sni: 84.17.47.125
+      sub_tag: best58
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_3|303KB/s|YT-NL|GPT⁺-NL|NF-NL|best58"
+      password: "null"
+      port: "9002"
+      server: 84.17.47.124
+      skip-cert-verify: true
+      sub_tag: best58
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_4|326KB/s|YT-NL|GPT⁺-NL|NF-NL|best58"
+      password: None
+      port: "9002"
+      server: 84.17.47.149
+      skip-cert-verify: true
+      sub_tag: best58
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_5|305KB/s|YT-NL|GPT⁺-NL|NF-NL|best58"
+      password: None
+      port: "9002"
+      server: 84.17.47.148
+      skip-cert-verify: true
+      sub_tag: best58
+      tls: true
+      type: http
+      username: ""
