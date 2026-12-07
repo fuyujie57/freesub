@@ -2576,6 +2576,24 @@ def export_all(unique_nodes, residential, non_residential):
 
 def export_clash_yaml(clash_proxies, filepath):
     names = [p["name"] for p in clash_proxies]
+    # ── 分流规则：国内直连、国外代理 ─────────────────────────────
+    # 局域网/保留地址/国内域名/国内IP 全部直连，其余流量才走代理。
+    # 写进导出函数，GitHub Actions 每次自动更新生成的订阅自带分流。
+    direct_rules = [
+        "DOMAIN-SUFFIX,local,DIRECT",
+        "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve",
+        "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve",
+        "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve",
+        "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve",
+        "IP-CIDR,100.64.0.0/10,DIRECT,no-resolve",
+        "IP-CIDR,169.254.0.0/16,DIRECT,no-resolve",
+        "IP-CIDR6,::1/128,DIRECT,no-resolve",
+        "IP-CIDR6,fc00::/7,DIRECT,no-resolve",
+        "IP-CIDR6,fe80::/10,DIRECT,no-resolve",
+        "GEOIP,LAN,DIRECT,no-resolve",
+        "GEOSITE,cn,DIRECT",
+        "GEOIP,CN,DIRECT,no-resolve",
+    ]
     config = {
         "port": 7890,
         "socks-port": 7891,
@@ -2584,11 +2602,11 @@ def export_clash_yaml(clash_proxies, filepath):
         "log-level": "info",
         "proxies": clash_proxies,
         "proxy-groups": [
-            {"name": "PROXIES", "type": "select", "proxies": ["AUTO"] + names},
+            {"name": "PROXIES", "type": "select", "proxies": ["AUTO", "DIRECT"] + names},
             {"name": "AUTO", "type": "url-test", "url": "https://www.gstatic.com/generate_204",
              "interval": 300, "proxies": names},
         ],
-        "rules": ["MATCH,PROXIES"],
+        "rules": direct_rules + ["MATCH,PROXIES"],
     }
     with open(filepath, "w", encoding="utf-8") as f:
         yaml.dump(config, f, allow_unicode=True, sort_keys=False, default_flow_style=False)
