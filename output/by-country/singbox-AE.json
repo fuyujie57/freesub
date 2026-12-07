@@ -4,16 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 01",
-      "server": "138.199.55.230",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 01",
+      "server": "uae.unixzone.us",
+      "server_port": 22573,
+      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "uae.unixzone.us"
+        }
       }
     },
     {
@@ -21,14 +21,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇪 瑞典 (Sweden) 01"
+        "🇦🇪 阿联酋 (UAE) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇪 瑞典 (Sweden) 01"
+        "🇦🇪 阿联酋 (UAE) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

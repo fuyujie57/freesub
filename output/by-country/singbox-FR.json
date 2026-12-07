@@ -6,6 +6,48 @@
     {
       "type": "vless",
       "tag": "🇫🇷 法国 (France) 01",
+      "server": "62.210.91.2",
+      "server_port": 23576,
+      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fuck.rkn",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+          "short_id": "01"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 02",
+      "server": "fr3.starmy.store",
+      "server_port": 443,
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fr3.starmy.store",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0",
+          "short_id": "ee91aef543760cea"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 03",
       "server": "37.235.217.177",
       "server_port": 443,
       "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
@@ -29,14 +71,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇷 法国 (France) 01"
+        "🇫🇷 法国 (France) 01",
+        "🇫🇷 法国 (France) 02",
+        "🇫🇷 法国 (France) 03"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇷 法国 (France) 01"
+        "🇫🇷 法国 (France) 01",
+        "🇫🇷 法国 (France) 02",
+        "🇫🇷 法国 (France) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

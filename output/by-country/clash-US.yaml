@@ -5,28 +5,41 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01
-  server: 15.204.247.244
+  server: 108.181.9.202
   port: 443
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
+  cipher: chacha20-ietf-poly1305
+  password: G5p6ww4o67HB
 - name: 🇺🇸 美国 (United States) 02
-  server: 38.91.100.39
-  port: 19999
+  server: 38.145.220.193
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  servername: www.cloudflare.com
+  client-fingerprint: random
 - name: 🇺🇸 美国 (United States) 03
-  server: 185.215.132.18
+  server: 38.121.43.225
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇸 美国 (United States) 04
-  server: 172.111.36.253
+  server: 38.22.17.129
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 美国 (United States) 05
+  server: 38.128.66.249
   port: 1270
   udp: true
   type: vmess
@@ -36,56 +49,96 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇺🇸 美国 (United States) 05
-  server: 104.164.82.74
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
 - name: 🇺🇸 美国 (United States) 06
-  server: 104.164.82.74
-  port: 443
+  server: 38.128.66.241
+  port: 1270
   udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇺🇸 美国 (United States) 07
-  server: 104.164.82.74
+  server: 198.247.70.193
+  port: 33556
+  udp: true
+  type: tuic
+  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
+  password: alvin9999.com
+  sni: quick2.634570.xyz
+  skip-cert-verify: false
+  congestion-controller: bbr
+  udp-relay-mode: native
+  alpn:
+  - h3
+- name: 🇺🇸 美国 (United States) 08
+  server: usanode.velox-network.org
   port: 443
   udp: true
   type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
+    public-key: 3XDozLVIfNqaBb7viWiGxeraYaD7N0ejmmOpjPIV100
+    short-id: a1ab5a56bcca12
+  servername: usanode.velox-network.org
   client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 08
-  server: 43.110.53.59
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
 - name: 🇺🇸 美国 (United States) 09
-  server: 166.88.186.70
+  server: 196.198.111.229
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: false
+- name: 🇺🇸 美国 (United States) 10
+  server: 162.35.101.177
   port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: KGFBLxiBDjaCnq22ZXgQzF
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
+    short-id: ba2a3dce62b99092
+  servername: 04535dt.us8.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 11
+  server: 188.114.99.137
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🇺🇸 美国 (United States) 12
+  server: 172.67.146.30
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  tls: true
+  servername: 3.66-02.kdns.fr
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /75ORQgNr6jZIslIsSj
+    headers:
+      Host: 3.66-02.kdns.fr
 proxy-groups:
 - name: PROXIES
   type: select
@@ -100,6 +153,9 @@ proxy-groups:
   - 🇺🇸 美国 (United States) 07
   - 🇺🇸 美国 (United States) 08
   - 🇺🇸 美国 (United States) 09
+  - 🇺🇸 美国 (United States) 10
+  - 🇺🇸 美国 (United States) 11
+  - 🇺🇸 美国 (United States) 12
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -114,5 +170,8 @@ proxy-groups:
   - 🇺🇸 美国 (United States) 07
   - 🇺🇸 美国 (United States) 08
   - 🇺🇸 美国 (United States) 09
+  - 🇺🇸 美国 (United States) 10
+  - 🇺🇸 美国 (United States) 11
+  - 🇺🇸 美国 (United States) 12
 rules:
 - MATCH,PROXIES

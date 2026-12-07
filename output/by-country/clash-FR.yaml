@@ -5,6 +5,32 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01
+  server: 62.210.91.2
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 02
+  server: fr3.starmy.store
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+  servername: fr3.starmy.store
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 03
   server: 37.235.217.177
   port: 443
   udp: true
@@ -22,11 +48,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇫🇷 法国 (France) 01
+  - 🇫🇷 法国 (France) 02
+  - 🇫🇷 法国 (France) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇫🇷 法国 (France) 01
+  - 🇫🇷 法国 (France) 02
+  - 🇫🇷 法国 (France) 03
 rules:
 - MATCH,PROXIES

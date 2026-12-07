@@ -5,20 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇦 加拿大 (Canada) 01
-  server: 149.248.55.175
-  port: 8443
+  server: 103.106.229.177
+  port: 21002
   udp: true
   type: vless
-  uuid: 758a3b08-dbf2-4ab6-9f32-92cceafe6d6d
+  uuid: 67952583-8572-42e1-943d-0602794f885b
   tls: true
-  servername: e6pk0ecg.easyiran.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: e6pk0ecg.easyiran.org
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: d9a6b52e98121db2
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

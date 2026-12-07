@@ -4,25 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇺 俄罗斯 (Russia) 01
-  server: 176.114.83.152
-  port: 443
+- name: 🇮🇱 以色列 (Israel) 01
+  server: 129.159.156.109
+  port: 50160
   udp: true
   type: hysteria2
-  password: 521d594f-404e-0001-be80-370811572b9f
-  sni: jtchadonbqilwqtxuk.fcloudservices.site
+  password: f25f19f29ce3fb53a35bf1b35b452a43
+  sni: www.bing.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇺 俄罗斯 (Russia) 01
+  - 🇮🇱 以色列 (Israel) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇺 俄罗斯 (Russia) 01
+  - 🇮🇱 以色列 (Israel) 01
 rules:
 - MATCH,PROXIES

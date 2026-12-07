@@ -4,30 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "🇷🇺 俄罗斯 (Russia) 01",
-      "server": "176.114.83.152",
-      "server_port": 443,
-      "password": "521d594f-404e-0001-be80-370811572b9f",
-      "tls": {
-        "enabled": true,
-        "server_name": "jtchadonbqilwqtxuk.fcloudservices.site",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 (Italy) 01",
+      "server": "202.50.253.36",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01"
+        "🇮🇹 意大利 (Italy) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01"
+        "🇮🇹 意大利 (Italy) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,25 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01
-  server: 8.211.57.14
-  port: 443
+  server: 201.79.86.171
+  port: 157
   udp: true
   type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: chacha20-ietf-poly1305
+  password: DMOtVNe6RODF8kRMNmzCrw
 - name: 🇩🇪 德国 (Germany) 02
-  server: 72.56.243.30
-  port: 25566
+  server: vlesse.fsonwon.tech
+  port: 443
   udp: true
-  type: vless
-  uuid: ab1cd3b1-db08-4088-9a1a-c4de97a62789
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: 43dcff53849b81e6
-  servername: kookas.fi
-  client-fingerprint: safari
+  servername: vlesse.fsonwon.tech
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vmess
+    headers:
+      Host: vlesse.fsonwon.tech
 - name: 🇩🇪 德国 (Germany) 03
   server: 47.245.174.186
   port: 443
@@ -32,16 +35,12 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - name: 🇩🇪 德国 (Germany) 04
-  server: 104.16.0.1
-  port: 2052
+  server: 8.211.56.132
+  port: 443
   udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 proxy-groups:
 - name: PROXIES
   type: select

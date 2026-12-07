@@ -6,23 +6,20 @@
     {
       "type": "vless",
       "tag": "🇨🇦 加拿大 (Canada) 01",
-      "server": "149.248.55.175",
-      "server_port": 8443,
-      "uuid": "758a3b08-dbf2-4ab6-9f32-92cceafe6d6d",
+      "server": "103.106.229.177",
+      "server_port": 21002,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
       "tls": {
         "enabled": true,
-        "server_name": "e6pk0ecg.easyiran.org",
-        "insecure": false,
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "e6pk0ecg.easyiran.org"
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+          "short_id": "d9a6b52e98121db2"
         }
       }
     },
