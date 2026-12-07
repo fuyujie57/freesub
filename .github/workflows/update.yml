@@ -2,8 +2,9 @@ name: Update Subscriptions
 
 on:
   schedule:
-    # 每 3 小时自动刷新（一天 8 次）—— 公开仓库 Actions 免费，不扣额度
-    - cron: '0 */3 * * *'
+    # 每 6 小时自动刷新（一天 4 次，省 GitHub Actions 免费额度）
+    # 之前是每 3 小时（一天 8 次），实测吃掉约八成免费时长，改为 6 小时更省
+    - cron: '0 */6 * * *'
   workflow_dispatch: # 支持手动点击运行
 
 jobs:
@@ -28,7 +29,7 @@ jobs:
         run: |
           pip install -r scripts/requirements.txt
 
-      - name: Run Real-Prober and Classifier (sing-box v1.14 全协议)
+      - name: Run Real-Prober and Classifier (sing-box 内核 · 测活/媒体/测速流水线)
         run: |
           python scripts/main_v2.py
         env:
