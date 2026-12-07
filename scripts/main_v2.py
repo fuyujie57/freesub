@@ -181,8 +181,8 @@ PORT_KNOCK_TIMEOUT     = 2.5     # 端口预检超时
 IP_ECHO_TIMEOUT        = 6.0     # 出口 IP 检测超时
 SPEED_TEST_BYTES       = 2_500_000   # 2.5MB 下载测速
 SPEED_TEST_BUDGET      = 15.0        # 测速时间预算 (秒) — 放宽到 15s, 让 200KB/s 节点能下完 2.5MB 并被准确计速
-SPEED_MIN_BYTES_PER_S  = 150_000     # ★ 绝对底线: 吞吐 < 150KB/s 直接淘汰 (家宽候选可低至150KB/s)
-SPEED_MIN_NORMAL_BYTES_PER_S = 200_000  # ★ 普通(机房/CDN)节点门槛: 仍需 ≥ 200KB/s; 家宽候选享受 150KB/s 宽松档
+SPEED_MIN_BYTES_PER_S  = 200_000     # ★ 用户硬门槛: 吞吐 < 200KB/s 一律淘汰 (家宽同样适用, 不留宽松档)
+SPEED_MIN_NORMAL_BYTES_PER_S = 200_000  # ★ 统一 200KB/s 门槛: 普通/家宽一视同仁
 MAX_TEST_NODES         = 5000        # ★ 用户指定: 每轮实测上限 5000 (配合 90min 超时); 0=不限量全测
                                      #   随机抽样本轮实测 (每轮不同, 多轮累积覆盖全部), 设 0 = 不限量全测
 # ★ 插队策略: 上轮高速节点下轮优先进测活名单 (仍要重新测, 不是免测放行)
@@ -1594,7 +1594,7 @@ def test_single_node(item, keep_alive_check=True):
                 continue
         # 全部端点都失败 (下载0字节) → 视为断流 (活性已过但无法承载数据流)
 
-        # 断流判定: 连 70KB/s 都达不到 → 断流/极慢, 真实不可用
+        # 断流判定: 达不到 200KB/s 硬门槛 → 淘汰 (用户要求: 低于 200KB/s 一律不要)
         is_stalled = speed_bps < SPEED_MIN_BYTES_PER_S
 
         result = {
@@ -2352,15 +2352,13 @@ def classify_and_export(test_results: list):
     safe_nodes = [n for n in safe_nodes if not n["is_stalled"]]
     print(f"[*] MITM 劫持高风险节点已剔除: {mitm_dropped}")
 
-    # ★ 分层测速门槛: 普通(机房/CDN)节点仍需 ≥200KB/s; 家宽候选享受 150KB/s 宽松档
-    #    (测速阶段已用 150KB/s 绝对底线淘汰, 这里补一刀把 150~200 档的非家宽剔除)
+    # ★ 统一硬门槛 200KB/s: 普通/家宽一视同仁, 全部达标才入库
     before_speed_filter = len(safe_nodes)
     safe_nodes = [
         n for n in safe_nodes
         if n["speed_bps"] >= SPEED_MIN_NORMAL_BYTES_PER_S
-        or n["net_type"] in ("residential", "mobile")
     ]
-    print(f"[*] 分层门槛: 普通节点<200KB/s 剔除 {before_speed_filter - len(safe_nodes)} 个 (家宽保留150KB/s档)")
+    print(f"[*] 统一硬门槛 200KB/s: 剔除 {before_speed_filter - len(safe_nodes)} 个未达标节点")
 
     # ── Scamalytics 风控评分 (免费 HTML, 逐个; 只查家宽候选 + 抽样普通节点) ──
     # 家宽候选: 全查 (宁缺毋滥); 普通节点: 每 IP 查一次 (通常 <= 出口 IP 数)
@@ -2530,6 +2528,17 @@ def export_all(unique_nodes, residential, non_residential):
         f.write(base64.b64encode("\n".join(all_links).encode()).decode())
     export_clash_yaml(all_proxies, os.path.join(OUTPUT_DIR, "clash.yaml"))
     export_singbox_json(all_sb, os.path.join(OUTPUT_DIR, "singbox.json"))
+
+    # 1.5) ★ 用户订阅链接指向的 verified.* 三件套 — 每轮自动更新写回
+    #      (此前 verified.* 是手工静态快照, 永远停在 11 个节点; 接进流水线后订阅即"活")
+    #      verified.txt   = base64 (v2rayNG / v2rayN / Shadowrocket 通用订阅)
+    #      verified.yaml  = Clash / Clash Party / Mihomo Party 订阅
+    #      verified-uri.txt = 纯 URI 列表 (手动导入 / 排障)
+    with open(os.path.join(OUTPUT_DIR, "verified.txt"), "w", encoding="utf-8") as f:
+        f.write(base64.b64encode("\n".join(all_links).encode()).decode())
+    with open(os.path.join(OUTPUT_DIR, "verified-uri.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(all_links) + ("\n" if all_links else ""))
+    export_clash_yaml(all_proxies, os.path.join(OUTPUT_DIR, "verified.yaml"))
 
     # 2) 家宽总订阅
     res_links, res_proxies, res_sb = build_group(residential, force_res=True)
@@ -2777,7 +2786,7 @@ export default {{
 
 ## 🛠️ 项目使用说明
 1. **自动更新机制**：GitHub Actions 每 3 小时全自动运行并刷新上述全部订阅与数据（一天 8 次）。
-2. **测活标准**：节点必须通过 ① 端口预检 ② sing-box 实际隧道 3 个 generate_204 探测 ③ 真实出口 IP 穿透获取 ④ Cloudflare 2.5MB 限时下载 (普通节点 ≥ 200KB/s、家宽候选 ≥ 150KB/s, 15 秒预算) ⑤ TLS 证书校验非 MITM, 方可入库。每轮取速度前十及香港/新加坡 ≥5M 节点进入下轮优先测活名单。
+2. **测活标准**：节点必须通过 ① 端口预检 ② sing-box 实际隧道 3 个 generate_204 探测 ③ 真实出口 IP 穿透获取 ④ Cloudflare 2.5MB 限时下载 (统一硬门槛 ≥ 200KB/s, 家宽同样适用, 15 秒预算) ⑤ TLS 证书校验非 MITM, 方可入库。每轮取速度前十及香港/新加坡 ≥5M 节点进入下轮优先测活名单。
 3. **多客户端兼容**：Clash / v2rayN / sing-box 全格式订阅。
 """
     with open(os.path.join(BASEDIR, "README.md"), "w", encoding="utf-8") as f:
