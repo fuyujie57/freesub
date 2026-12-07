@@ -1,0 +1,57 @@
+port: 7890
+socks-port: 7891
+allow-lan: false
+mode: rule
+log-level: error
+external-controller: 127.0.0.1:9099
+proxies:
+  - {"name": "德国978频道：@jichangdl | 430KB/s", "type": "vless", "server": "212.17.225.65", "port": 443, "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", "udp": true, "tls": true, "servername": "ger10.starmy.store", "client-fingerprint": "firefox", "skip-cert-verify": true, "reality-opts": {"public-key": "KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw", "short-id": "7a0120ca0e48b68d"}, "flow": "xtls-rprx-vision"}
+  - {"name": "🇩🇪DE_10|659KB/s | 357KB/s", "type": "ss", "server": "47.254.143.169", "port": 443, "cipher": "2022-blake3-chacha20-poly1305", "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=", "udp": true}
+  - {"name": "瑞典561频道：@jichangdl | 335KB/s", "type": "vless", "server": "94.185.83.38", "port": 443, "uuid": "c1e03378-a52a-0002-898a-1edd57c26ed5", "udp": true, "tls": true, "servername": "brointelengence.com", "client-fingerprint": "chrome", "skip-cert-verify": true, "reality-opts": {"public-key": "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY", "short-id": "1c3e8241a8743df9"}, "flow": "xtls-rprx-vision"}
+  - {"name": "瑞典633频道：@jichangdl | 313KB/s", "type": "vless", "server": "94.185.83.38", "port": 443, "uuid": "73bd5b6b-bb81-0002-bc4e-726633ae8e6d", "udp": true, "tls": true, "servername": "key-master-saver.com", "client-fingerprint": "firefox", "skip-cert-verify": true, "reality-opts": {"public-key": "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY", "short-id": "1c3e8241a8743df9"}, "flow": "xtls-rprx-vision"}
+  - {"name": "芬兰895频道：@jichangdl | 297KB/s", "type": "vless", "server": "03e488t.es10.nodegate.club", "port": 443, "uuid": "3f726ef3-1385-4715-9ca8-f3513c687240", "udp": true, "tls": true, "servername": "03e488t.es10.nodegate.club", "client-fingerprint": "firefox", "skip-cert-verify": true, "reality-opts": {"public-key": "F-QRCTOgAul242ISSobCpwO8G6JGN0qeIdJdv60HIRo", "short-id": "bd35558b17a4930b"}, "flow": "xtls-rprx-vision"}
+  - {"name": "德国385频道：@jichangdl | 283KB/s", "type": "ss", "server": "47.254.183.65", "port": 443, "cipher": "2022-blake3-chacha20-poly1305", "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=", "udp": true}
+  - {"name": "德国518频道：@jichangdl | 277KB/s", "type": "ss", "server": "47.254.148.169", "port": 443, "cipher": "2022-blake3-chacha20-poly1305", "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=", "udp": true}
+  - {"name": "芬兰917频道：@jichangdl | 255KB/s", "type": "vless", "server": "164.5.225.105", "port": 443, "uuid": "3f726ef3-1385-4715-9ca8-f3513c687240", "udp": true, "tls": true, "servername": "03e488t.es10.nodegate.club", "client-fingerprint": "firefox", "skip-cert-verify": true, "reality-opts": {"public-key": "F-QRCTOgAul242ISSobCpwO8G6JGN0qeIdJdv60HIRo", "short-id": "bd35558b17a4930b"}, "flow": "xtls-rprx-vision"}
+  - {"name": "斯洛文尼亚304频道：@jichangdl | 242KB/s", "type": "vless", "server": "109.224.231.4", "port": 443, "uuid": "3e0d1767-7d1b-49ca-80b1-134926d6aaac", "udp": true, "tls": true, "servername": "wallweb-c24d-3e0d-2uwfg2.cranl.net", "client-fingerprint": "chrome", "skip-cert-verify": true, "network": "ws", "ws-opts": {"path": "/vless", "headers": {"Host": "wallweb-c24d-3e0d-2uwfg2.cranl.net"}}}
+  - {"name": "美国823频道：@jichangdl | 225KB/s", "type": "vless", "server": "3x.peanutblog.de5.net", "port": 2083, "uuid": "a81f80c6-b66a-475d-b7c2-bf6b959e8b91", "udp": true, "tls": true, "servername": "3x.peanutblog.de5.net", "client-fingerprint": "chrome", "skip-cert-verify": true, "network": "ws", "ws-opts": {"path": "/kjaiefjnamkc", "headers": {"Host": "3x.peanutblog.de5.net"}}}
+  - {"name": "美国960频道：@jichangdl | 214KB/s", "type": "vmess", "server": "204.12.225.226", "port": 443, "uuid": "ee716238-0808-4db5-a6be-145dab475114", "alterId": 0, "cipher": "auto", "udp": true, "skip-cert-verify": true, "tls": true, "servername": "avgobeat.org", "network": "ws", "ws-opts": {"path": "/linkvws", "headers": {"Host": "avgobeat.org"}}}
+proxy-groups:
+  - name: "🚀 自动选择"
+    type: url-test
+    proxies:
+      - "德国978频道：@jichangdl | 430KB/s"
+      - "🇩🇪DE_10|659KB/s | 357KB/s"
+      - "瑞典561频道：@jichangdl | 335KB/s"
+      - "瑞典633频道：@jichangdl | 313KB/s"
+      - "芬兰895频道：@jichangdl | 297KB/s"
+      - "德国385频道：@jichangdl | 283KB/s"
+      - "德国518频道：@jichangdl | 277KB/s"
+      - "芬兰917频道：@jichangdl | 255KB/s"
+      - "斯洛文尼亚304频道：@jichangdl | 242KB/s"
+      - "美国823频道：@jichangdl | 225KB/s"
+      - "美国960频道：@jichangdl | 214KB/s"
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+  - name: "🎯 手动选择"
+    type: select
+    proxies:
+      - "🚀 自动选择"
+      - "德国978频道：@jichangdl | 430KB/s"
+      - "🇩🇪DE_10|659KB/s | 357KB/s"
+      - "瑞典561频道：@jichangdl | 335KB/s"
+      - "瑞典633频道：@jichangdl | 313KB/s"
+      - "芬兰895频道：@jichangdl | 297KB/s"
+      - "德国385频道：@jichangdl | 283KB/s"
+      - "德国518频道：@jichangdl | 277KB/s"
+      - "芬兰917频道：@jichangdl | 255KB/s"
+      - "斯洛文尼亚304频道：@jichangdl | 242KB/s"
+      - "美国823频道：@jichangdl | 225KB/s"
+      - "美国960频道：@jichangdl | 214KB/s"
+rules:
+  - DOMAIN-SUFFIX,google.com,🎯 手动选择
+  - DOMAIN-SUFFIX,youtube.com,🎯 手动选择
+  - DOMAIN-SUFFIX,github.com,🎯 手动选择
+  - DOMAIN-SUFFIX,openai.com,🎯 手动选择
+  - GEOIP,CN,DIRECT
+  - MATCH,🎯 手动选择
