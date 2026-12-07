@@ -4,45 +4,41 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇸🇬 新加坡 (Singapore) 01",
-      "server": "149.88.106.72",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "server": "128.1.186.132",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 02",
+      "server": "144.172.85.49",
+      "server_port": 443,
+      "uuid": "3efb8794-e226-4e87-a3df-0eddf5f5b17d",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "www.detik.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "WIKmOcu_tNikVLZV7JEId9MpXr3bu94s38C_1pUbZz8",
+          "short_id": "c76239986946076a"
         }
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 02",
-      "server": "141.193.213.21",
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 (Singapore) 03",
+      "server": "13.214.208.169",
       "server_port": 8443,
-      "uuid": "bd67fcd2-ec34-40a6-aac6-67731f2d7011",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "matrix.phonicsindia.mobi",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "matrix.phonicsindia.mobi"
-        }
-      }
+      "method": "chacha20-ietf-poly1305",
+      "password": "7e68e32f-8015-4f37-9082-70e8b0b58043"
     },
     {
       "type": "selector",
@@ -50,7 +46,8 @@
       "outbounds": [
         "auto",
         "🇸🇬 新加坡 (Singapore) 01",
-        "🇸🇬 新加坡 (Singapore) 02"
+        "🇸🇬 新加坡 (Singapore) 02",
+        "🇸🇬 新加坡 (Singapore) 03"
       ]
     },
     {
@@ -58,7 +55,8 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇬 新加坡 (Singapore) 01",
-        "🇸🇬 新加坡 (Singapore) 02"
+        "🇸🇬 新加坡 (Singapore) 02",
+        "🇸🇬 新加坡 (Singapore) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

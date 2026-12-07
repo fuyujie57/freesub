@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01
-  server: 13.227.65.57
+  server: 13.227.65.33
   port: 80
   udp: true
   type: vless
@@ -20,6 +20,7 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
+  - DIRECT
   - 🇹🇭 泰国 (Thailand) 01
 - name: AUTO
   type: url-test
@@ -28,4 +29,17 @@ proxy-groups:
   proxies:
   - 🇹🇭 泰国 (Thailand) 01
 rules:
+- DOMAIN-SUFFIX,local,DIRECT
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+- IP-CIDR,169.254.0.0/16,DIRECT,no-resolve
+- IP-CIDR6,::1/128,DIRECT,no-resolve
+- IP-CIDR6,fc00::/7,DIRECT,no-resolve
+- IP-CIDR6,fe80::/10,DIRECT,no-resolve
+- GEOIP,LAN,DIRECT,no-resolve
+- GEOSITE,cn,DIRECT
+- GEOIP,CN,DIRECT,no-resolve
 - MATCH,PROXIES
