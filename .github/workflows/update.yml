@@ -2,14 +2,14 @@ name: Update Subscriptions
 
 on:
   schedule:
-    # 每 6 小时自动刷新（一天 4 次）—— 用户确认省 GitHub 额度
-    - cron: '0 */6 * * *'
+    # 每 3 小时自动刷新（一天 8 次）—— 公开仓库 Actions 免费，不扣额度
+    - cron: '0 */3 * * *'
   workflow_dispatch: # 支持手动点击运行
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 90
     permissions:
       contents: write
 
