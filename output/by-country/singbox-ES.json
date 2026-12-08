@@ -7,9 +7,9 @@
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 01",
       "server": "5.188.181.201",
-      "server_port": 9005,
+      "server_port": 9037,
       "method": "aes-256-cfb",
-      "password": "ZET59LF6DvCC8KVt"
+      "password": "TN2YqghxeFDKZfLU"
     },
     {
       "type": "selector",

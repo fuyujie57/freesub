@@ -4,52 +4,20 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01",
-      "server": "45.151.182.38",
-      "server_port": 32812,
-      "uuid": "e12d6313-f094-484d-9bb7-7d232cc2eea3",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.jetstoreapp.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E",
-          "short_id": "d43a51d6b0196f97"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "9d0812dacc59"
-      }
+      "server": "217.30.10.44",
+      "server_port": 9071,
+      "method": "aes-256-cfb",
+      "password": "mENfxTFQpRKKh4As"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 02",
-      "server": "94.126.224.101",
-      "server_port": 443,
-      "uuid": "04b54c19-2288-4ad7-bc94-a1c3add80ee9",
-      "tls": {
-        "enabled": true,
-        "server_name": "a9f04ag.pl17.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "e7gJpSzcK_DdqorunXMYGXNtd2YQ3ddUZXlJUmrLoTg",
-          "short_id": "c78487977dfc9f9b"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "b2b653b38333"
-      }
+      "server": "217.30.10.44",
+      "server_port": 9076,
+      "method": "aes-256-cfb",
+      "password": "S2zDyyPcmZN2h8EC"
     },
     {
       "type": "selector",

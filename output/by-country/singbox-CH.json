@@ -6,21 +6,20 @@
     {
       "type": "vless",
       "tag": "🇨🇭 瑞士 (Switzerland) 01",
-      "server": "23.166.88.229",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "153.56.229.45",
+      "server_port": 443,
+      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "db66aft.ch1.h1clayd.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY",
+          "short_id": "8e80a263986b5eac"
         }
       }
     },

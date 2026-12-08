@@ -5,48 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01
-  server: 128.254.186.113
+  server: 104.194.145.26
+  port: 35546
+  udp: true
+  type: vless
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+- name: 🇬🇧 英国 (United Kingdom) 02
+  server: 128.254.186.82
   port: 13337
   udp: true
   type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-  skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 02
-  server: gb002.fjolskylduoryggisverndar.com
-  port: 443
-  udp: true
-  type: anytls
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  sni: gb002.fjolskylduoryggisverndar.com
-  skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 03
-  server: lond-1.turbo-tunnel.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: afaa13a7-f578-4d29-9396-caf1cc7fe49b
-  tls: true
-  servername: lond-1.turbo-tunnel.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: assets0949de8b9829
-- name: 🇬🇧 英国 (United Kingdom) 04
-  server: 194.147.173.117
-  port: 443
-  udp: true
-  type: vless
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  tls: true
-  servername: uk1.connectsuite.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
+  sni: 127.0.0.1
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,8 +26,6 @@ proxy-groups:
   - DIRECT
   - 🇬🇧 英国 (United Kingdom) 01
   - 🇬🇧 英国 (United Kingdom) 02
-  - 🇬🇧 英国 (United Kingdom) 03
-  - 🇬🇧 英国 (United Kingdom) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,8 +33,6 @@ proxy-groups:
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01
   - 🇬🇧 英国 (United Kingdom) 02
-  - 🇬🇧 英国 (United Kingdom) 03
-  - 🇬🇧 英国 (United Kingdom) 04
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

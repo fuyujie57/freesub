@@ -4,18 +4,17 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇮 芬兰 (Finland) 01
-  server: fi-hel-1.opentun.net
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01
+  server: 185.224.210.89
   port: 443
   udp: true
   type: vless
-  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
-  flow: xtls-rprx-vision
+  uuid: 9f8eb995-e392-41e8-94c4-ba8d84c96030
   tls: true
   reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
+    public-key: UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg
+    short-id: '31'
+  servername: google.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -23,13 +22,13 @@ proxy-groups:
   proxies:
   - AUTO
   - DIRECT
-  - 🇫🇮 芬兰 (Finland) 01
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇮 芬兰 (Finland) 01
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

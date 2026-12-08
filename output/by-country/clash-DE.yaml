@@ -5,76 +5,83 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01
-  server: 185.176.204.18
+  server: 193.108.116.98
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 02
-  server: 159.195.207.238
-  port: 49313
-  udp: true
-  type: vless
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-- name: 🇩🇪 德国 (Germany) 03
-  server: 138.201.189.65
-  port: 1080
+  server: 54.216.85.209
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: tQEAA77-kx0ciqh-3lu_pIlD
-- name: 🇩🇪 德国 (Germany) 04
-  server: 193.108.119.87
-  port: 1270
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇩🇪 德国 (Germany) 03
+  server: 62.60.217.179
+  port: 7778
   udp: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 2ab27ffe-c7f6-46c9-9fad-05fba865d182
   alterId: 0
   cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 05
-  server: 178.104.236.189
-  port: 8455
-  udp: true
-  type: vless
-  uuid: d321f7ae-eb2d-493e-b8fe-0d72bf37a326
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA
-    short-id: 802d309a6102f126
-  servername: ads.x5.ru
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 06
-  server: 195.206.235.72
+- name: 🇩🇪 德国 (Germany) 04
+  server: 177.1.187.187
   port: 443
   udp: true
   type: vless
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  tls: true
-  reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
-  servername: 71b840t.de7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 07
-  server: 146.103.43.15
-  port: 9543
-  udp: true
-  type: vless
-  uuid: ff893538-4260-4236-8a20-055e9d45c0ce
+  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
+    public-key: 4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE
+    short-id: 29455a3a790acbd0
+  servername: mcde.67resserv67.info
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 05
+  server: 35.180.210.22
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- name: 🇩🇪 德国 (Germany) 06
+  server: 37.46.199.138
+  port: 443
+  udp: true
+  type: vless
+  uuid: 14185c26-c66d-0004-ac76-8718af263464
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  servername: key-master-saver.com
   client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 07
+  server: 47.245.180.177
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - name: 🇩🇪 德国 (Germany) 08
-  server: 104.18.0.181
+  server: n-eu-kdcs.cedarloopsync.com
+  port: 10443
+  udp: true
+  type: vless
+  uuid: ec55cce3-9349-42a5-a90e-75755f636a4a
+  tls: true
+  servername: n-eu-kdcs.cedarloopsync.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws-vless-free
+    headers:
+      Host: n-eu-kdcs.cedarloopsync.com
+- name: 🇩🇪 德国 (Germany) 09
+  server: eu02.123450908.xyz
   port: 2052
   udp: true
   type: vless
@@ -84,73 +91,41 @@ proxies:
     path: /rain1226
     headers:
       Host: eu02.123450908.xyz
-- name: 🇩🇪 德国 (Germany) 09
-  server: n-eu-oidh.amberfieldtech.com
-  port: 10443
+- name: 🇩🇪 德国 (Germany) 10
+  server: 46.149.68.20
+  port: 2101
   udp: true
   type: vless
-  uuid: 3878cfe7-36be-44d3-916d-08eb1ae0cec0
+  uuid: 4e2534df-7edd-40a7-9da9-9e8eb80cd4e9
+  flow: xtls-rprx-vision
   tls: true
-  servername: n-eu-oidh.amberfieldtech.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: 4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U
+    short-id: af6bd9c40ec3b19b
+  servername: ads.x5.ru
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws-vless-free
-    headers:
-      Host: n-eu-oidh.amberfieldtech.com
-- name: 🇩🇪 德国 (Germany) 10
-  server: 144.31.217.217
+- name: 🇩🇪 德国 (Germany) 11
+  server: 4935e4t.de25.h1clayd.click
   port: 443
   udp: true
   type: vless
-  uuid: 44674be3-f15e-4be9-9f87-4e9b3ded106f
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 0i_3nil6CswXhfaGCDcvTnpazWsXt6g3odPoMnIbcRs
-    short-id: 963e48fffa28d49f
-  servername: neaf2fd.meshstatic.uk
-  client-fingerprint: randomized
-  network: grpc
-  grpc-opts:
-    grpc-service-name: e5a7bdb1f8ee
-- name: 🇩🇪 德国 (Germany) 11
-  server: 104.17.145.43
-  port: 2083
-  udp: true
-  type: vless
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  servername: site.check-looks.space
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: 6976d670818644cc
+  servername: 4935e4t.de25.h1clayd.click
+  client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 12
-  server: 8.211.48.219
+  server: 8.211.14.247
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - name: 🇩🇪 德国 (Germany) 13
-  server: cloud-de01.dynv6.net
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-  servername: tradingview.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 14
-  server: 47.254.167.157
+  server: 47.245.174.186
   port: 443
   udp: true
   type: ss
@@ -175,7 +150,6 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 11
   - 🇩🇪 德国 (Germany) 12
   - 🇩🇪 德国 (Germany) 13
-  - 🇩🇪 德国 (Germany) 14
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -194,7 +168,6 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 11
   - 🇩🇪 德国 (Germany) 12
   - 🇩🇪 德国 (Germany) 13
-  - 🇩🇪 德国 (Germany) 14
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

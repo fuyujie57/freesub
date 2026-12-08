@@ -5,37 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01
-  server: 202.50.253.81
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 02
-  server: 91.201.65.122
-  port: 9097
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Sn5B7jTqr76aCJT8
-- name: 🇮🇹 意大利 (Italy) 03
-  server: 91.201.65.122
-  port: 9002
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: b8KkNDjEd5QqFyRm
-- name: 🇮🇹 意大利 (Italy) 04
-  server: 82.118.16.189
-  port: 443
+  server: 104.105.78.166
+  port: 63409
   udp: true
   type: vless
-  uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
+  uuid: ace100cb-9a4b-4412-ae3c-92de6d3362ff
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4
-    short-id: 1e9a49dd374c1191
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
   servername: www.cloudflare.com
   client-fingerprint: chrome
 proxy-groups:
@@ -45,18 +24,12 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇮🇹 意大利 (Italy) 01
-  - 🇮🇹 意大利 (Italy) 02
-  - 🇮🇹 意大利 (Italy) 03
-  - 🇮🇹 意大利 (Italy) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇹 意大利 (Italy) 01
-  - 🇮🇹 意大利 (Italy) 02
-  - 🇮🇹 意大利 (Italy) 03
-  - 🇮🇹 意大利 (Italy) 04
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

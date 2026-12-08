@@ -4,29 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇪 阿联酋 (UAE) 01
-  server: 138.124.121.153
+- name: 🇳🇴 挪威 (Norway) 01
+  server: leviko-no4383.shopingggg.ir
   port: 443
   udp: true
   type: vless
-  uuid: 36c7a91d-d589-4c26-ac59-a4999d700eb2
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   flow: xtls-rprx-vision
   tls: true
-  servername: img.photostockhub.online
-  skip-cert-verify: false
+  reality-opts:
+    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
+    short-id: e956f10dc81ca4e0
+  servername: no2.starmy.store
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇦🇪 阿联酋 (UAE) 01
+  - 🇳🇴 挪威 (Norway) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇪 阿联酋 (UAE) 01
+  - 🇳🇴 挪威 (Norway) 01
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

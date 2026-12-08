@@ -4,31 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 01",
-      "server": "138.124.121.153",
-      "server_port": 443,
-      "uuid": "36c7a91d-d589-4c26-ac59-a4999d700eb2",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "img.photostockhub.online",
-        "insecure": false
-      }
+      "type": "shadowsocks",
+      "tag": "🇿🇦 南非 (South Africa) 01",
+      "server": "102.133.165.160",
+      "server_port": 16233,
+      "method": "chacha20-ietf-poly1305",
+      "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇪 阿联酋 (UAE) 01"
+        "🇿🇦 南非 (South Africa) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇪 阿联酋 (UAE) 01"
+        "🇿🇦 南非 (South Africa) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

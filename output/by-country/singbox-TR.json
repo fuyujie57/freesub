@@ -4,30 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 01",
-      "server": "78.135.73.190",
-      "server_port": 443,
-      "uuid": "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18",
-      "tls": {
-        "enabled": true,
-        "server_name": "direct-turkey.gamecenter-apple.info",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/2PDrNF7CCXQrRUSXflJ1Mw3l",
-        "headers": {
-          "Host": "direct-turkey.gamecenter-apple.info"
-        }
-      }
+      "server": "netherlandemg.zeromusix.top",
+      "server_port": 6464,
+      "method": "chacha20-ietf-poly1305",
+      "password": "I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM"
     },
     {
       "type": "selector",

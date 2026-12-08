@@ -6,11 +6,11 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01
   server: 5.188.181.201
-  port: 9005
+  port: 9037
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: ZET59LF6DvCC8KVt
+  password: TN2YqghxeFDKZfLU
 proxy-groups:
 - name: PROXIES
   type: select

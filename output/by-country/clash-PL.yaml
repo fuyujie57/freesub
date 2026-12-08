@@ -5,35 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: 45.151.182.38
-  port: 32812
+  server: 217.30.10.44
+  port: 9071
   udp: true
-  type: vless
-  uuid: e12d6313-f094-484d-9bb7-7d232cc2eea3
-  tls: true
-  reality-opts:
-    public-key: rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E
-    short-id: d43a51d6b0196f97
-  servername: pl2.jetstoreapp.ru
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 9d0812dacc59
+  type: ss
+  cipher: aes-256-cfb
+  password: mENfxTFQpRKKh4As
 - name: 🇵🇱 波兰 (Poland) 02
-  server: 94.126.224.101
-  port: 443
+  server: 217.30.10.44
+  port: 9076
   udp: true
-  type: vless
-  uuid: 04b54c19-2288-4ad7-bc94-a1c3add80ee9
-  tls: true
-  reality-opts:
-    public-key: e7gJpSzcK_DdqorunXMYGXNtd2YQ3ddUZXlJUmrLoTg
-    short-id: c78487977dfc9f9b
-  servername: a9f04ag.pl17.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: b2b653b38333
+  type: ss
+  cipher: aes-256-cfb
+  password: S2zDyyPcmZN2h8EC
 proxy-groups:
 - name: PROXIES
   type: select
