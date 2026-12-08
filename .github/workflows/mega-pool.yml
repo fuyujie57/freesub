@@ -1,0 +1,50 @@
+name: Mega Pool (cloud抓取去重)
+
+on:
+  schedule:
+    # 每 6 小时抓一次大池（只抓取去重，不测速；测速留给本地 GUI）
+    - cron: '15 */6 * * *'
+  workflow_dispatch: # 支持手动点击运行
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Install Dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Build mega pool (white-list fetch + dedupe + ledger)
+        run: python scripts/mega_pool_cloud.py
+        env:
+          PYTHONUNBUFFERED: '1'
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit and Push (只写 megapool 相关文件，不碰好池)
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add output/megapool.txt output/priority-hk.txt output/priority-sg.txt \
+                  output/priority-tw.txt output/priority-hksgtw.txt \
+                  output/priority-residential.txt output/source_ledger.json \
+                  output/megapool_stats.json
+          if git diff --staged --quiet; then
+            echo "大池无变动。"
+          else
+            git commit -m "Mega Pool: $(date -u '+%Y-%m-%d %H:%M:%S') UTC"
+            git pull --rebase origin main || true
+            git push
+          fi
