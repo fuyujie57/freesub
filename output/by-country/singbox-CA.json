@@ -4,12 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 01",
-      "server": "23.162.200.198",
-      "server_port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto"
+      "server": "54.39.96.233",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "gpw3chbi1bquce0s"
     },
     {
       "type": "selector",

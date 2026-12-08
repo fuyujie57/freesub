@@ -5,7 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01
-  server: 162.19.82.57
+  server: 79.137.99.183
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 02
+  server: 79.137.99.183
   port: 1270
   udp: true
   type: vmess
@@ -15,21 +22,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 02
-  server: 172.67.160.81
-  port: 443
-  udp: true
-  type: vless
-  uuid: cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2
-  tls: true
-  servername: net-v.bitfabric.cam
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /c97ad0fae176
-    headers:
-      Host: net-v.bitfabric.cam
 proxy-groups:
 - name: PROXIES
   type: select

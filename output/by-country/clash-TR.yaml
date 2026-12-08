@@ -5,12 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01
-  server: tr.subscriptionservice.ir
-  port: 2089
+  server: 78.135.73.190
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  type: vless
+  uuid: 4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18
+  tls: true
+  servername: direct-turkey.gamecenter-apple.info
+  skip-cert-verify: false
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /2PDrNF7CCXQrRUSXflJ1Mw3l
+    headers:
+      Host: direct-turkey.gamecenter-apple.info
 proxy-groups:
 - name: PROXIES
   type: select

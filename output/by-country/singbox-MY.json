@@ -5,35 +5,35 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 01",
-      "server": "195.238.126.84",
-      "server_port": 9039,
+      "tag": "🇲🇾 马来西亚 (Malaysia) 01",
+      "server": "47.250.37.244",
+      "server_port": 443,
       "method": "aes-256-cfb",
-      "password": "qYEN5HX4JKeVCdEC"
+      "password": "amazonskr05"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 02",
-      "server": "195.238.126.20",
-      "server_port": 9002,
+      "tag": "🇲🇾 马来西亚 (Malaysia) 02",
+      "server": "47.250.51.167",
+      "server_port": 443,
       "method": "aes-256-cfb",
-      "password": "b8KkNDjEd5QqFyRm"
+      "password": "amazonskr05"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 立陶宛 (Lithuania) 01",
-        "🇱🇹 立陶宛 (Lithuania) 02"
+        "🇲🇾 马来西亚 (Malaysia) 01",
+        "🇲🇾 马来西亚 (Malaysia) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 立陶宛 (Lithuania) 01",
-        "🇱🇹 立陶宛 (Lithuania) 02"
+        "🇲🇾 马来西亚 (Malaysia) 01",
+        "🇲🇾 马来西亚 (Malaysia) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

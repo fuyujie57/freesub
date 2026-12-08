@@ -4,28 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 01",
-      "server": "035677g.es2.hopnode.icu",
-      "server_port": 443,
-      "uuid": "3f726ef3-1385-4715-9ca8-f3513c687240",
-      "tls": {
-        "enabled": true,
-        "server_name": "035677g.es2.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU",
-          "short_id": "a682bd9b1dc20feb"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "fd7b2ebfdde7"
-      }
+      "server": "5.188.181.201",
+      "server_port": 9005,
+      "method": "aes-256-cfb",
+      "password": "ZET59LF6DvCC8KVt"
     },
     {
       "type": "selector",

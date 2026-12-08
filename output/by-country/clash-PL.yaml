@@ -5,30 +5,35 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: waw2.projectcube.tech
-  port: 443
+  server: 45.151.182.38
+  port: 32812
   udp: true
   type: vless
-  uuid: f321f73f-9e3f-4fed-a1a2-fa557e5de0f9
+  uuid: e12d6313-f094-484d-9bb7-7d232cc2eea3
   tls: true
   reality-opts:
-    public-key: ClG6fvriBTK8donGsTlKusJ0dwRCgVDDTAGzAtZzJDY
-    short-id: 0194fcff4c551692
-  servername: waw2.projectcube.tech
+    public-key: rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E
+    short-id: d43a51d6b0196f97
+  servername: pl2.jetstoreapp.ru
   client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 9d0812dacc59
 - name: 🇵🇱 波兰 (Poland) 02
-  server: 150.251.113.34
+  server: 94.126.224.101
   port: 443
   udp: true
   type: vless
-  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
-  flow: xtls-rprx-vision
+  uuid: 04b54c19-2288-4ad7-bc94-a1c3add80ee9
   tls: true
   reality-opts:
-    public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
-    short-id: 150a627d15154cf2
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+    public-key: e7gJpSzcK_DdqorunXMYGXNtd2YQ3ddUZXlJUmrLoTg
+    short-id: c78487977dfc9f9b
+  servername: a9f04ag.pl17.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: b2b653b38333
 proxy-groups:
 - name: PROXIES
   type: select
