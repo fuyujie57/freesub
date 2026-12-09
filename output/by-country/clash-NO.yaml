@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇴 挪威 (Norway) 01
-  server: leviko-no4383.shopingggg.ir
+  server: 91.217.206.61
   port: 443
   udp: true
   type: vless
