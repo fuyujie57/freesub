@@ -5,51 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01
-  server: 103.232.94.154
-  port: 443
+  server: 149.88.106.72
+  port: 52014
   udp: true
   type: vless
-  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
-  tls: true
-  servername: wallweb8.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: wallweb8.pages.dev
-- name: 🇸🇬 新加坡 (Singapore) 02
-  server: 66.90.116.78
-  port: 443
-  udp: true
-  type: vless
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-  servername: www.apple.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 03
-  server: matrix.phonicsindia.mobi
-  port: 48994
-  udp: true
-  type: trojan
-  password: Z5lvhmLqSc
-  sni: matrix.phonicsindia.mobi
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 04
-  server: 188.114.99.137
-  port: 80
-  udp: true
-  type: vless
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sg2.encryzon.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,18 +24,12 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇸🇬 新加坡 (Singapore) 01
-  - 🇸🇬 新加坡 (Singapore) 02
-  - 🇸🇬 新加坡 (Singapore) 03
-  - 🇸🇬 新加坡 (Singapore) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇬 新加坡 (Singapore) 01
-  - 🇸🇬 新加坡 (Singapore) 02
-  - 🇸🇬 新加坡 (Singapore) 03
-  - 🇸🇬 新加坡 (Singapore) 04
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

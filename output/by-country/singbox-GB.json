@@ -4,79 +4,31 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇬🇧 英国 (United Kingdom) 01",
-      "server": "57.129.131.200",
-      "server_port": 4443,
-      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872"
+      "server": "141.98.101.178",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
     },
     {
       "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 02",
-      "server": "51.89.194.151",
-      "server_port": 2053,
-      "uuid": "7a321450-69a3-4fe5-b347-ad2169e5d284",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA",
-          "short_id": "c36042c276917a43"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 03",
-      "server": "98.98.207.163",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 04",
-      "server": "138.124.125.193",
-      "server_port": 10444,
-      "uuid": "e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ads.x5.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
-          "short_id": "8debcf36f1cc69ff"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 05",
-      "server": "82.202.180.133",
+      "server": "191.44.108.172",
       "server_port": 443,
-      "uuid": "ada7e824-5efe-46f9-bbe9-0568f7798800",
+      "uuid": "1b62ebfb-0329-42c5-b26c-358c9efa8a14",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "smart-api02.burevestnik.io",
+        "server_name": "www.bing.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI",
-          "short_id": ""
+          "public_key": "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA",
+          "short_id": "be7988e8"
         }
       }
     },
@@ -86,10 +38,7 @@
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01",
-        "🇬🇧 英国 (United Kingdom) 02",
-        "🇬🇧 英国 (United Kingdom) 03",
-        "🇬🇧 英国 (United Kingdom) 04",
-        "🇬🇧 英国 (United Kingdom) 05"
+        "🇬🇧 英国 (United Kingdom) 02"
       ]
     },
     {
@@ -97,10 +46,7 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01",
-        "🇬🇧 英国 (United Kingdom) 02",
-        "🇬🇧 英国 (United Kingdom) 03",
-        "🇬🇧 英国 (United Kingdom) 04",
-        "🇬🇧 英国 (United Kingdom) 05"
+        "🇬🇧 英国 (United Kingdom) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -6,24 +6,21 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01",
-      "server": "187.55.160.52",
-      "server_port": 443,
-      "uuid": "7ea5cbf3-79eb-40f2-98d1-d50e51a6e3e5",
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
       "tls": {
         "enabled": true,
-        "server_name": "thistle-reach.cdn.cachefleet.com",
+        "server_name": "xinnusvpn.duckdns.org",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "67h2o3erm0t9imsj"
+        "type": "ws",
+        "path": "/wsnl"
       }
     },
     {

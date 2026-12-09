@@ -5,18 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01
-  server: 187.55.160.52
-  port: 443
+  server: xinnusvpn.duckdns.org
+  port: 8443
   udp: true
   type: vless
-  uuid: 7ea5cbf3-79eb-40f2-98d1-d50e51a6e3e5
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
   tls: true
-  servername: thistle-reach.cdn.cachefleet.com
+  servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 67h2o3erm0t9imsj
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /wsnl
 proxy-groups:
 - name: PROXIES
   type: select

@@ -5,20 +5,15 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇺 CU 01",
-      "server": "104.21.26.207",
-      "server_port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-647c99716a54",
-      "tls": {
-        "enabled": true,
-        "server_name": "1pzep5e9up1s.b7zk1gewun8s.workers.dev",
-        "insecure": false
-      },
+      "tag": "🇹🇭 泰国 (Thailand) 01",
+      "server": "99.86.77.80",
+      "server_port": 80,
+      "uuid": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
       "transport": {
         "type": "ws",
-        "path": "/stream/PANEL_ZEUS/647c99716a54/loc-0",
+        "path": "/zaya",
         "headers": {
-          "Host": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"
+          "Host": "d18hybc8il36ui.cloudfront.net"
         }
       }
     },
@@ -27,14 +22,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇺 CU 01"
+        "🇹🇭 泰国 (Thailand) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇺 CU 01"
+        "🇹🇭 泰国 (Thailand) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
