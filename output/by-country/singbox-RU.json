@@ -6,21 +6,21 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01",
-      "server": "xinnusvpn.duckdns.org",
-      "server_port": 8443,
-      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "server": "178.18.158.244",
+      "server_port": 443,
+      "uuid": "7a87ea64-2889-4a45-a94c-10633df85b5c",
       "tls": {
         "enabled": true,
-        "server_name": "xinnusvpn.duckdns.org",
-        "insecure": false,
+        "server_name": "aparat.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "tAf5cO0hH7qjNby2LJ92RNW9lHKqBWptP7k8NAZlcWo",
+          "short_id": "9678f70a3852"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wsnl"
       }
     },
     {

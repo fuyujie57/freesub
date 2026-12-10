@@ -5,130 +5,72 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01
-  server: 38.91.100.16
-  port: 1270
+  server: 137.184.89.151
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇸 美国 (United States) 02
-  server: 167.88.63.37
-  port: 1270
+  server: 173.244.56.6
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
 - name: 🇺🇸 美国 (United States) 03
-  server: 38.91.107.188
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇺🇸 美国 (United States) 04
-  server: 154.40.137.87
+  server: 192.255.149.219
   port: 443
   udp: true
   type: vless
-  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
-    short-id: 93923204863bd5bd
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 05
-  server: 5.34.178.120
-  port: 443
-  udp: true
-  type: vless
-  uuid: 23b848b7-93e5-4d96-b36d-ed704912e5b7
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw
-    short-id: e16bbf1a5bee2321
+    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
+    short-id: 96c3071ad2ae0e73
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 06
-  server: us-los02.xn--9kqp42aims.top
-  port: 20000
-  udp: true
-  type: hysteria2
-  password: 5156b999-b946-4d6f-a17f-91df2d1101dc
-  sni: us-los02.xn--9kqp42aims.top
-  skip-cert-verify: false
-- name: 🇺🇸 美国 (United States) 07
-  server: 38.64.138.187
-  port: 1270
+- name: 🇺🇸 美国 (United States) 04
+  server: 169.197.143.223
+  port: 443
   udp: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   alterId: 0
   cipher: auto
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇺🇸 美国 (United States) 08
-  server: promo.betust.net
-  port: 443
-  udp: true
-  type: hysteria2
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  sni: promo.betust.net
-  skip-cert-verify: false
-- name: 🇺🇸 美国 (United States) 09
-  server: 196.198.111.244
-  port: 8443
-  udp: true
-  type: vless
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 6b128932-v4.cervantes.org.uk
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 10
-  server: 172.67.155.153
-  port: 443
-  udp: true
-  type: vless
-  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
-  tls: true
-  servername: ws.liuzedong.ltd
+  servername: avgobeat.org
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /ws
-    headers:
-      Host: ws.liuzedong.ltd
-- name: 🇺🇸 美国 (United States) 11
-  server: 47.251.25.74
-  port: 443
+    path: /linkvws
+- name: 🇺🇸 美国 (United States) 05
+  server: 15.204.97.216
+  port: 23576
   udp: true
   type: vless
-  uuid: 18805ff3-b420-45de-af18-93be14024ae8
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8
-  servername: www.amazon.com
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
   client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 12
-  server: 38.91.101.196
+- name: 🇺🇸 美国 (United States) 06
+  server: 162.251.62.44
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 美国 (United States) 07
+  server: 38.121.43.102
   port: 52014
   udp: true
   type: vless
@@ -139,7 +81,79 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 08
+  server: 15.204.246.132
+  port: 7307
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: FoOiGlkAA9yPEGP
+- name: 🇺🇸 美国 (United States) 09
+  server: 38.91.100.16
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 美国 (United States) 10
+  server: 95.182.89.112
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: kIHkTkaKAznnPmIJvJsyyNmGQTWGC4_PctHYIhOmN24
+    short-id: 29455a3a790acbd0
+  servername: mcus.67resserv67.info
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 11
+  server: 15.204.246.107
+  port: 8888
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+- name: 🇺🇸 美国 (United States) 12
+  server: 196.198.111.221
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: false
+- name: 🇺🇸 美国 (United States) 13
+  server: 48.102.130.17
+  port: 443
+  udp: true
+  type: hysteria2
+  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
+  sni: de2.substituteme.space
+  skip-cert-verify: false
+- name: 🇺🇸 美国 (United States) 14
+  server: 104.21.57.84
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -158,6 +172,8 @@ proxy-groups:
   - 🇺🇸 美国 (United States) 10
   - 🇺🇸 美国 (United States) 11
   - 🇺🇸 美国 (United States) 12
+  - 🇺🇸 美国 (United States) 13
+  - 🇺🇸 美国 (United States) 14
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -175,6 +191,8 @@ proxy-groups:
   - 🇺🇸 美国 (United States) 10
   - 🇺🇸 美国 (United States) 11
   - 🇺🇸 美国 (United States) 12
+  - 🇺🇸 美国 (United States) 13
+  - 🇺🇸 美国 (United States) 14
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

@@ -5,18 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01
-  server: xinnusvpn.duckdns.org
-  port: 8443
+  server: 178.18.158.244
+  port: 443
   udp: true
   type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: 7a87ea64-2889-4a45-a94c-10633df85b5c
   tls: true
-  servername: xinnusvpn.duckdns.org
-  skip-cert-verify: false
+  reality-opts:
+    public-key: tAf5cO0hH7qjNby2LJ92RNW9lHKqBWptP7k8NAZlcWo
+    short-id: 9678f70a3852
+  servername: aparat.com
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /wsnl
 proxy-groups:
 - name: PROXIES
   type: select

@@ -7,27 +7,26 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01",
       "server": "217.30.10.44",
-      "server_port": 9076,
+      "server_port": 9063,
       "method": "aes-256-cfb",
-      "password": "S2zDyyPcmZN2h8EC"
+      "password": "aQqJbtwFGcCCaeL3"
     },
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 02",
-      "server": "95e489t.pl17.hopnode.icu",
+      "server": "170.168.5.35",
       "server_port": 443,
-      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+      "uuid": "1f43201f-a694-0017-bf02-7403987c198b",
       "tls": {
         "enabled": true,
-        "server_name": "95e489t.pl17.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4",
-          "short_id": "1463e3da6fb051f8"
+        "server_name": "ru1g.offzaim.online",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/cd",
+        "headers": {
+          "Host": "ru1g.offzaim.online"
         }
       }
     },

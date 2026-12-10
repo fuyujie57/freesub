@@ -5,23 +5,25 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇩🇰 丹麦 (Denmark) 01",
-      "server": "9.205.153.93",
+      "tag": "🇭🇷 克罗地亚 (Croatia) 01",
+      "server": "45.95.169.31",
       "server_port": 443,
-      "uuid": "4001213f-540e-42b3-8b70-b812a6ae981f",
-      "flow": "xtls-rprx-vision",
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
       "tls": {
         "enabled": true,
-        "server_name": "www.msftconnecttest.com",
+        "server_name": "cloud-3ijg.sagereef.org",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg",
-          "short_id": "3e58f1cd0d95a553"
+          "fingerprint": "firefox"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "mobile.api.Event"
       }
     },
     {
@@ -29,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇰 丹麦 (Denmark) 01"
+        "🇭🇷 克罗地亚 (Croatia) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇰 丹麦 (Denmark) 01"
+        "🇭🇷 克罗地亚 (Croatia) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

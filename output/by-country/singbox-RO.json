@@ -4,32 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 01",
-      "server": "99.86.77.80",
-      "server_port": 80,
-      "uuid": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
-      "transport": {
-        "type": "ws",
-        "path": "/zaya",
-        "headers": {
-          "Host": "d18hybc8il36ui.cloudfront.net"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 01",
+      "server": "82.152.132.211",
+      "server_port": 8044,
+      "method": "chacha20-ietf-poly1305",
+      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 泰国 (Thailand) 01"
+        "🇷🇴 罗马尼亚 (Romania) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 泰国 (Thailand) 01"
+        "🇷🇴 罗马尼亚 (Romania) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
