@@ -4,41 +4,39 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 01",
-      "server": "138.199.55.230",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "212.2.36.103",
+      "server_port": 443,
+      "uuid": "6b15d456-3843-411d-9812-da7a57df4e0a",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "e9cc2et.se-p1.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8",
+          "short_id": "a712c20c9ae9fc24"
+        }
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇪 瑞典 (Sweden) 02",
-      "server": "credit.last-man-app.tokenized.name",
-      "server_port": 21651,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "XHbRB1uM9/vtq6iPbra5YfK8SuzZtvOdfyJsYtyCg+Q=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw="
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇪 瑞典 (Sweden) 01",
-        "🇸🇪 瑞典 (Sweden) 02"
+        "🇸🇪 瑞典 (Sweden) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇪 瑞典 (Sweden) 01",
-        "🇸🇪 瑞典 (Sweden) 02"
+        "🇸🇪 瑞典 (Sweden) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

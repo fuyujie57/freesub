@@ -6,25 +6,11 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
   server: 217.30.10.44
-  port: 9063
+  port: 9041
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: aQqJbtwFGcCCaeL3
-- name: 🇵🇱 波兰 (Poland) 02
-  server: 170.168.5.35
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1f43201f-a694-0017-bf02-7403987c198b
-  tls: true
-  servername: ru1g.offzaim.online
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /cd
-    headers:
-      Host: ru1g.offzaim.online
+  password: U6qnYRhfyDmn8sgn
 proxy-groups:
 - name: PROXIES
   type: select
@@ -32,14 +18,12 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇵🇱 波兰 (Poland) 01
-  - 🇵🇱 波兰 (Poland) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇵🇱 波兰 (Poland) 01
-  - 🇵🇱 波兰 (Poland) 02
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

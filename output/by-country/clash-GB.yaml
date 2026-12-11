@@ -5,69 +5,29 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01
-  server: 57.129.131.200
-  port: 4443
-  udp: true
-  type: vless
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- name: 🇬🇧 英国 (United Kingdom) 02
-  server: 128.254.186.80
+  server: 128.254.186.222
   port: 13337
   udp: true
   type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: uk-tube-01.stre4m.net
-  skip-cert-verify: true
+  sni: mother-earth.fyi
+  skip-cert-verify: false
+- name: 🇬🇧 英国 (United Kingdom) 02
+  server: 57.129.132.223
+  port: 80
+  udp: true
+  type: vless
+  uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
+  network: ws
+  ws-opts:
+    path: /vless/
 - name: 🇬🇧 英国 (United Kingdom) 03
-  server: 146.70.61.18
-  port: 8080
+  server: 38.114.120.221
+  port: 19999
   udp: true
   type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 04
-  server: 46.250.252.14
-  port: 2053
-  udp: true
-  type: vless
-  uuid: b5bf9485-f066-448d-afb6-ad4a003573cd
-  tls: true
-  servername: d-au6.mixerobxod.site
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /e836aaccf195
-    headers:
-      Host: d-au6.mixerobxod.site
-- name: 🇬🇧 英国 (United Kingdom) 05
-  server: xray-aluhxppg-sunny-comet-7.cloady.io
-  port: 443
-  udp: true
-  type: vless
-  uuid: 86adcc37-9d3e-afaf-7229-0e9a8ba3b073
-  tls: true
-  servername: xray-aluhxppg-sunny-comet-7.cloady.io
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /d89b78726bc16da6
-    headers:
-      Host: xray-aluhxppg-sunny-comet-7.cloady.io
-- name: 🇬🇧 英国 (United Kingdom) 06
-  server: 191.44.108.172
-  port: 443
-  udp: true
-  type: vless
-  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
-  client-fingerprint: firefox
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -77,9 +37,6 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 01
   - 🇬🇧 英国 (United Kingdom) 02
   - 🇬🇧 英国 (United Kingdom) 03
-  - 🇬🇧 英国 (United Kingdom) 04
-  - 🇬🇧 英国 (United Kingdom) 05
-  - 🇬🇧 英国 (United Kingdom) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -88,9 +45,6 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 01
   - 🇬🇧 英国 (United Kingdom) 02
   - 🇬🇧 英国 (United Kingdom) 03
-  - 🇬🇧 英国 (United Kingdom) 04
-  - 🇬🇧 英国 (United Kingdom) 05
-  - 🇬🇧 英国 (United Kingdom) 06
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

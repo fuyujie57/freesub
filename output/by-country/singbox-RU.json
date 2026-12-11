@@ -6,21 +6,21 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01",
-      "server": "178.18.158.244",
+      "server": "222.167.237.236",
       "server_port": 443,
-      "uuid": "7a87ea64-2889-4a45-a94c-10633df85b5c",
+      "uuid": "6a5c4777-1341-47ac-acc2-edd4473df18d",
       "tls": {
         "enabled": true,
-        "server_name": "aparat.com",
+        "server_name": "tansy-crest.cdn.cachefleet.com",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "tAf5cO0hH7qjNby2LJ92RNW9lHKqBWptP7k8NAZlcWo",
-          "short_id": "9678f70a3852"
+          "fingerprint": "firefox"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "3fa1cdac1830d911"
       }
     },
     {

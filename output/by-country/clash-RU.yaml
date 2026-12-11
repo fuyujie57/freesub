@@ -5,17 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01
-  server: 178.18.158.244
+  server: 222.167.237.236
   port: 443
   udp: true
   type: vless
-  uuid: 7a87ea64-2889-4a45-a94c-10633df85b5c
+  uuid: 6a5c4777-1341-47ac-acc2-edd4473df18d
   tls: true
-  reality-opts:
-    public-key: tAf5cO0hH7qjNby2LJ92RNW9lHKqBWptP7k8NAZlcWo
-    short-id: 9678f70a3852
-  servername: aparat.com
-  client-fingerprint: chrome
+  servername: tansy-crest.cdn.cachefleet.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 3fa1cdac1830d911
 proxy-groups:
 - name: PROXIES
   type: select

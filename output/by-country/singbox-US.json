@@ -6,82 +6,35 @@
     {
       "type": "shadowsocks",
       "tag": "🇺🇸 美国 (United States) 01",
-      "server": "137.184.89.151",
+      "server": "185.230.230.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
+      "type": "hysteria2",
       "tag": "🇺🇸 美国 (United States) 02",
-      "server": "173.244.56.6",
-      "server_port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 03",
-      "server": "192.255.149.219",
-      "server_port": 443,
-      "uuid": "9346a2f7-193d-4a9f-a64a-2386f530068e",
-      "flow": "xtls-rprx-vision",
+      "server": "66.154.102.29",
+      "server_port": 8444,
+      "password": "Hy2@66.154.102.29#Secure",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk",
-          "short_id": "96c3071ad2ae0e73"
-        }
+        "server_name": "www.microsoft.com",
+        "insecure": true
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 美国 (United States) 03",
+      "server": "16.216.65.71",
+      "server_port": 2096,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "AOi5jxhye6vphDseK5nDKS5yw1DBwnFyMTAoXEeXn/0="
     },
     {
       "type": "vmess",
       "tag": "🇺🇸 美国 (United States) 04",
-      "server": "169.197.143.223",
-      "server_port": 443,
-      "uuid": "ee716238-0808-4db5-a6be-145dab475114",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "avgobeat.org",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/linkvws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 05",
-      "server": "15.204.97.216",
-      "server_port": 23576,
-      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "fuck.rkn",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-          "short_id": "01"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇺🇸 美国 (United States) 06",
-      "server": "162.251.62.44",
+      "server": "172.111.36.244",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -92,9 +45,33 @@
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
+      "tag": "🇺🇸 美国 (United States) 05",
+      "server": "15.204.247.244",
+      "server_port": 443,
+      "method": "aes-256-gcm",
+      "password": "pKEW8JPByTVTLtM"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 美国 (United States) 06",
+      "server": "107.151.182.197",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇺🇸 美国 (United States) 07",
-      "server": "38.121.43.102",
+      "server": "84.20.27.183",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 08",
+      "server": "38.91.101.196",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -113,84 +90,97 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇺🇸 美国 (United States) 08",
-      "server": "15.204.246.132",
-      "server_port": 7307,
-      "method": "aes-256-gcm",
-      "password": "FoOiGlkAA9yPEGP"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇺🇸 美国 (United States) 09",
-      "server": "38.91.100.16",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 10",
-      "server": "95.182.89.112",
+      "tag": "🇺🇸 美国 (United States) 09",
+      "server": "38.125.120.177",
       "server_port": 443,
-      "uuid": "5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92",
+      "uuid": "58c71bfc-ec29-4b4a-b255-b32d9bc4b125",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "mcus.67resserv67.info",
+        "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "kIHkTkaKAznnPmIJvJsyyNmGQTWGC4_PctHYIhOmN24",
-          "short_id": "29455a3a790acbd0"
+          "public_key": "LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8",
+          "short_id": "472c65f5eb2cec18"
         }
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇺🇸 美国 (United States) 11",
-      "server": "15.204.246.107",
-      "server_port": 8888,
-      "method": "aes-256-gcm",
-      "password": "Y6R9pAtvxxzmGC"
-    },
-    {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 12",
-      "server": "196.198.111.221",
-      "server_port": 8443,
-      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "6b128932-v4.cervantes.org.uk",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇺🇸 美国 (United States) 13",
-      "server": "48.102.130.17",
+      "tag": "🇺🇸 美国 (United States) 10",
+      "server": "172.235.50.209",
       "server_port": 443,
-      "password": "PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4",
+      "uuid": "1d53bb9d-5c26-4706-b067-a09df0d22578",
       "tls": {
         "enabled": true,
-        "server_name": "de2.substituteme.space",
-        "insecure": false
+        "server_name": "itunes.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU",
+          "short_id": "0c2ca327"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
       }
     },
     {
       "type": "vmess",
+      "tag": "🇺🇸 美国 (United States) 11",
+      "server": "169.197.141.159",
+      "server_port": 443,
+      "uuid": "ee716238-0808-4db5-a6be-145dab475114",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "avgobeat.org",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/linkvws",
+        "headers": {
+          "Host": "avgobeat.org"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇺🇸 美国 (United States) 12",
+      "server": "66.94.121.46",
+      "server_port": 443,
+      "password": "gf1:gfhysteria2024",
+      "tls": {
+        "enabled": true,
+        "server_name": "vk.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 美国 (United States) 13",
+      "server": "137.184.89.151",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
       "tag": "🇺🇸 美国 (United States) 14",
-      "server": "104.21.57.84",
+      "server": "172.66.0.1",
       "server_port": 8443,
       "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
       "security": "auto",
@@ -206,6 +196,34 @@
           "Host": "v2ray1.dozapp.xyz"
         }
       }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 15",
+      "server": "3.66-02.kdns.fr",
+      "server_port": 443,
+      "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+      "tls": {
+        "enabled": true,
+        "server_name": "3.66-02.kdns.fr",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/75ORQgNr6jZIslIsSj",
+        "host": "3.66-02.kdns.fr"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 16",
+      "server": "xinxuanx.duckdns.org",
+      "server_port": 58,
+      "uuid": "9045d71f-4157-4cbd-a129-f7992926f4b6"
     },
     {
       "type": "selector",
@@ -225,7 +243,9 @@
         "🇺🇸 美国 (United States) 11",
         "🇺🇸 美国 (United States) 12",
         "🇺🇸 美国 (United States) 13",
-        "🇺🇸 美国 (United States) 14"
+        "🇺🇸 美国 (United States) 14",
+        "🇺🇸 美国 (United States) 15",
+        "🇺🇸 美国 (United States) 16"
       ]
     },
     {
@@ -245,7 +265,9 @@
         "🇺🇸 美国 (United States) 11",
         "🇺🇸 美国 (United States) 12",
         "🇺🇸 美国 (United States) 13",
-        "🇺🇸 美国 (United States) 14"
+        "🇺🇸 美国 (United States) 14",
+        "🇺🇸 美国 (United States) 15",
+        "🇺🇸 美国 (United States) 16"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
