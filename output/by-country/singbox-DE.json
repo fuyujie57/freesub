@@ -4,44 +4,74 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇩🇪 德国 (Germany) 01",
-      "server": "2.31.216.133",
-      "server_port": 8080,
-      "uuid": "d10ea503-b527-4b00-8636-bdf5d44845af",
-      "flow": "xtls-rprx-vision",
+      "server": "18.171.190.71",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 02",
+      "server": "45.145.40.35",
+      "server_port": 443,
+      "uuid": "b8eeb3e8-0049-5247-e2d1-cc1f3bb81928",
       "tls": {
         "enabled": true,
-        "server_name": "direct.tkteam-shop.com",
-        "insecure": false,
+        "server_name": "deepl.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU",
+          "short_id": "0b13a6123f41"
         }
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇩🇪 德国 (Germany) 02",
-      "server": "de-100-pxbg.new-wave-split.site",
-      "server_port": 443,
-      "password": "1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0",
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 03",
+      "server": "79.137.192.136",
+      "server_port": 25566,
+      "uuid": "9163d1ce-3c3d-49b3-a19d-b3620f44a3a8",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "de-100-pxbg.new-wave-split.site",
-        "insecure": false,
-        "alpn": [
-          "h3"
-        ]
+        "server_name": "kookas.fi",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
+          "short_id": "43dcff53849b81e6"
+        }
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 03",
-      "server": "35.180.88.167",
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 04",
+      "server": "185.134.201.226",
       "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+      "uuid": "98ada23a-633f-4a27-a138-989915c3d130",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "voidbytes.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1V__35VyFTXeyxkk0_IyLXJxDPv7KeRs44Nr1_SLZ18",
+          "short_id": "59eee550a1014198"
+        }
+      }
     },
     {
       "type": "selector",
@@ -50,7 +80,8 @@
         "auto",
         "🇩🇪 德国 (Germany) 01",
         "🇩🇪 德国 (Germany) 02",
-        "🇩🇪 德国 (Germany) 03"
+        "🇩🇪 德国 (Germany) 03",
+        "🇩🇪 德国 (Germany) 04"
       ]
     },
     {
@@ -59,7 +90,8 @@
       "outbounds": [
         "🇩🇪 德国 (Germany) 01",
         "🇩🇪 德国 (Germany) 02",
-        "🇩🇪 德国 (Germany) 03"
+        "🇩🇪 德国 (Germany) 03",
+        "🇩🇪 德国 (Germany) 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

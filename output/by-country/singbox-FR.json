@@ -4,45 +4,20 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇫🇷 法国 (France) 01",
-      "server": "51.89.194.151",
-      "server_port": 8445,
-      "password": "capadm402393c2:nAtbMaTZhREvAsAS1afUty5W",
-      "tls": {
-        "enabled": true,
-        "server_name": "vpn.local",
-        "insecure": true
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "rmPifBmgj3g17UcS"
-      }
+      "server": "167.17.64.22",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇫🇷 法国 (France) 02",
-      "server": "46.105.222.156",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇫🇷 法国 (France) 03",
-      "server": "62.210.147.2",
-      "server_port": 43115,
-      "password": "github.com/Alvin9999-newpac/fanqiang",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.microsoft.com",
-        "insecure": true
-      }
+      "server": "23.162.152.22",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
@@ -50,8 +25,7 @@
       "outbounds": [
         "auto",
         "🇫🇷 法国 (France) 01",
-        "🇫🇷 法国 (France) 02",
-        "🇫🇷 法国 (France) 03"
+        "🇫🇷 法国 (France) 02"
       ]
     },
     {
@@ -59,8 +33,7 @@
       "tag": "auto",
       "outbounds": [
         "🇫🇷 法国 (France) 01",
-        "🇫🇷 法国 (France) 02",
-        "🇫🇷 法国 (France) 03"
+        "🇫🇷 法国 (France) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

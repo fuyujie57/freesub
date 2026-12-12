@@ -5,31 +5,50 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01
-  server: 2.31.216.133
-  port: 8080
-  udp: true
-  type: vless
-  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
-  flow: xtls-rprx-vision
-  tls: true
-  servername: direct.tkteam-shop.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 02
-  server: de-100-pxbg.new-wave-split.site
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0
-  sni: de-100-pxbg.new-wave-split.site
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 03
-  server: 35.180.88.167
+  server: 18.171.190.71
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- name: 🇩🇪 德国 (Germany) 02
+  server: 45.145.40.35
+  port: 443
+  udp: true
+  type: vless
+  uuid: b8eeb3e8-0049-5247-e2d1-cc1f3bb81928
+  tls: true
+  reality-opts:
+    public-key: 7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU
+    short-id: 0b13a6123f41
+  servername: deepl.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 03
+  server: 79.137.192.136
+  port: 25566
+  udp: true
+  type: vless
+  uuid: 9163d1ce-3c3d-49b3-a19d-b3620f44a3a8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+    short-id: 43dcff53849b81e6
+  servername: kookas.fi
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 04
+  server: 185.134.201.226
+  port: 443
+  udp: true
+  type: vless
+  uuid: 98ada23a-633f-4a27-a138-989915c3d130
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1V__35VyFTXeyxkk0_IyLXJxDPv7KeRs44Nr1_SLZ18
+    short-id: 59eee550a1014198
+  servername: voidbytes.dev
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +58,7 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 01
   - 🇩🇪 德国 (Germany) 02
   - 🇩🇪 德国 (Germany) 03
+  - 🇩🇪 德国 (Germany) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -47,6 +67,7 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 01
   - 🇩🇪 德国 (Germany) 02
   - 🇩🇪 德国 (Germany) 03
+  - 🇩🇪 德国 (Germany) 04
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

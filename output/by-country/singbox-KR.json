@@ -11,17 +11,30 @@
       "password": "maintell",
       "tls": {
         "enabled": true,
-        "server_name": "bing.com",
+        "server_name": "bing.comsocks5://152.70.237.238:3128",
         "insecure": true
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇰🇷 韩国 (South Korea) 02",
-      "server": "203.236.144.48",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "NekoClaudeKorean2026!"
+      "server": "w.fugui.us",
+      "server_port": 443,
+      "uuid": "21096a6d-88df-49c7-8882-d09e73b4da95",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "w.fugui.us",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4",
+          "short_id": "9cab9354c40d5f68"
+        }
+      }
     },
     {
       "type": "selector",
