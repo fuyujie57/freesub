@@ -4,26 +4,17 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01
-  server: 152.70.237.123
+- name: 🇮🇳 印度 (India) 01
+  server: 194.61.31.126
   port: 2053
   udp: true
-  type: hysteria2
-  password: maintell
-  sni: bing.comsocks5://152.70.237.238:3128
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 02
-  server: w.fugui.us
-  port: 443
-  udp: true
   type: vless
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
-  flow: xtls-rprx-vision
+  uuid: 5417d0d9-ba23-42a1-9425-bba5567a85e3
   tls: true
   reality-opts:
-    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-    short-id: 9cab9354c40d5f68
-  servername: w.fugui.us
+    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
+    short-id: 83877c9bc8b1934e
+  servername: www.apple.com
   client-fingerprint: random
 proxy-groups:
 - name: PROXIES
@@ -31,15 +22,13 @@ proxy-groups:
   proxies:
   - AUTO
   - DIRECT
-  - 🇰🇷 韩国 (South Korea) 01
-  - 🇰🇷 韩国 (South Korea) 02
+  - 🇮🇳 印度 (India) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01
-  - 🇰🇷 韩国 (South Korea) 02
+  - 🇮🇳 印度 (India) 01
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
