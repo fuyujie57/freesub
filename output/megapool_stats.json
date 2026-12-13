@@ -1,54 +1,53 @@
 {
-  "total": 16249,
-  "residential": 23,
+  "total": 16272,
+  "residential": 24,
   "regions": {
-    "HK": 131,
-    "SG": 260,
+    "HK": 145,
+    "SG": 236,
     "TW": 99
   },
-  "raw_total": 48750,
+  "raw_total": 48563,
   "quota": 3000,
   "low_min": 5,
   "low_streak": 3,
   "retired_now": [
-    "self/by-country/GB.txt",
-    "self/by-country/IN.txt",
-    "self/by-country/JP.txt",
-    "self/by-country/VN.txt",
-    "self/by-country/clash-GB.yaml",
-    "self/by-country/clash-IN.yaml",
-    "self/by-country/clash-JP.yaml",
-    "self/by-country/clash-VN.yaml",
-    "au/clash-MY.yaml",
-    "au/clash-VN.yaml"
+    "self/by-country/IL.txt",
+    "self/by-country/clash-IL.yaml"
   ],
   "skipped": [
+    "self/by-country/AE.txt(已弃用)",
     "self/by-country/CA.txt(已弃用)",
     "self/by-country/CH.txt(已弃用)",
     "self/by-country/ES.txt(已弃用)",
     "self/by-country/FI.txt(已弃用)",
     "self/by-country/FR.txt(已弃用)",
-    "self/by-country/IT.txt(已弃用)",
+    "self/by-country/GB.txt(已弃用)",
+    "self/by-country/JP.txt(已弃用)",
+    "self/by-country/KR.txt(已弃用)",
     "self/by-country/LT.txt(已弃用)",
-    "self/by-country/PL.txt(已弃用)",
-    "self/by-country/SE.txt(已弃用)",
+    "self/by-country/LV.txt(已弃用)",
+    "self/by-country/RU.txt(已弃用)",
     "self/by-country/SG.txt(已弃用)",
     "self/by-country/TH.txt(已弃用)",
+    "self/by-country/clash-AE.yaml(已弃用)",
     "self/by-country/clash-CA.yaml(已弃用)",
     "self/by-country/clash-CH.yaml(已弃用)",
     "self/by-country/clash-ES.yaml(已弃用)",
     "self/by-country/clash-FI.yaml(已弃用)",
     "self/by-country/clash-FR.yaml(已弃用)",
-    "self/by-country/clash-IT.yaml(已弃用)",
+    "self/by-country/clash-GB.yaml(已弃用)",
+    "self/by-country/clash-JP.yaml(已弃用)",
+    "self/by-country/clash-KR.yaml(已弃用)",
     "self/by-country/clash-LT.yaml(已弃用)",
-    "self/by-country/clash-PL.yaml(已弃用)",
-    "self/by-country/clash-SE.yaml(已弃用)",
+    "self/by-country/clash-LV.yaml(已弃用)",
+    "self/by-country/clash-RU.yaml(已弃用)",
     "self/by-country/clash-SG.yaml(已弃用)",
     "self/by-country/clash-TH.yaml(已弃用)",
     "au/clash-AT.yaml(已弃用)",
+    "au/clash-BG.yaml(已弃用)",
     "au/clash-EE.yaml(已弃用)",
     "au/clash-PL.yaml(已弃用)",
-    "au/clash-TR.yaml(已弃用)",
+    "au/clash-VN.yaml(已弃用)",
     "au/clash-ZA.yaml(已弃用)",
     "awesome-vpn/ledger.json(已弃用)",
     "res/su9566890/sources.txt(已弃用)",
@@ -58,14 +57,14 @@
   "sources": {
     "source": {
       "self/v2ray.txt": {
-        "raw": 63,
-        "compliant": 63,
-        "added": 58,
+        "raw": 73,
+        "compliant": 73,
+        "added": 71,
         "residential": false
       },
       "self/verified.txt": {
-        "raw": 63,
-        "compliant": 63,
+        "raw": 73,
+        "compliant": 73,
         "added": 0,
         "residential": false
       },
@@ -75,136 +74,112 @@
         "added": 23,
         "residential": false
       },
-      "self/by-country/DE.txt": {
-        "raw": 5,
-        "compliant": 5,
-        "added": 0,
-        "residential": false
-      },
-      "self/by-country/GB.txt": {
-        "raw": 3,
-        "compliant": 3,
-        "added": 0,
-        "residential": false
-      },
-      "self/by-country/IN.txt": {
+      "self/by-country/AU.txt": {
         "raw": 1,
         "compliant": 1,
         "added": 0,
         "residential": false
       },
-      "self/by-country/JP.txt": {
-        "raw": 4,
-        "compliant": 4,
+      "self/by-country/BG.txt": {
+        "raw": 1,
+        "compliant": 1,
         "added": 0,
         "residential": false
       },
-      "self/by-country/MX.txt": {
+      "self/by-country/BR.txt": {
+        "raw": 1,
+        "compliant": 1,
+        "added": 0,
+        "residential": false
+      },
+      "self/by-country/DE.txt": {
+        "raw": 6,
+        "compliant": 6,
+        "added": 0,
+        "residential": false
+      },
+      "self/by-country/IL.txt": {
         "raw": 1,
         "compliant": 1,
         "added": 0,
         "residential": false
       },
       "self/by-country/NL.txt": {
-        "raw": 7,
-        "compliant": 7,
+        "raw": 5,
+        "compliant": 5,
         "added": 0,
         "residential": false
       },
       "self/by-country/OTHER.txt": {
-        "raw": 4,
-        "compliant": 4,
+        "raw": 5,
+        "compliant": 5,
         "added": 0,
         "residential": false
       },
       "self/by-country/US.txt": {
-        "raw": 11,
-        "compliant": 11,
+        "raw": 19,
+        "compliant": 19,
         "added": 0,
         "residential": false
       },
-      "self/by-country/VN.txt": {
+      "self/by-country/clash-AU.yaml": {
+        "raw": 1,
+        "compliant": 1,
+        "added": 1,
+        "residential": false
+      },
+      "self/by-country/clash-BG.yaml": {
         "raw": 1,
         "compliant": 1,
         "added": 0,
         "residential": false
       },
-      "self/by-country/ZA.txt": {
+      "self/by-country/clash-BR.yaml": {
         "raw": 1,
         "compliant": 1,
-        "added": 0,
+        "added": 1,
         "residential": false
       },
       "self/by-country/clash-DE.yaml": {
+        "raw": 6,
+        "compliant": 6,
+        "added": 4,
+        "residential": false
+      },
+      "self/by-country/clash-IL.yaml": {
+        "raw": 1,
+        "compliant": 1,
+        "added": 0,
+        "residential": false
+      },
+      "self/by-country/clash-NL.yaml": {
         "raw": 5,
         "compliant": 5,
         "added": 3,
         "residential": false
       },
-      "self/by-country/clash-GB.yaml": {
-        "raw": 3,
-        "compliant": 3,
-        "added": 0,
-        "residential": false
-      },
-      "self/by-country/clash-IN.yaml": {
-        "raw": 1,
-        "compliant": 1,
-        "added": 1,
-        "residential": false
-      },
-      "self/by-country/clash-JP.yaml": {
-        "raw": 4,
-        "compliant": 4,
-        "added": 2,
-        "residential": false
-      },
-      "self/by-country/clash-MX.yaml": {
-        "raw": 1,
-        "compliant": 1,
-        "added": 1,
-        "residential": false
-      },
-      "self/by-country/clash-NL.yaml": {
-        "raw": 7,
-        "compliant": 7,
-        "added": 4,
-        "residential": false
-      },
       "self/by-country/clash-OTHER.yaml": {
-        "raw": 4,
-        "compliant": 4,
-        "added": 1,
+        "raw": 5,
+        "compliant": 5,
+        "added": 3,
         "residential": false
       },
       "self/by-country/clash-US.yaml": {
-        "raw": 11,
-        "compliant": 11,
-        "added": 6,
-        "residential": false
-      },
-      "self/by-country/clash-VN.yaml": {
-        "raw": 1,
-        "compliant": 1,
-        "added": 1,
-        "residential": false
-      },
-      "self/by-country/clash-ZA.yaml": {
-        "raw": 1,
-        "compliant": 1,
-        "added": 0,
+        "raw": 19,
+        "compliant": 19,
+        "added": 14,
         "residential": false
       },
       "au/clash-AE.yaml": {
-        "raw": 8,
-        "compliant": 8,
-        "added": 2,
+        "raw": 9,
+        "compliant": 9,
+        "added": 1,
         "residential": false
       },
       "au/clash-AU.yaml": {
-        "raw": 22,
-        "compliant": 22,
-        "added": 19,
+        "raw": 37,
+        "compliant": 37,
+        "added": 21,
         "residential": false
       },
       "au/clash-BR.yaml": {
@@ -214,15 +189,15 @@
         "residential": false
       },
       "au/clash-CA.yaml": {
-        "raw": 72,
-        "compliant": 72,
-        "added": 8,
+        "raw": 60,
+        "compliant": 60,
+        "added": 10,
         "residential": false
       },
       "au/clash-CH.yaml": {
-        "raw": 7,
-        "compliant": 7,
-        "added": 7,
+        "raw": 12,
+        "compliant": 12,
+        "added": 10,
         "residential": false
       },
       "au/clash-CZ.yaml": {
@@ -232,195 +207,171 @@
         "residential": false
       },
       "au/clash-DE.yaml": {
-        "raw": 71,
-        "compliant": 71,
-        "added": 61,
+        "raw": 68,
+        "compliant": 68,
+        "added": 44,
         "residential": false
       },
       "au/clash-ES.yaml": {
-        "raw": 13,
-        "compliant": 13,
-        "added": 10,
+        "raw": 20,
+        "compliant": 20,
+        "added": 13,
         "residential": false
       },
       "au/clash-FI.yaml": {
-        "raw": 23,
-        "compliant": 23,
-        "added": 21,
+        "raw": 11,
+        "compliant": 11,
+        "added": 6,
         "residential": false
       },
       "au/clash-FR.yaml": {
-        "raw": 34,
-        "compliant": 34,
-        "added": 30,
+        "raw": 42,
+        "compliant": 42,
+        "added": 34,
         "residential": false
       },
       "au/clash-GB.yaml": {
-        "raw": 11,
-        "compliant": 11,
-        "added": 5,
+        "raw": 12,
+        "compliant": 12,
+        "added": 6,
         "residential": false
       },
       "au/clash-HK.yaml": {
-        "raw": 100,
-        "compliant": 100,
-        "added": 96,
-        "residential": false
-      },
-      "au/clash-HU.yaml": {
-        "raw": 1,
-        "compliant": 1,
-        "added": 1,
+        "raw": 95,
+        "compliant": 95,
+        "added": 90,
         "residential": false
       },
       "au/clash-IN.yaml": {
-        "raw": 36,
-        "compliant": 36,
-        "added": 15,
+        "raw": 43,
+        "compliant": 43,
+        "added": 16,
         "residential": false
       },
       "au/clash-IT.yaml": {
-        "raw": 6,
-        "compliant": 6,
-        "added": 5,
+        "raw": 7,
+        "compliant": 7,
+        "added": 7,
         "residential": false
       },
       "au/clash-JP.yaml": {
-        "raw": 198,
-        "compliant": 198,
-        "added": 150,
+        "raw": 135,
+        "compliant": 135,
+        "added": 96,
         "residential": false
       },
       "au/clash-KR.yaml": {
-        "raw": 46,
-        "compliant": 46,
-        "added": 33,
-        "residential": false
-      },
-      "au/clash-KZ.yaml": {
-        "raw": 1,
-        "compliant": 1,
-        "added": 1,
-        "residential": false
-      },
-      "au/clash-MY.yaml": {
-        "raw": 1,
-        "compliant": 1,
-        "added": 1,
-        "residential": false
-      },
-      "au/clash-NL.yaml": {
-        "raw": 87,
-        "compliant": 87,
-        "added": 68,
-        "residential": false
-      },
-      "au/clash-RU.yaml": {
-        "raw": 4,
-        "compliant": 4,
-        "added": 4,
-        "residential": false
-      },
-      "au/clash-SE.yaml": {
-        "raw": 21,
-        "compliant": 21,
-        "added": 12,
-        "residential": false
-      },
-      "au/clash-SG.yaml": {
-        "raw": 168,
-        "compliant": 168,
-        "added": 67,
-        "residential": false
-      },
-      "au/clash-TH.yaml": {
-        "raw": 5,
-        "compliant": 5,
-        "added": 2,
-        "residential": false
-      },
-      "au/clash-TW.yaml": {
-        "raw": 28,
-        "compliant": 28,
+        "raw": 40,
+        "compliant": 40,
         "added": 27,
         "residential": false
       },
-      "au/clash-US.yaml": {
-        "raw": 653,
-        "compliant": 653,
-        "added": 241,
+      "au/clash-NL.yaml": {
+        "raw": 90,
+        "compliant": 90,
+        "added": 51,
         "residential": false
       },
-      "au/clash-VN.yaml": {
-        "raw": 3,
-        "compliant": 3,
+      "au/clash-RU.yaml": {
+        "raw": 1,
+        "compliant": 1,
         "added": 1,
         "residential": false
       },
+      "au/clash-SE.yaml": {
+        "raw": 16,
+        "compliant": 16,
+        "added": 13,
+        "residential": false
+      },
+      "au/clash-SG.yaml": {
+        "raw": 195,
+        "compliant": 195,
+        "added": 70,
+        "residential": false
+      },
+      "au/clash-TH.yaml": {
+        "raw": 7,
+        "compliant": 7,
+        "added": 3,
+        "residential": false
+      },
+      "au/clash-TW.yaml": {
+        "raw": 29,
+        "compliant": 29,
+        "added": 29,
+        "residential": false
+      },
+      "au/clash-US.yaml": {
+        "raw": 728,
+        "compliant": 728,
+        "added": 238,
+        "residential": false
+      },
       "au/clash-0001.yaml": {
-        "raw": 1154,
-        "compliant": 1154,
-        "added": 463,
+        "raw": 969,
+        "compliant": 969,
+        "added": 373,
         "residential": false
       },
       "au/clash-0002.yaml": {
-        "raw": 861,
-        "compliant": 861,
-        "added": 167,
+        "raw": 986,
+        "compliant": 986,
+        "added": 143,
         "residential": false
       },
       "au/clash-0003.yaml": {
-        "raw": 1539,
-        "compliant": 1539,
-        "added": 362,
+        "raw": 1499,
+        "compliant": 1499,
+        "added": 342,
         "residential": false
       },
       "au/clash-0004.yaml": {
-        "raw": 1558,
-        "compliant": 1558,
-        "added": 369,
+        "raw": 1279,
+        "compliant": 1279,
+        "added": 278,
         "residential": false
       },
       "au/clash-0005.yaml": {
-        "raw": 1100,
-        "compliant": 1100,
-        "added": 296,
+        "raw": 1131,
+        "compliant": 1131,
+        "added": 264,
         "residential": false
       },
       "au/clash-0006.yaml": {
-        "raw": 988,
-        "compliant": 988,
-        "added": 288,
+        "raw": 300,
+        "compliant": 300,
+        "added": 72,
         "residential": false
       },
       "au/clash.yaml": {
-        "raw": 1665,
-        "compliant": 1665,
+        "raw": 1708,
+        "compliant": 1708,
         "added": 0,
         "residential": false
       },
       "au/v2ray-base64.txt": {
-        "raw": 1665,
-        "compliant": 1665,
-        "added": 1380,
+        "raw": 1708,
+        "compliant": 1708,
+        "added": 1421,
         "residential": false
       },
       "chengaopan/nodes.yml": {
         "raw": 129,
         "compliant": 129,
-        "added": 30,
+        "added": 38,
         "residential": false
       },
       "chengaopan/nodes.meta.yml": {
-        "raw": 255,
-        "compliant": 255,
+        "raw": 249,
+        "compliant": 249,
         "added": 100,
         "residential": false
       },
       "cbusifabcap/URI.yml": {
-        "raw": 231,
-        "compliant": 231,
-        "added": 113,
+        "raw": 1100,
+        "compliant": 1100,
+        "added": 735,
         "residential": false
       },
       "shaoyouvip/base64.txt": {
@@ -430,45 +381,45 @@
         "residential": false
       },
       "snakem982/v2ray-2.txt": {
-        "raw": 57,
-        "compliant": 57,
-        "added": 54,
+        "raw": 54,
+        "compliant": 54,
+        "added": 49,
         "residential": false
       },
       "awesome-vpn/clash.yaml": {
-        "raw": 15,
-        "compliant": 15,
-        "added": 2,
+        "raw": 11,
+        "compliant": 11,
+        "added": 3,
         "residential": false
       },
       "yy1588133/v2ray.txt": {
-        "raw": 744,
-        "compliant": 744,
-        "added": 602,
+        "raw": 539,
+        "compliant": 539,
+        "added": 401,
         "residential": false
       },
       "yy1588133/clash.yaml": {
-        "raw": 744,
-        "compliant": 744,
-        "added": 402,
+        "raw": 540,
+        "compliant": 540,
+        "added": 200,
         "residential": false
       },
       "masitankitavim-ux/nodes.txt": {
-        "raw": 202,
-        "compliant": 202,
-        "added": 23,
+        "raw": 221,
+        "compliant": 221,
+        "added": 41,
         "residential": false
       },
       "masitankitavim-ux/clash.yaml": {
-        "raw": 202,
-        "compliant": 202,
-        "added": 1,
+        "raw": 221,
+        "compliant": 221,
+        "added": 7,
         "residential": false
       },
       "llcvds/gh-nodes/sub.txt": {
-        "raw": 44,
-        "compliant": 44,
-        "added": 22,
+        "raw": 211,
+        "compliant": 211,
+        "added": 133,
         "residential": false
       },
       "guxia66898/v2ray.txt": {
@@ -484,51 +435,51 @@
         "residential": false
       },
       "kooker/all.yaml": {
-        "raw": 16,
-        "compliant": 16,
-        "added": 8,
+        "raw": 1,
+        "compliant": 1,
+        "added": 0,
         "residential": false
       },
       "0xRadikal/all-clash.yaml": {
-        "raw": 10222,
-        "compliant": 10222,
+        "raw": 10196,
+        "compliant": 10196,
         "added": 3000,
         "residential": false
       },
       "0xRadikal/all-configs.txt": {
-        "raw": 10263,
-        "compliant": 10247,
+        "raw": 10238,
+        "compliant": 10222,
         "added": 3000,
         "residential": false
       },
       "0xRadikal/heavy-clash.yaml": {
-        "raw": 4553,
-        "compliant": 4553,
+        "raw": 4544,
+        "compliant": 4544,
         "added": 984,
         "residential": false
       },
       "0xRadikal/light-clash.yaml": {
-        "raw": 6571,
-        "compliant": 6571,
+        "raw": 6511,
+        "compliant": 6511,
         "added": 3000,
         "residential": false
       },
       "0xRadikal/fast-clash.yaml": {
-        "raw": 852,
-        "compliant": 852,
-        "added": 2,
+        "raw": 765,
+        "compliant": 765,
+        "added": 0,
         "residential": false
       },
       "NiREvil/clash-meta.yml": {
         "raw": 500,
         "compliant": 500,
-        "added": 25,
+        "added": 96,
         "residential": false
       },
       "VPNTop/v2ray.config.txt": {
-        "raw": 604,
-        "compliant": 604,
-        "added": 508,
+        "raw": 877,
+        "compliant": 877,
+        "added": 625,
         "residential": false
       },
       "ermaozi01/clash.yml": {
@@ -544,21 +495,21 @@
         "residential": false
       },
       "res/su9566890/residential.txt": {
-        "raw": 1,
-        "compliant": 1,
-        "added": 1,
+        "raw": 2,
+        "compliant": 2,
+        "added": 2,
         "residential": true
       },
       "res/lemonnova/clash.yaml": {
-        "raw": 22,
-        "compliant": 22,
-        "added": 22,
+        "raw": 21,
+        "compliant": 21,
+        "added": 21,
         "residential": true
       },
       "res/lemonnova/gemini.yaml": {
         "raw": 1,
         "compliant": 1,
-        "added": 0,
+        "added": 1,
         "residential": true
       },
       "res/lemonnova/nodes.txt": {
@@ -576,32 +527,39 @@
     },
     "errors": [],
     "skipped": [
+      "self/by-country/AE.txt(已弃用)",
       "self/by-country/CA.txt(已弃用)",
       "self/by-country/CH.txt(已弃用)",
       "self/by-country/ES.txt(已弃用)",
       "self/by-country/FI.txt(已弃用)",
       "self/by-country/FR.txt(已弃用)",
-      "self/by-country/IT.txt(已弃用)",
+      "self/by-country/GB.txt(已弃用)",
+      "self/by-country/JP.txt(已弃用)",
+      "self/by-country/KR.txt(已弃用)",
       "self/by-country/LT.txt(已弃用)",
-      "self/by-country/PL.txt(已弃用)",
-      "self/by-country/SE.txt(已弃用)",
+      "self/by-country/LV.txt(已弃用)",
+      "self/by-country/RU.txt(已弃用)",
       "self/by-country/SG.txt(已弃用)",
       "self/by-country/TH.txt(已弃用)",
+      "self/by-country/clash-AE.yaml(已弃用)",
       "self/by-country/clash-CA.yaml(已弃用)",
       "self/by-country/clash-CH.yaml(已弃用)",
       "self/by-country/clash-ES.yaml(已弃用)",
       "self/by-country/clash-FI.yaml(已弃用)",
       "self/by-country/clash-FR.yaml(已弃用)",
-      "self/by-country/clash-IT.yaml(已弃用)",
+      "self/by-country/clash-GB.yaml(已弃用)",
+      "self/by-country/clash-JP.yaml(已弃用)",
+      "self/by-country/clash-KR.yaml(已弃用)",
       "self/by-country/clash-LT.yaml(已弃用)",
-      "self/by-country/clash-PL.yaml(已弃用)",
-      "self/by-country/clash-SE.yaml(已弃用)",
+      "self/by-country/clash-LV.yaml(已弃用)",
+      "self/by-country/clash-RU.yaml(已弃用)",
       "self/by-country/clash-SG.yaml(已弃用)",
       "self/by-country/clash-TH.yaml(已弃用)",
       "au/clash-AT.yaml(已弃用)",
+      "au/clash-BG.yaml(已弃用)",
       "au/clash-EE.yaml(已弃用)",
       "au/clash-PL.yaml(已弃用)",
-      "au/clash-TR.yaml(已弃用)",
+      "au/clash-VN.yaml(已弃用)",
       "au/clash-ZA.yaml(已弃用)",
       "awesome-vpn/ledger.json(已弃用)",
       "res/su9566890/sources.txt(已弃用)",
@@ -609,16 +567,8 @@
       "res/lemonnova/asia.yaml(已弃用)"
     ],
     "retired_now": [
-      "self/by-country/GB.txt",
-      "self/by-country/IN.txt",
-      "self/by-country/JP.txt",
-      "self/by-country/VN.txt",
-      "self/by-country/clash-GB.yaml",
-      "self/by-country/clash-IN.yaml",
-      "self/by-country/clash-JP.yaml",
-      "self/by-country/clash-VN.yaml",
-      "au/clash-MY.yaml",
-      "au/clash-VN.yaml"
+      "self/by-country/IL.txt",
+      "self/by-country/clash-IL.yaml"
     ]
   }
 }
