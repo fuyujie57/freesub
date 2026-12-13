@@ -5,35 +5,35 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 01",
-      "server": "202.50.253.54",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 01",
+      "server": "185.135.86.175",
+      "server_port": 9094,
+      "method": "aes-256-cfb",
+      "password": "rpgbNnU9rDDU4aWZ"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 02",
-      "server": "91.201.65.122",
-      "server_port": 9002,
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 02",
+      "server": "185.135.86.175",
+      "server_port": 9033,
       "method": "aes-256-cfb",
-      "password": "b8KkNDjEd5QqFyRm"
+      "password": "UTJA57ypk2XKQpnm"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇹 意大利 (Italy) 01",
-        "🇮🇹 意大利 (Italy) 02"
+        "🇱🇻 拉脱维亚 (Latvia) 01",
+        "🇱🇻 拉脱维亚 (Latvia) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇹 意大利 (Italy) 01",
-        "🇮🇹 意大利 (Italy) 02"
+        "🇱🇻 拉脱维亚 (Latvia) 01",
+        "🇱🇻 拉脱维亚 (Latvia) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

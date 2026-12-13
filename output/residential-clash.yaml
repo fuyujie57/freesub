@@ -4,8 +4,16 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽)
-  server: 38.17.64.196
+- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
+  server: a54ge.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽)
+  server: 188.132.174.106
   port: 443
   udp: true
   type: vless
@@ -23,13 +31,15 @@ proxy-groups:
   proxies:
   - AUTO
   - DIRECT
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽)
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽)
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽)
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

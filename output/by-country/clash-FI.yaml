@@ -5,16 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01
-  server: 95.216.27.15
-  port: 2054
+  server: 153.56.228.250
+  port: 25353
   udp: true
   type: vless
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-    short-id: abc0f18b2c98bc7e
-  servername: www.google.com
+    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
+    short-id: 664b92f5168dd1b4
+  servername: storage-finland.peregrine-sub.net
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES

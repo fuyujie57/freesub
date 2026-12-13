@@ -4,32 +4,36 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "anytls",
       "tag": "🇬🇧 英国 (United Kingdom) 01",
-      "server": "128.254.186.38",
-      "server_port": 13337,
-      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "server": "gb002.fjolskylduoryggisverndar.com",
+      "server_port": 443,
+      "password": "01a2471c-8430-7592-81d4-f7ae9bfa2a00",
       "tls": {
         "enabled": true,
-        "server_name": "mother-earth.fyi",
-        "insecure": false
+        "server_name": "gb002.fjolskylduoryggisverndar.com",
+        "insecure": true
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 02",
-      "server": "141.98.101.182",
-      "server_port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 03",
-      "server": "193.106.222.179",
-      "server_port": 1080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "qrtTmEdrNMXl2Fwrug5Juz7LsBDSq3dF"
+      "server": "51.89.194.151",
+      "server_port": 2053,
+      "uuid": "7a321450-69a3-4fe5-b347-ad2169e5d284",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA",
+          "short_id": "c36042c276917a43"
+        }
+      }
     },
     {
       "type": "selector",
@@ -37,8 +41,7 @@
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01",
-        "🇬🇧 英国 (United Kingdom) 02",
-        "🇬🇧 英国 (United Kingdom) 03"
+        "🇬🇧 英国 (United Kingdom) 02"
       ]
     },
     {
@@ -46,8 +49,7 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01",
-        "🇬🇧 英国 (United Kingdom) 02",
-        "🇬🇧 英国 (United Kingdom) 03"
+        "🇬🇧 英国 (United Kingdom) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
