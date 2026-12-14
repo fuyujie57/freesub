@@ -4,35 +4,39 @@
   },
   "outbounds": [
     {
-      "type": "anytls",
+      "type": "shadowsocks",
       "tag": "🇬🇧 英国 (United Kingdom) 01",
-      "server": "gb002.fjolskylduoryggisverndar.com",
+      "server": "66.163.117.245",
       "server_port": 443,
-      "password": "01a2471c-8430-7592-81d4-f7ae9bfa2a00",
+      "method": "chacha20-ietf-poly1305",
+      "password": "n87cM0Lv7Y3T"
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇬🇧 英国 (United Kingdom) 02",
+      "server": "128.254.186.113",
+      "server_port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
       "tls": {
         "enabled": true,
-        "server_name": "gb002.fjolskylduoryggisverndar.com",
-        "insecure": true
+        "server_name": "mother-earth.fyi",
+        "insecure": false
       }
     },
     {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 02",
-      "server": "51.89.194.151",
-      "server_port": 2053,
-      "uuid": "7a321450-69a3-4fe5-b347-ad2169e5d284",
+      "type": "hysteria2",
+      "tag": "🇬🇧 英国 (United Kingdom) 03",
+      "server": "46.250.240.80",
+      "server_port": 8446,
+      "password": "capadm107b6b31:x9lCXcevA4axCKSgEcx3iJIR",
       "tls": {
         "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA",
-          "short_id": "c36042c276917a43"
-        }
+        "server_name": "vpn.local",
+        "insecure": true
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "dAvsa04Tjjfej8zK"
       }
     },
     {
@@ -41,7 +45,8 @@
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01",
-        "🇬🇧 英国 (United Kingdom) 02"
+        "🇬🇧 英国 (United Kingdom) 02",
+        "🇬🇧 英国 (United Kingdom) 03"
       ]
     },
     {
@@ -49,7 +54,8 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01",
-        "🇬🇧 英国 (United Kingdom) 02"
+        "🇬🇧 英国 (United Kingdom) 02",
+        "🇬🇧 英国 (United Kingdom) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
