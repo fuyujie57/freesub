@@ -5,12 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01
-  server: 5.188.181.201
-  port: 9025
+  server: 212.227.235.66
+  port: 8445
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: XPtzA9sCug3SPR4c
+  type: hysteria2
+  password: capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: BRSoROSPGCIHlaUB
 proxy-groups:
 - name: PROXIES
   type: select

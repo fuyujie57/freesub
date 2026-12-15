@@ -4,31 +4,27 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇭 瑞士 (Switzerland) 01
-  server: p2real5.greewebservices.ir
-  port: 1350
+- name: 🇵🇭 菲律宾 (Philippines) 01
+  server: op.bcv1.com
+  port: 11000
   udp: true
-  type: vless
-  uuid: 0dae9c97-b08e-498b-8d9e-84ac68b82cc1
-  tls: true
-  reality-opts:
-    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-    short-id: 9b60d3
-  servername: play.googleapis.com
-  client-fingerprint: chrome
+  type: trojan
+  password: 38208e6f-9957-403d-a363-ab64e9664262
+  sni: www.biliimg.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇨🇭 瑞士 (Switzerland) 01
+  - 🇵🇭 菲律宾 (Philippines) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇭 瑞士 (Switzerland) 01
+  - 🇵🇭 菲律宾 (Philippines) 01
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

@@ -4,37 +4,34 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 (Taiwan) 01
-  server: 160.187.100.109
-  port: 443
+- name: 🇨🇿 捷克 (Czech) 01
+  server: 187.52.45.179
+  port: 34812
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 127.0.0.1
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 02
-  server: 103.115.109.49
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https://t.me/wangcai2
-  skip-cert-verify: true
+  type: vless
+  uuid: a449d403-11e5-4378-a215-b9b3c1c4e21d
+  tls: true
+  reality-opts:
+    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
+    short-id: 8643513c64b7f35e
+  servername: cz2.jetstoreapp.ru
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7acacc2cc9d3
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇹🇼 中国台湾 (Taiwan) 01
-  - 🇹🇼 中国台湾 (Taiwan) 02
+  - 🇨🇿 捷克 (Czech) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 01
-  - 🇹🇼 中国台湾 (Taiwan) 02
+  - 🇨🇿 捷克 (Czech) 01
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

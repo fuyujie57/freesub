@@ -6,14 +6,21 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 01",
-      "server": "95.174.68.188",
-      "server_port": 14430,
-      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "95.174.68.188"
+      "server": "217.60.132.11",
+      "server_port": 443,
+      "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fra.milas.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg",
+          "short_id": "c787e06189a11366"
         }
       }
     },

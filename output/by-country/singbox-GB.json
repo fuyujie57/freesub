@@ -4,56 +4,31 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇬🇧 英国 (United Kingdom) 01",
-      "server": "188.114.98.0",
-      "server_port": 443,
-      "uuid": "f72a1c13-8f4d-41f8-b481-4b1f753b1f8f",
-      "tls": {
-        "enabled": true,
-        "server_name": "CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-        "headers": {
-          "Host": "CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇬🇧 英国 (United Kingdom) 02",
-      "server": "128.254.186.222",
-      "server_port": 13337,
-      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
-      "tls": {
-        "enabled": true,
-        "server_name": "mother-earth.fyi",
-        "insecure": false
-      }
+      "server": "146.70.46.214",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 03",
-      "server": "uk1.connectsuite.org",
+      "tag": "🇬🇧 英国 (United Kingdom) 02",
+      "server": "lnd.onlysima.com",
       "server_port": 443,
-      "uuid": "fda89998-7e9a-4494-857a-cd0d00661b58",
+      "uuid": "7fea49de-12e9-4a44-adf9-a3ada7ad0cfb",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "uk1.connectsuite.org",
-        "insecure": false,
+        "server_name": "lnd.onlysima.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/cdn-cgi/ws",
-        "headers": {
-          "Host": "uk1.connectsuite.org"
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "b37GrLGzRXFdfchR788vCQHIe4bFPgH0TWgsRWXDUm4",
+          "short_id": ""
         }
       }
     },
@@ -63,8 +38,7 @@
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01",
-        "🇬🇧 英国 (United Kingdom) 02",
-        "🇬🇧 英国 (United Kingdom) 03"
+        "🇬🇧 英国 (United Kingdom) 02"
       ]
     },
     {
@@ -72,8 +46,7 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01",
-        "🇬🇧 英国 (United Kingdom) 02",
-        "🇬🇧 英国 (United Kingdom) 03"
+        "🇬🇧 英国 (United Kingdom) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,53 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01
-  server: panel-silence.snqko10.workers.dev
-  port: 2095
+  server: 82.38.31.157
+  port: 8080
   udp: true
-  type: vless
-  uuid: f81540ad-60b1-4217-ac84-60489b09d0aa
-  network: ws
-  ws-opts:
-    path: ?ed=2048
-    headers:
-      Host: panel-silence.snqko10.workers.dev
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
 - name: 🇳🇱 荷兰 (Netherlands) 02
-  server: 82.38.31.39
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 03
-  server: 82.38.31.165
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 04
-  server: 82.38.31.208
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 05
-  server: 82.38.31.215
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 06
-  server: leviko-nl1514.shopingggg.ir
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 07
-  server: 79.182.70.232
+  server: 79.182.70.220
   port: 443
   udp: true
   type: vless
@@ -61,75 +22,23 @@ proxies:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 08
-  server: 163.172.214.188
-  port: 80
-  udp: true
-  type: vless
-  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: sc-thenetherlands1.09vpn.com
-- name: 🇳🇱 荷兰 (Netherlands) 09
-  server: 144.31.174.8
-  port: 2083
-  udp: true
-  type: vless
-  uuid: 9500bd08-1f96-44ec-b03b-bc6861b6dcb0
-  tls: true
-  servername: onecloudstream.com
-  skip-cert-verify: false
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /vless-ws
-- name: 🇳🇱 荷兰 (Netherlands) 10
-  server: 164.5.225.144
-  port: 443
+- name: 🇳🇱 荷兰 (Netherlands) 03
+  server: 185.86.147.204
+  port: 14443
   udp: true
   type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
   tls: true
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 11
-  server: 1c.hlclub.tech
-  port: 27020
-  udp: true
-  type: vless
-  uuid: d199d953-be71-4e19-807b-7df54286733f
-  tls: true
-  reality-opts:
-    public-key: XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA
-    short-id: 555ac69b22424282
-  servername: 1c.hlclub.tech
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: 🇳🇱 荷兰 (Netherlands) 12
-  server: 168.113.137.79
-  port: 443
-  udp: true
-  type: vless
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
-  tls: true
-  servername: ridge79.nookandladle.xyz
+  servername: ras.rtkdvbr.cc
   skip-cert-verify: false
-  client-fingerprint: safari
   network: ws
   ws-opts:
-    path: /api/ridge/r79-nl
+    path: /euapws
     headers:
-      Host: ridge79.nookandladle.xyz
-- name: 🇳🇱 荷兰 (Netherlands) 13
-  server: 13.141.37.245
+      Host: ras.rtkdvbr.cc
+- name: 🇳🇱 荷兰 (Netherlands) 04
+  server: 201.8.64.253
   port: 443
   udp: true
   type: vless
@@ -139,10 +48,32 @@ proxies:
     public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
     short-id: d3bd772514c87d28
   servername: 717252g.nl8.h1clayd.click
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: 204adda7e3da
+- name: 🇳🇱 荷兰 (Netherlands) 05
+  server: 82.38.31.189
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 荷兰 (Netherlands) 06
+  server: a5f590g.nl26.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  reality-opts:
+    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
+    short-id: fc8e5fe34703dbb7
+  servername: a5f590g.nl26.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 929bd1552ca3
 proxy-groups:
 - name: PROXIES
   type: select
@@ -155,13 +86,6 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 04
   - 🇳🇱 荷兰 (Netherlands) 05
   - 🇳🇱 荷兰 (Netherlands) 06
-  - 🇳🇱 荷兰 (Netherlands) 07
-  - 🇳🇱 荷兰 (Netherlands) 08
-  - 🇳🇱 荷兰 (Netherlands) 09
-  - 🇳🇱 荷兰 (Netherlands) 10
-  - 🇳🇱 荷兰 (Netherlands) 11
-  - 🇳🇱 荷兰 (Netherlands) 12
-  - 🇳🇱 荷兰 (Netherlands) 13
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -173,13 +97,6 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 04
   - 🇳🇱 荷兰 (Netherlands) 05
   - 🇳🇱 荷兰 (Netherlands) 06
-  - 🇳🇱 荷兰 (Netherlands) 07
-  - 🇳🇱 荷兰 (Netherlands) 08
-  - 🇳🇱 荷兰 (Netherlands) 09
-  - 🇳🇱 荷兰 (Netherlands) 10
-  - 🇳🇱 荷兰 (Netherlands) 11
-  - 🇳🇱 荷兰 (Netherlands) 12
-  - 🇳🇱 荷兰 (Netherlands) 13
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

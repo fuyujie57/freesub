@@ -5,17 +5,11 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01
-  server: 65.109.182.74
-  port: 8585
-  udp: true
-  type: vless
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-- name: 🇫🇮 芬兰 (Finland) 02
   server: 196.196.204.171
   port: 443
   udp: true
   type: vless
-  uuid: 804a5943-d73a-4961-aebc-aa73c8d6515c
+  uuid: e21179eb-07f0-4ca9-85ad-85abb02f5275
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -23,19 +17,6 @@ proxies:
     short-id: e4df9a46ae4246b7
   servername: f0d6a8t.fi11.hopnode.icu
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 03
-  server: 77.83.247.149
-  port: 443
-  udp: true
-  type: vless
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -43,16 +24,12 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇫🇮 芬兰 (Finland) 01
-  - 🇫🇮 芬兰 (Finland) 02
-  - 🇫🇮 芬兰 (Finland) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇫🇮 芬兰 (Finland) 01
-  - 🇫🇮 芬兰 (Finland) 02
-  - 🇫🇮 芬兰 (Finland) 03
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
