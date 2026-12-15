@@ -4,58 +4,71 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 (Singapore) 01",
-      "server": "sg.sth-outline.giize.com",
-      "server_port": 1081,
-      "method": "chacha20-ietf-poly1305",
-      "password": "-W2B5aIckISJpMBMz-NaTw"
-    },
-    {
       "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 02",
-      "server": "5.75.195.83",
-      "server_port": 56879,
-      "uuid": "57706df6-58d8-4441-b7e3-bfb266b3aa8d",
+      "tag": "🇸🇬 新加坡 (Singapore) 01",
+      "server": "help1.digikala-aparat-zula.com",
+      "server_port": 443,
+      "uuid": "20e565e1-3858-40bf-94e8-4ec9624fc985",
       "tls": {
         "enabled": true,
-        "server_name": "bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev",
-        "insecure": false
+        "server_name": "wallweb8.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "ws",
-        "path": "/@Marisa_kristifp=chrome",
+        "path": "/",
         "headers": {
-          "Host": "bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev"
+          "Host": "wallweb8.pages.dev"
         }
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 (Singapore) 03",
-      "server": "128.199.172.224",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
       "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 04",
-      "server": "sg.075661.xyz",
-      "server_port": 47776,
-      "uuid": "7d4a8e01-a063-4745-a791-e24233a14a5d",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇸🇬 新加坡 (Singapore) 02",
+      "server": "57.129.130.57",
+      "server_port": 52014,
+      "uuid": "47ba5dc6-8961-48a0-8b54-f57ec524627a",
       "tls": {
         "enabled": true,
-        "server_name": "yahoo.com",
+        "server_name": "jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/@Marisa_kristi",
+        "headers": {
+          "Host": "jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇬 新加坡 (Singapore) 03",
+      "server": "85.206.161.209",
+      "server_port": 443,
+      "uuid": "20e565e1-3858-40bf-94e8-4ec9624fc985",
+      "tls": {
+        "enabled": true,
+        "server_name": "wallweb8.pages.dev",
+        "insecure": false,
+        "utls": {
           "enabled": true,
-          "public_key": "-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM",
-          "short_id": "d819a4be9016"
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "wallweb8.pages.dev"
         }
       }
     },
@@ -66,8 +79,7 @@
         "auto",
         "🇸🇬 新加坡 (Singapore) 01",
         "🇸🇬 新加坡 (Singapore) 02",
-        "🇸🇬 新加坡 (Singapore) 03",
-        "🇸🇬 新加坡 (Singapore) 04"
+        "🇸🇬 新加坡 (Singapore) 03"
       ]
     },
     {
@@ -76,8 +88,7 @@
       "outbounds": [
         "🇸🇬 新加坡 (Singapore) 01",
         "🇸🇬 新加坡 (Singapore) 02",
-        "🇸🇬 新加坡 (Singapore) 03",
-        "🇸🇬 新加坡 (Singapore) 04"
+        "🇸🇬 新加坡 (Singapore) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

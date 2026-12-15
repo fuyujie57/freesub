@@ -5,25 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇿🇦 南非 (South Africa) 01",
-      "server": "187.55.160.179",
+      "tag": "🇸🇪 瑞典 (Sweden) 01",
+      "server": "196.196.148.227",
       "server_port": 443,
-      "uuid": "64823d63-d6d6-4d49-8e21-980bf0a029e1",
+      "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
       "tls": {
         "enabled": true,
-        "server_name": "alder-fen.cdn.cachefleet.com",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "6d0d3ct.se5.h1clayd.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+          "short_id": "5d790b096b251cd7"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "lqf494l6wg00q71y"
       }
     },
     {
@@ -31,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇿🇦 南非 (South Africa) 01"
+        "🇸🇪 瑞典 (Sweden) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇿🇦 南非 (South Africa) 01"
+        "🇸🇪 瑞典 (Sweden) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,17 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01
-  server: 151.245.106.49
+  server: 152.70.237.123
   port: 2053
   udp: true
-  type: vless
-  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
-  tls: true
-  reality-opts:
-    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
-    short-id: c78cf8492031bfb0
-  servername: www.cloudflare.com
-  client-fingerprint: ios
+  type: hysteria2
+  password: maintell
+  sni: bing.comsocks5%3a%2f%2f152.70.237.238%3a3128
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select

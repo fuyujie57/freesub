@@ -4,17 +4,28 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 01",
-      "server": "66.163.117.245",
+      "server": "188.114.98.0",
       "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "n87cM0Lv7Y3T"
+      "uuid": "f72a1c13-8f4d-41f8-b481-4b1f753b1f8f",
+      "tls": {
+        "enabled": true,
+        "server_name": "CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+        "headers": {
+          "Host": "CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev"
+        }
+      }
     },
     {
       "type": "hysteria2",
       "tag": "🇬🇧 英国 (United Kingdom) 02",
-      "server": "128.254.186.113",
+      "server": "128.254.186.222",
       "server_port": 13337,
       "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
       "tls": {
@@ -24,19 +35,26 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 03",
-      "server": "46.250.240.80",
-      "server_port": 8446,
-      "password": "capadm107b6b31:x9lCXcevA4axCKSgEcx3iJIR",
+      "server": "uk1.connectsuite.org",
+      "server_port": 443,
+      "uuid": "fda89998-7e9a-4494-857a-cd0d00661b58",
       "tls": {
         "enabled": true,
-        "server_name": "vpn.local",
-        "insecure": true
+        "server_name": "uk1.connectsuite.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
-      "obfs": {
-        "type": "salamander",
-        "password": "dAvsa04Tjjfej8zK"
+      "transport": {
+        "type": "ws",
+        "path": "/cdn-cgi/ws",
+        "headers": {
+          "Host": "uk1.connectsuite.org"
+        }
       }
     },
     {

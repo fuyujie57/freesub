@@ -4,32 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇿🇦 南非 (South Africa) 01
-  server: 187.55.160.179
+- name: 🇸🇪 瑞典 (Sweden) 01
+  server: 196.196.148.227
   port: 443
   udp: true
   type: vless
-  uuid: 64823d63-d6d6-4d49-8e21-980bf0a029e1
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   tls: true
-  servername: alder-fen.cdn.cachefleet.com
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: lqf494l6wg00q71y
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇿🇦 南非 (South Africa) 01
+  - 🇸🇪 瑞典 (Sweden) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇿🇦 南非 (South Africa) 01
+  - 🇸🇪 瑞典 (Sweden) 01
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
