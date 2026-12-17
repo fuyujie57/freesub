@@ -5,26 +5,25 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 01",
-      "server": "187.52.45.179",
-      "server_port": 34812,
-      "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
+      "tag": "🇨🇭 瑞士 (Switzerland) 01",
+      "server": "194.147.173.117",
+      "server_port": 443,
+      "uuid": "fda89998-7e9a-4494-857a-cd0d00661b58",
       "tls": {
         "enabled": true,
-        "server_name": "cz2.jetstoreapp.ru",
+        "server_name": "uk1.connectsuite.org",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU",
-          "short_id": "8643513c64b7f35e"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "7acacc2cc9d3"
+        "type": "ws",
+        "path": "/cdn-cgi/ws",
+        "headers": {
+          "Host": "uk1.connectsuite.org"
+        }
       }
     },
     {
@@ -32,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 (Czech) 01"
+        "🇨🇭 瑞士 (Switzerland) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 (Czech) 01"
+        "🇨🇭 瑞士 (Switzerland) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

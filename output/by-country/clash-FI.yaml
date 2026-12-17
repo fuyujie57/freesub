@@ -5,18 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01
-  server: 196.196.204.171
-  port: 443
+  server: 107.149.35.15
+  port: 11371
   udp: true
-  type: vless
-  uuid: e21179eb-07f0-4ca9-85ad-85abb02f5275
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
-    short-id: e4df9a46ae4246b7
-  servername: f0d6a8t.fi11.hopnode.icu
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select

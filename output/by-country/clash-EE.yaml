@@ -4,27 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇭 菲律宾 (Philippines) 01
-  server: op.bcv1.com
-  port: 11000
+- name: 🇪🇪 爱沙尼亚 (Estonia) 01
+  server: render.com
+  port: 2095
   udp: true
-  type: trojan
-  password: 38208e6f-9957-403d-a363-ab64e9664262
-  sni: www.biliimg.com
-  skip-cert-verify: true
+  type: vless
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇵🇭 菲律宾 (Philippines) 01
+  - 🇪🇪 爱沙尼亚 (Estonia) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇭 菲律宾 (Philippines) 01
+  - 🇪🇪 爱沙尼亚 (Estonia) 01
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

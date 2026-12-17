@@ -4,19 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vmess",
       "tag": "🇪🇸 西班牙 (Spain) 01",
-      "server": "212.227.235.66",
-      "server_port": 8445,
-      "password": "capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9",
+      "server": "80.174.120.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "vpn.local",
-        "insecure": true
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "BRSoROSPGCIHlaUB"
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
