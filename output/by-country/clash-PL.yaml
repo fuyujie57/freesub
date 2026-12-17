@@ -5,30 +5,25 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: 31.59.159.28
+  server: 217.30.10.44
+  port: 9099
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 7heRqkPG3hg4UnRm
+- name: 🇵🇱 波兰 (Poland) 02
+  server: 82.118.22.161
   port: 443
   udp: true
   type: vless
-  uuid: a341fa62-790d-47d5-919d-33d7c183b9a1
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 02
-  server: 0dbe20t.pl9.pellwick.top
-  port: 443
-  udp: true
-  type: vless
-  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
-  tls: true
-  reality-opts:
-    public-key: NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM
-    short-id: a0b179dd8354b7b2
-  servername: 0dbe20t.pl9.pellwick.top
-  client-fingerprint: firefox
+    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
+    short-id: fa3ea655619a3e78
+  servername: www.cloudflare.com
+  client-fingerprint: safari
 proxy-groups:
 - name: PROXIES
   type: select

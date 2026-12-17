@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01
-  server: render.com
+  server: 104.18.139.67
   port: 2095
   udp: true
   type: vless

@@ -6,47 +6,40 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01",
-      "server": "178.130.46.77",
+      "server": "16db6ag.al4.quillpoint.pics",
       "server_port": 443,
-      "uuid": "f4e6c89d-42e8-4a96-9a29-99645f97f755",
-      "flow": "xtls-rprx-vision",
+      "uuid": "878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed",
       "tls": {
         "enabled": true,
-        "server_name": "www.netlify.com",
+        "server_name": "16db6ag.al4.quillpoint.pics",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do",
-          "short_id": "a0965d38b04e"
+          "public_key": "lb-AtGh3MNeX7us18edp7ubkz00e3yFP2mvMfzqUlm4",
+          "short_id": "08b09515275de194"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "3607f5fbd416"
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01",
-        "🇷🇺 俄罗斯 (Russia) 02"
+        "🇷🇺 俄罗斯 (Russia) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01",
-        "🇷🇺 俄罗斯 (Russia) 02"
+        "🇷🇺 俄罗斯 (Russia) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

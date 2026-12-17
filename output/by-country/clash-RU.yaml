@@ -5,25 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01
-  server: 178.130.46.77
+  server: 16db6ag.al4.quillpoint.pics
   port: 443
   udp: true
   type: vless
-  uuid: f4e6c89d-42e8-4a96-9a29-99645f97f755
-  flow: xtls-rprx-vision
+  uuid: 878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed
   tls: true
   reality-opts:
-    public-key: 3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do
-    short-id: a0965d38b04e
-  servername: www.netlify.com
+    public-key: lb-AtGh3MNeX7us18edp7ubkz00e3yFP2mvMfzqUlm4
+    short-id: 08b09515275de194
+  servername: 16db6ag.al4.quillpoint.pics
   client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 02
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 3607f5fbd416
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,14 +26,12 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇷🇺 俄罗斯 (Russia) 01
-  - 🇷🇺 俄罗斯 (Russia) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01
-  - 🇷🇺 俄罗斯 (Russia) 02
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
