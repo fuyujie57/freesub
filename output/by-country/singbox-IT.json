@@ -4,57 +4,33 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 01",
-      "server": "81.22.36.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 02",
-      "server": "202.50.253.27",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 03",
-      "server": "202.50.253.81",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 04",
-      "server": "91.201.65.122",
-      "server_port": 9097,
-      "method": "aes-256-cfb",
-      "password": "Sn5B7jTqr76aCJT8"
-    },
-    {
       "type": "vless",
-      "tag": "🇮🇹 意大利 (Italy) 05",
-      "server": "82.118.16.189",
-      "server_port": 443,
-      "uuid": "29f178f7-f96f-46ba-8fc0-bbcd690ba788",
+      "tag": "🇮🇹 意大利 (Italy) 01",
+      "server": "81.22.36.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4",
-          "short_id": "1e9a49dd374c1191"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 (Italy) 02",
+      "server": "91.201.65.122",
+      "server_port": 9002,
+      "method": "aes-256-cfb",
+      "password": "b8KkNDjEd5QqFyRm"
     },
     {
       "type": "selector",
@@ -62,10 +38,7 @@
       "outbounds": [
         "auto",
         "🇮🇹 意大利 (Italy) 01",
-        "🇮🇹 意大利 (Italy) 02",
-        "🇮🇹 意大利 (Italy) 03",
-        "🇮🇹 意大利 (Italy) 04",
-        "🇮🇹 意大利 (Italy) 05"
+        "🇮🇹 意大利 (Italy) 02"
       ]
     },
     {
@@ -73,10 +46,7 @@
       "tag": "auto",
       "outbounds": [
         "🇮🇹 意大利 (Italy) 01",
-        "🇮🇹 意大利 (Italy) 02",
-        "🇮🇹 意大利 (Italy) 03",
-        "🇮🇹 意大利 (Italy) 04",
-        "🇮🇹 意大利 (Italy) 05"
+        "🇮🇹 意大利 (Italy) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
