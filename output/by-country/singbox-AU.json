@@ -4,16 +4,19 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 01",
-      "server": "78.105.114.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "hysteria2",
+      "tag": "🇦🇺 澳大利亚 (Australia) 01",
+      "server": "159.13.55.48",
+      "server_port": 20000,
+      "password": "b42d90fa667942aebc734d60",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "hy2-au2.whuiy.xyz",
         "insecure": false
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "b42d90fa667942aebc734d60"
       }
     },
     {
@@ -21,14 +24,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇴 哥伦比亚 (Colombia) 01"
+        "🇦🇺 澳大利亚 (Australia) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇴 哥伦比亚 (Colombia) 01"
+        "🇦🇺 澳大利亚 (Australia) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

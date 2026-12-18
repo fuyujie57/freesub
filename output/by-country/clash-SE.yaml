@@ -5,30 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01
-  server: 144.31.179.135
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
-    short-id: cc981b746a300649
-  servername: www.samsung.com
-  client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 02
-  server: 85.117.240.159
+  server: 82.24.154.159
   port: 443
   udp: true
   type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   tls: true
   reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: chrome
+    public-key: -9BjhPAeRI9jVCSDQ_R0ZL_TQMqwOymyiWe0mgyH-S4
+    short-id: f1ef7dc0c7792a28
+  servername: 62901fg.se1.tidalnest.shop
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 6017dcf0f4ca
+- name: 🇸🇪 瑞典 (Sweden) 02
+  server: 151.247.88.44
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select

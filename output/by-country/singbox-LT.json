@@ -5,29 +5,29 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 01",
-      "server": "217.30.10.44",
-      "server_port": 9063,
+      "tag": "🇱🇹 立陶宛 (Lithuania) 01",
+      "server": "195.238.126.20",
+      "server_port": 9086,
       "method": "aes-256-cfb",
-      "password": "aQqJbtwFGcCCaeL3"
+      "password": "37Z4TFCYhfxcpc9Q"
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 02",
-      "server": "82.41.162.10",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 02",
+      "server": "45.15.179.54",
       "server_port": 443,
-      "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
+      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
       "tls": {
         "enabled": true,
-        "server_name": "0dbe20t.pl9.pellwick.top",
+        "server_name": "bdc5a0t.lt4.h1clayd.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM",
-          "short_id": "a0b179dd8354b7b2"
+          "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
+          "short_id": "0b7a02ad3ef5b4e3"
         }
       }
     },
@@ -36,16 +36,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02"
+        "🇱🇹 立陶宛 (Lithuania) 01",
+        "🇱🇹 立陶宛 (Lithuania) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02"
+        "🇱🇹 立陶宛 (Lithuania) 01",
+        "🇱🇹 立陶宛 (Lithuania) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
