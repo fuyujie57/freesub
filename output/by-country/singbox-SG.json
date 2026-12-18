@@ -4,29 +4,27 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇸🇬 新加坡 (Singapore) 01",
-      "server": "178.83.114.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "107.191.53.86",
+      "server_port": 4798,
+      "uuid": "d179de72-acc9-4a72-836e-d0632a78fde7",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev",
         "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/@Marisa_kristi",
+        "headers": {
+          "Host": "5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev"
+        }
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 (Singapore) 02",
-      "server": "128.1.186.73",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
       "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 03",
+      "tag": "🇸🇬 新加坡 (Singapore) 02",
       "server": "178.83.114.114",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -38,36 +36,21 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 04",
-      "server": "178.83.114.69",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇸🇬 新加坡 (Singapore) 05",
-      "server": "43.163.97.118",
-      "server_port": 8443,
-      "uuid": "e64815c8-fb92-47aa-874c-fe34fa750ae7",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇸🇬 新加坡 (Singapore) 03",
+      "server": "142.91.101.39",
+      "server_port": 627,
+      "uuid": "259253f0-1c3e-42e3-a12e-2badd0a1f5bb",
       "tls": {
         "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc",
-          "short_id": "0123456789abcdef"
+        "server_name": "3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/@Marisa_kristi",
+        "headers": {
+          "Host": "3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev"
         }
       }
     },
@@ -78,9 +61,7 @@
         "auto",
         "🇸🇬 新加坡 (Singapore) 01",
         "🇸🇬 新加坡 (Singapore) 02",
-        "🇸🇬 新加坡 (Singapore) 03",
-        "🇸🇬 新加坡 (Singapore) 04",
-        "🇸🇬 新加坡 (Singapore) 05"
+        "🇸🇬 新加坡 (Singapore) 03"
       ]
     },
     {
@@ -89,9 +70,7 @@
       "outbounds": [
         "🇸🇬 新加坡 (Singapore) 01",
         "🇸🇬 新加坡 (Singapore) 02",
-        "🇸🇬 新加坡 (Singapore) 03",
-        "🇸🇬 新加坡 (Singapore) 04",
-        "🇸🇬 新加坡 (Singapore) 05"
+        "🇸🇬 新加坡 (Singapore) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

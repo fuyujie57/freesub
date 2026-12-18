@@ -4,24 +4,82 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇩🇪 德国 (Germany) 01",
-      "server": "64.204.147.9",
+      "server": "104.26.0.1",
+      "server_port": 443,
+      "uuid": "e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f",
+      "tls": {
+        "enabled": true,
+        "server_name": "ezaccess-project-f62c30.pages.dev",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=",
+        "headers": {
+          "Host": "ezaccess-project-f62c30.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 02",
+      "server": "54.155.125.202",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 03",
+      "server": "13.39.158.181",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 04",
+      "server": "178.208.179.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 02",
-      "server": "51.44.163.64",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+      "tag": "🇩🇪 德国 (Germany) 05",
+      "server": "79.127.141.106",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 06",
+      "server": "152.233.20.230",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 07",
+      "server": "146.70.20.147",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
       "type": "vmess",
-      "tag": "🇩🇪 德国 (Germany) 03",
+      "tag": "🇩🇪 德国 (Germany) 08",
       "server": "62.60.217.179",
       "server_port": 7777,
       "uuid": "27848739-7e62-4138-9fd3-938a63964b6b",
@@ -32,93 +90,35 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 04",
-      "server": "3.10.116.162",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 05",
-      "server": "18.171.166.6",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇩🇪 德国 (Germany) 06",
-      "server": "hhhhh.apruxdomain.lol",
-      "server_port": 443,
-      "password": "t2lvBYjIC4MotWkAiOwURbQKd25rtE3O",
-      "tls": {
-        "enabled": true,
-        "server_name": "hhhhh.apruxdomain.lol",
-        "insecure": true
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "qtcRpbf5MPDoZwa2cjpDv5c3"
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 07",
-      "server": "79.127.141.106",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 08",
-      "server": "a77dd6g.de-p1.pebblynn.pics",
-      "server_port": 443,
-      "uuid": "878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed",
-      "tls": {
-        "enabled": true,
-        "server_name": "a77dd6g.de-p1.pebblynn.pics",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "9VCoN8S1jmEYue5EV7w4vni0rZrH1EK2VGWcxfMmKBs",
-          "short_id": "852fc23ffbbaba80"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "e428db270c25"
-      }
-    },
-    {
       "type": "vless",
       "tag": "🇩🇪 德国 (Germany) 09",
-      "server": "c13106t.de1.safetunn.shop",
-      "server_port": 443,
-      "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
-      "tls": {
-        "enabled": true,
-        "server_name": "c13106t.de1.safetunn.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "x38D4D6Zy5NGwrhVbv-awbv5-axt_AXcR02vnrFbvgc",
-          "short_id": "211d577f57ace234"
+      "server": "ov-germany1.09vpn.com",
+      "server_port": 80,
+      "uuid": "18535741-e8b3-4b43-9348-785b55936751",
+      "transport": {
+        "type": "ws",
+        "path": "/vless/",
+        "headers": {
+          "Host": "ov-germany1.09vpn.com"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇩🇪 德国 (Germany) 10",
-      "server": "104.17.139.193",
+      "server": "46.62.152.237",
+      "server_port": 8009,
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
+      "tls": {
+        "enabled": true,
+        "server_name": "hy.cksurge.ir",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 11",
+      "server": "188.114.99.137",
       "server_port": 2083,
       "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
       "tls": {
@@ -138,6 +138,28 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 12",
+      "server": "api2.safebridge.ir",
+      "server_port": 8443,
+      "uuid": "9955847f-fa71-4179-8123-1a30c275f51a",
+      "tls": {
+        "enabled": true,
+        "server_name": "uk.safebridge.ir",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "uk.safebridge.ir"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -151,7 +173,9 @@
         "🇩🇪 德国 (Germany) 07",
         "🇩🇪 德国 (Germany) 08",
         "🇩🇪 德国 (Germany) 09",
-        "🇩🇪 德国 (Germany) 10"
+        "🇩🇪 德国 (Germany) 10",
+        "🇩🇪 德国 (Germany) 11",
+        "🇩🇪 德国 (Germany) 12"
       ]
     },
     {
@@ -167,7 +191,9 @@
         "🇩🇪 德国 (Germany) 07",
         "🇩🇪 德国 (Germany) 08",
         "🇩🇪 德国 (Germany) 09",
-        "🇩🇪 德国 (Germany) 10"
+        "🇩🇪 德国 (Germany) 10",
+        "🇩🇪 德国 (Germany) 11",
+        "🇩🇪 德国 (Germany) 12"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

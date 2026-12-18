@@ -5,12 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01
-  server: 108.181.121.178
-  port: 443
+  server: 5.188.181.201
+  port: 9027
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
+  cipher: aes-256-cfb
+  password: EXN3S3eQpjE7EJu8
 proxy-groups:
 - name: PROXIES
   type: select

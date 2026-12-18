@@ -4,27 +4,46 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "trojan",
       "tag": "🇷🇺 俄罗斯 (Russia) 01",
-      "server": "16db6ag.al4.quillpoint.pics",
-      "server_port": 443,
-      "uuid": "878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed",
+      "server": "185.86.145.142",
+      "server_port": 10458,
+      "password": "7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr",
       "tls": {
         "enabled": true,
-        "server_name": "16db6ag.al4.quillpoint.pics",
+        "server_name": "ru1.quickgo.cc",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02",
+      "server": "78.159.240.11",
+      "server_port": 445,
+      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
+      "tls": {
+        "enabled": true,
+        "server_name": "passport.yandex.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "lb-AtGh3MNeX7us18edp7ubkz00e3yFP2mvMfzqUlm4",
-          "short_id": "08b09515275de194"
+          "public_key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
+          "short_id": ""
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "3607f5fbd416"
+        "service_name": "grpc"
       }
     },
     {
@@ -32,14 +51,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01"
+        "🇷🇺 俄罗斯 (Russia) 01",
+        "🇷🇺 俄罗斯 (Russia) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01"
+        "🇷🇺 俄罗斯 (Russia) 01",
+        "🇷🇺 俄罗斯 (Russia) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

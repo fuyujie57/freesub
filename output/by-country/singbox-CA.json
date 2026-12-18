@@ -6,7 +6,7 @@
     {
       "type": "vmess",
       "tag": "🇨🇦 加拿大 (Canada) 01",
-      "server": "178.93.212.116",
+      "server": "178.93.212.161",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -19,7 +19,7 @@
     {
       "type": "vmess",
       "tag": "🇨🇦 加拿大 (Canada) 02",
-      "server": "178.93.212.51",
+      "server": "178.93.212.159",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -30,21 +30,12 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 03",
-      "server": "138.197.141.58",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇨🇦 加拿大 (Canada) 01",
-        "🇨🇦 加拿大 (Canada) 02",
-        "🇨🇦 加拿大 (Canada) 03"
+        "🇨🇦 加拿大 (Canada) 02"
       ]
     },
     {
@@ -52,8 +43,7 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇦 加拿大 (Canada) 01",
-        "🇨🇦 加拿大 (Canada) 02",
-        "🇨🇦 加拿大 (Canada) 03"
+        "🇨🇦 加拿大 (Canada) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

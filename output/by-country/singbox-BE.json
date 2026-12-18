@@ -6,8 +6,8 @@
     {
       "type": "vmess",
       "tag": "🇧🇪 比利时 (Belgium) 01",
-      "server": "82.152.192.21",
-      "server_port": 11371,
+      "server": "82.152.192.161",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -19,7 +19,7 @@
     {
       "type": "vmess",
       "tag": "🇧🇪 比利时 (Belgium) 02",
-      "server": "82.152.192.38",
+      "server": "82.152.192.118",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
