@@ -3,23 +3,23 @@
     "self/v2ray.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 170,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 189,
+      "last_run_date": "2026-12-19"
     },
     "self/verified.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 170,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 189,
+      "last_run_date": "2026-12-19"
     },
     "self/mypool.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
+      "last_good_date": "2026-12-19",
       "last_compliant": 23,
-      "last_run_date": "2026-12-18"
+      "last_run_date": "2026-12-19"
     },
     "self/by-country/AU.txt": {
       "low_streak": 3,
@@ -60,9 +60,9 @@
     "self/by-country/DE.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 18,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 15,
+      "last_run_date": "2026-12-19"
     },
     "self/by-country/EE.txt": {
       "low_streak": 3,
@@ -150,9 +150,9 @@
     "self/by-country/NL.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_compliant": 10,
-      "last_run_date": "2026-12-18",
-      "last_good_date": "2026-12-18"
+      "last_compliant": 8,
+      "last_run_date": "2026-12-19",
+      "last_good_date": "2026-12-19"
     },
     "self/by-country/NO.txt": {
       "low_streak": 3,
@@ -211,9 +211,9 @@
     "self/by-country/US.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 75,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 74,
+      "last_run_date": "2026-12-19"
     },
     "self/by-country/clash-AU.yaml": {
       "low_streak": 3,
@@ -254,9 +254,9 @@
     "self/by-country/clash-DE.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 18,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 15,
+      "last_run_date": "2026-12-19"
     },
     "self/by-country/clash-EE.yaml": {
       "low_streak": 3,
@@ -344,9 +344,9 @@
     "self/by-country/clash-NL.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_compliant": 10,
-      "last_run_date": "2026-12-18",
-      "last_good_date": "2026-12-18"
+      "last_compliant": 8,
+      "last_run_date": "2026-12-19",
+      "last_good_date": "2026-12-19"
     },
     "self/by-country/clash-NO.yaml": {
       "low_streak": 3,
@@ -405,9 +405,9 @@
     "self/by-country/clash-US.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 75,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 74,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-AE.yaml": {
       "low_streak": 2,
@@ -419,72 +419,78 @@
     "au/clash-AU.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
+      "last_good_date": "2026-12-19",
       "last_compliant": 38,
-      "last_run_date": "2026-12-18"
+      "last_run_date": "2026-12-19"
     },
     "au/clash-CA.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 83,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 96,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-CH.yaml": {
-      "low_streak": 0,
-      "last_low_date": "",
+      "low_streak": 1,
+      "last_low_date": "2026-12-19",
       "last_good_date": "2026-12-18",
-      "last_compliant": 5,
-      "last_run_date": "2026-12-18"
+      "last_compliant": 2,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-DE.yaml": {
-      "low_streak": 1,
-      "last_low_date": "2026-12-18",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 1,
-      "last_run_date": "2026-12-18"
+      "low_streak": 0,
+      "last_low_date": "",
+      "last_good_date": "2026-12-19",
+      "last_compliant": 6,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-ES.yaml": {
-      "low_streak": 1,
-      "last_low_date": "2026-12-18",
+      "low_streak": 2,
+      "last_low_date": "2026-12-19",
       "last_compliant": 1,
-      "last_run_date": "2026-12-18",
+      "last_run_date": "2026-12-19",
       "last_good_date": "2026-12-16"
     },
     "au/clash-FI.yaml": {
-      "low_streak": 2,
-      "last_low_date": "2026-12-18",
+      "low_streak": 3,
+      "last_low_date": "2026-12-19",
       "last_compliant": 1,
-      "last_run_date": "2026-12-18",
-      "last_good_date": "2026-12-17"
+      "last_run_date": "2026-12-19",
+      "last_good_date": "2026-12-17",
+      "disabled": true,
+      "disabled_date": "2026-12-19",
+      "disabled_reason": "连续3天合规节点<5"
     },
     "au/clash-FR.yaml": {
-      "low_streak": 1,
-      "last_low_date": "2026-12-18",
+      "low_streak": 2,
+      "last_low_date": "2026-12-19",
       "last_good_date": "2026-12-17",
-      "last_compliant": 3,
-      "last_run_date": "2026-12-18"
+      "last_compliant": 2,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-GB.yaml": {
-      "low_streak": 1,
-      "last_low_date": "2026-12-18",
+      "low_streak": 2,
+      "last_low_date": "2026-12-19",
       "last_good_date": "2026-12-18",
       "last_compliant": 1,
-      "last_run_date": "2026-12-18"
+      "last_run_date": "2026-12-19"
     },
     "au/clash-HK.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 110,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 112,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-IN.yaml": {
-      "low_streak": 2,
-      "last_low_date": "2026-12-18",
+      "low_streak": 3,
+      "last_low_date": "2026-12-19",
       "last_good_date": "2026-12-17",
-      "last_compliant": 1,
-      "last_run_date": "2026-12-18"
+      "last_compliant": 2,
+      "last_run_date": "2026-12-19",
+      "disabled": true,
+      "disabled_date": "2026-12-19",
+      "disabled_reason": "连续3天合规节点<5"
     },
     "au/clash-IT.yaml": {
       "low_streak": 1,
@@ -496,16 +502,16 @@
     "au/clash-JP.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 185,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 214,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-KR.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
+      "last_good_date": "2026-12-19",
       "last_compliant": 47,
-      "last_run_date": "2026-12-18"
+      "last_run_date": "2026-12-19"
     },
     "au/clash-LV.yaml": {
       "low_streak": 3,
@@ -526,11 +532,11 @@
       "disabled_reason": "连续3天合规节点<5"
     },
     "au/clash-NL.yaml": {
-      "low_streak": 1,
-      "last_low_date": "2026-12-18",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 1,
-      "last_run_date": "2026-12-18"
+      "low_streak": 0,
+      "last_low_date": "",
+      "last_good_date": "2026-12-19",
+      "last_compliant": 7,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-PL.yaml": {
       "low_streak": 3,
@@ -561,58 +567,58 @@
     "au/clash-SG.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 410,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 388,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-TH.yaml": {
-      "low_streak": 0,
-      "last_low_date": "",
+      "low_streak": 1,
+      "last_low_date": "2026-12-19",
       "last_good_date": "2026-12-18",
-      "last_compliant": 7,
-      "last_run_date": "2026-12-18"
+      "last_compliant": 4,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-TW.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 9,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 13,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-US.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 1087,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 1049,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-0001.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_compliant": 1111,
-      "last_run_date": "2026-12-18",
-      "last_good_date": "2026-12-18"
+      "last_compliant": 1202,
+      "last_run_date": "2026-12-19",
+      "last_good_date": "2026-12-19"
     },
     "au/clash-0002.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 1459,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 1555,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-0003.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 1392,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 1430,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-0004.yaml": {
-      "low_streak": 1,
-      "last_low_date": "2026-12-18",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 1,
-      "last_run_date": "2026-12-18"
+      "low_streak": 0,
+      "last_low_date": "",
+      "last_good_date": "2026-12-19",
+      "last_compliant": 947,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-0005.yaml": {
       "low_streak": 3,
@@ -625,60 +631,60 @@
       "disabled_reason": "连续3天合规节点<5"
     },
     "au/clash-0006.yaml": {
-      "low_streak": 1,
-      "last_low_date": "2026-12-18",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 1,
-      "last_run_date": "2026-12-18"
+      "low_streak": 0,
+      "last_low_date": "",
+      "last_good_date": "2026-12-19",
+      "last_compliant": 1934,
+      "last_run_date": "2026-12-19"
     },
     "au/clash.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 1991,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 1988,
+      "last_run_date": "2026-12-19"
     },
     "au/v2ray-base64.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 1991,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 1988,
+      "last_run_date": "2026-12-19"
     },
     "chengaopan/nodes.yml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 240,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 242,
+      "last_run_date": "2026-12-19"
     },
     "chengaopan/nodes.meta.yml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 307,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 312,
+      "last_run_date": "2026-12-19"
     },
     "cbusifabcap/URI.yml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 3332,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 3813,
+      "last_run_date": "2026-12-19"
     },
     "shaoyouvip/base64.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
+      "last_good_date": "2026-12-19",
       "last_compliant": 7,
-      "last_run_date": "2026-12-18"
+      "last_run_date": "2026-12-19"
     },
     "snakem982/v2ray-2.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
+      "last_good_date": "2026-12-19",
       "last_compliant": 64,
-      "last_run_date": "2026-12-18"
+      "last_run_date": "2026-12-19"
     },
     "awesome-vpn/ledger.json": {
       "low_streak": 3,
@@ -692,58 +698,58 @@
     "awesome-vpn/clash.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 30,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 20,
+      "last_run_date": "2026-12-19"
     },
     "yy1588133/v2ray.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 985,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 949,
+      "last_run_date": "2026-12-19"
     },
     "yy1588133/clash.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 985,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 949,
+      "last_run_date": "2026-12-19"
     },
     "masitankitavim-ux/nodes.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 600,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 467,
+      "last_run_date": "2026-12-19"
     },
     "masitankitavim-ux/clash.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 600,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 467,
+      "last_run_date": "2026-12-19"
     },
     "llcvds/gh-nodes/sub.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 858,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 855,
+      "last_run_date": "2026-12-19"
     },
     "guxia66898/v2ray.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
+      "last_good_date": "2026-12-19",
       "last_compliant": 30,
-      "last_run_date": "2026-12-18"
+      "last_run_date": "2026-12-19"
     },
     "zejiahuang/clash-daily.yaml": {
-      "low_streak": 0,
-      "last_low_date": "",
+      "low_streak": 1,
+      "last_low_date": "2026-12-19",
       "last_good_date": "2026-12-18",
-      "last_compliant": 47,
-      "last_run_date": "2026-12-18"
+      "last_compliant": 0,
+      "last_run_date": "2026-12-19"
     },
     "kooker/all.yaml": {
       "low_streak": 3,
@@ -758,72 +764,72 @@
     "0xRadikal/all-clash.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 11788,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 11907,
+      "last_run_date": "2026-12-19"
     },
     "0xRadikal/all-configs.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 11812,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 11931,
+      "last_run_date": "2026-12-19"
     },
     "0xRadikal/heavy-clash.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 4795,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 4813,
+      "last_run_date": "2026-12-19"
     },
     "0xRadikal/light-clash.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 8369,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 8441,
+      "last_run_date": "2026-12-19"
     },
     "0xRadikal/fast-clash.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 2265,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 2490,
+      "last_run_date": "2026-12-19"
     },
     "NiREvil/clash-meta.yml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
+      "last_good_date": "2026-12-19",
       "last_compliant": 500,
-      "last_run_date": "2026-12-18"
+      "last_run_date": "2026-12-19"
     },
     "VPNTop/v2ray.config.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 1608,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 1537,
+      "last_run_date": "2026-12-19"
     },
     "ermaozi01/clash.yml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
+      "last_good_date": "2026-12-19",
       "last_compliant": 20,
-      "last_run_date": "2026-12-18"
+      "last_run_date": "2026-12-19"
     },
     "ermaozi01/v2ray.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
+      "last_good_date": "2026-12-19",
       "last_compliant": 20,
-      "last_run_date": "2026-12-18"
+      "last_run_date": "2026-12-19"
     },
     "res/su9566890/residential.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 56,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 33,
+      "last_run_date": "2026-12-19"
     },
     "res/su9566890/sources.txt": {
       "low_streak": 3,
@@ -837,23 +843,23 @@
     "res/lemonnova/nodes.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_compliant": 24,
-      "last_run_date": "2026-12-18",
-      "last_good_date": "2026-12-18"
+      "last_compliant": 28,
+      "last_run_date": "2026-12-19",
+      "last_good_date": "2026-12-19"
     },
     "res/lemonnova/nodes.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_compliant": 79,
-      "last_run_date": "2026-12-18",
-      "last_good_date": "2026-12-18"
+      "last_compliant": 129,
+      "last_run_date": "2026-12-19",
+      "last_good_date": "2026-12-19"
     },
     "res/lemonnova/clash.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 80,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 129,
+      "last_run_date": "2026-12-19"
     },
     "res/lemonnova/asia.yaml": {
       "low_streak": 3,
@@ -1099,9 +1105,9 @@
     "self/by-country/OTHER.txt": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 6,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 5,
+      "last_run_date": "2026-12-19"
     },
     "self/by-country/RO.txt": {
       "low_streak": 3,
@@ -1139,9 +1145,9 @@
     "self/by-country/clash-OTHER.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 6,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 5,
+      "last_run_date": "2026-12-19"
     },
     "self/by-country/clash-RO.yaml": {
       "low_streak": 3,
@@ -1312,16 +1318,22 @@
       "last_run_date": "2026-12-18"
     },
     "self/by-country/HR.txt": {
-      "low_streak": 2,
-      "last_low_date": "2026-12-17",
+      "low_streak": 3,
+      "last_low_date": "2026-12-19",
       "last_compliant": 1,
-      "last_run_date": "2026-12-17"
+      "last_run_date": "2026-12-19",
+      "disabled": true,
+      "disabled_date": "2026-12-19",
+      "disabled_reason": "连续3天合规节点<5"
     },
     "self/by-country/clash-HR.yaml": {
-      "low_streak": 2,
-      "last_low_date": "2026-12-17",
+      "low_streak": 3,
+      "last_low_date": "2026-12-19",
       "last_compliant": 1,
-      "last_run_date": "2026-12-17"
+      "last_run_date": "2026-12-19",
+      "disabled": true,
+      "disabled_date": "2026-12-19",
+      "disabled_reason": "连续3天合规节点<5"
     },
     "au/clash-BG.yaml": {
       "low_streak": 3,
@@ -1420,16 +1432,16 @@
       "last_run_date": "2026-12-13"
     },
     "self/by-country/ID.txt": {
-      "low_streak": 1,
-      "last_low_date": "2026-12-15",
+      "low_streak": 2,
+      "last_low_date": "2026-12-19",
       "last_compliant": 1,
-      "last_run_date": "2026-12-15"
+      "last_run_date": "2026-12-19"
     },
     "self/by-country/clash-ID.yaml": {
-      "low_streak": 1,
-      "last_low_date": "2026-12-15",
+      "low_streak": 2,
+      "last_low_date": "2026-12-19",
       "last_compliant": 1,
-      "last_run_date": "2026-12-15"
+      "last_run_date": "2026-12-19"
     },
     "au/clash-CN.yaml": {
       "low_streak": 3,
@@ -1507,11 +1519,11 @@
       "last_run_date": "2026-12-16"
     },
     "au/clash-BE.yaml": {
-      "low_streak": 1,
-      "last_low_date": "2026-12-18",
+      "low_streak": 2,
+      "last_low_date": "2026-12-19",
       "last_good_date": "2026-12-18",
       "last_compliant": 1,
-      "last_run_date": "2026-12-18"
+      "last_run_date": "2026-12-19"
     },
     "au/clash-CO.yaml": {
       "low_streak": 1,
@@ -1550,10 +1562,11 @@
       "last_run_date": "2026-12-16"
     },
     "self/by-country/BE.txt": {
-      "low_streak": 2,
-      "last_low_date": "2026-12-18",
-      "last_compliant": 2,
-      "last_run_date": "2026-12-18"
+      "low_streak": 0,
+      "last_low_date": "",
+      "last_compliant": 5,
+      "last_run_date": "2026-12-19",
+      "last_good_date": "2026-12-19"
     },
     "self/by-country/SK.txt": {
       "low_streak": 1,
@@ -1562,10 +1575,11 @@
       "last_run_date": "2026-12-17"
     },
     "self/by-country/clash-BE.yaml": {
-      "low_streak": 2,
-      "last_low_date": "2026-12-18",
-      "last_compliant": 2,
-      "last_run_date": "2026-12-18"
+      "low_streak": 0,
+      "last_low_date": "",
+      "last_compliant": 5,
+      "last_run_date": "2026-12-19",
+      "last_good_date": "2026-12-19"
     },
     "self/by-country/clash-SK.yaml": {
       "low_streak": 1,
@@ -1580,10 +1594,10 @@
       "last_run_date": "2026-12-17"
     },
     "au/clash-0007.yaml": {
-      "low_streak": 0,
-      "last_low_date": "",
-      "last_compliant": 1965,
-      "last_run_date": "2026-12-18",
+      "low_streak": 1,
+      "last_low_date": "2026-12-19",
+      "last_compliant": 1,
+      "last_run_date": "2026-12-19",
       "last_good_date": "2026-12-18"
     },
     "self/by-country/CO.txt": {
@@ -1605,16 +1619,16 @@
       "last_run_date": "2026-12-17"
     },
     "self/by-country/IE.txt": {
-      "low_streak": 1,
-      "last_low_date": "2026-12-18",
+      "low_streak": 2,
+      "last_low_date": "2026-12-19",
       "last_compliant": 1,
-      "last_run_date": "2026-12-18"
+      "last_run_date": "2026-12-19"
     },
     "self/by-country/TJ.txt": {
-      "low_streak": 1,
-      "last_low_date": "2026-12-18",
+      "low_streak": 2,
+      "last_low_date": "2026-12-19",
       "last_compliant": 1,
-      "last_run_date": "2026-12-18"
+      "last_run_date": "2026-12-19"
     },
     "self/by-country/TM.txt": {
       "low_streak": 1,
@@ -1623,16 +1637,16 @@
       "last_run_date": "2026-12-18"
     },
     "self/by-country/clash-IE.yaml": {
-      "low_streak": 1,
-      "last_low_date": "2026-12-18",
+      "low_streak": 2,
+      "last_low_date": "2026-12-19",
       "last_compliant": 1,
-      "last_run_date": "2026-12-18"
+      "last_run_date": "2026-12-19"
     },
     "self/by-country/clash-TJ.yaml": {
-      "low_streak": 1,
-      "last_low_date": "2026-12-18",
+      "low_streak": 2,
+      "last_low_date": "2026-12-19",
       "last_compliant": 1,
-      "last_run_date": "2026-12-18"
+      "last_run_date": "2026-12-19"
     },
     "self/by-country/clash-TM.yaml": {
       "low_streak": 1,
@@ -1643,16 +1657,16 @@
     "au/clash-0008.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 1928,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 1914,
+      "last_run_date": "2026-12-19"
     },
     "au/clash-0009.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 1941,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 1947,
+      "last_run_date": "2026-12-19"
     },
     "self/by-country/CL.txt": {
       "low_streak": 1,
@@ -1711,9 +1725,40 @@
     "au/clash-0010.yaml": {
       "low_streak": 0,
       "last_low_date": "",
-      "last_good_date": "2026-12-18",
-      "last_compliant": 1006,
-      "last_run_date": "2026-12-18"
+      "last_good_date": "2026-12-19",
+      "last_compliant": 1992,
+      "last_run_date": "2026-12-19"
+    },
+    "self/by-country/GR.txt": {
+      "low_streak": 1,
+      "last_low_date": "2026-12-19",
+      "last_compliant": 1,
+      "last_run_date": "2026-12-19"
+    },
+    "self/by-country/PT.txt": {
+      "low_streak": 1,
+      "last_low_date": "2026-12-19",
+      "last_compliant": 1,
+      "last_run_date": "2026-12-19"
+    },
+    "self/by-country/clash-GR.yaml": {
+      "low_streak": 1,
+      "last_low_date": "2026-12-19",
+      "last_compliant": 1,
+      "last_run_date": "2026-12-19"
+    },
+    "self/by-country/clash-PT.yaml": {
+      "low_streak": 1,
+      "last_low_date": "2026-12-19",
+      "last_compliant": 1,
+      "last_run_date": "2026-12-19"
+    },
+    "au/clash-0011.yaml": {
+      "low_streak": 0,
+      "last_low_date": "",
+      "last_good_date": "2026-12-19",
+      "last_compliant": 1506,
+      "last_run_date": "2026-12-19"
     }
   }
 }
