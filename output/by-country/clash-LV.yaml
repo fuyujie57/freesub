@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01
-  server: 82.24.154.98
+  server: 82.24.154.88
   port: 443
   udp: true
   type: vless

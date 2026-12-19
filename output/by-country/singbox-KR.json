@@ -4,30 +4,32 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 01",
-      "server": "152.69.226.63",
-      "server_port": 25555,
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "152.69.226.63"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇰🇷 韩国 (South Korea) 02",
-      "server": "141.164.54.56",
-      "server_port": 11371,
+      "tag": "🇰🇷 韩国 (South Korea) 01",
+      "server": "141.164.37.134",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇰🇷 韩国 (South Korea) 02",
+      "server": "151.245.106.49",
+      "server_port": 8444,
+      "password": "capadm82c81367:gmjO3BFlQnteYcBo0zyvX4Vv",
+      "tls": {
+        "enabled": true,
+        "server_name": "vpn.local",
+        "insecure": true
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "fk3DSQNLbIL0LtFl"
       }
     },
     {

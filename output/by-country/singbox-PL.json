@@ -4,22 +4,17 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇮🇸 冰岛 (Iceland) 01",
-      "server": "158.173.199.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 01",
+      "server": "217.30.10.44",
+      "server_port": 9006,
+      "method": "aes-256-cfb",
+      "password": "FAdUvMJUq5vDgKEq"
     },
     {
       "type": "vmess",
-      "tag": "🇮🇸 冰岛 (Iceland) 02",
-      "server": "158.173.199.15",
+      "tag": "🇵🇱 波兰 (Poland) 02",
+      "server": "178.95.224.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -34,16 +29,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇸 冰岛 (Iceland) 01",
-        "🇮🇸 冰岛 (Iceland) 02"
+        "🇵🇱 波兰 (Poland) 01",
+        "🇵🇱 波兰 (Poland) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇸 冰岛 (Iceland) 01",
-        "🇮🇸 冰岛 (Iceland) 02"
+        "🇵🇱 波兰 (Poland) 01",
+        "🇵🇱 波兰 (Poland) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

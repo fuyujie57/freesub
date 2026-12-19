@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇰 斯里兰卡 (Sri Lanka) 01
-  server: 104.20.6.134
-  port: 8080
+- name: 🇹🇭 泰国 (Thailand) 01
+  server: aisplay.ais.co.th
+  port: 80
   udp: true
   type: vless
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
   network: ws
   ws-opts:
-    path: /
+    path: /hag
     headers:
-      Host: free.nadun.store
+      Host: dqui7e5fwurxg.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇱🇰 斯里兰卡 (Sri Lanka) 01
+  - 🇹🇭 泰国 (Thailand) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇰 斯里兰卡 (Sri Lanka) 01
+  - 🇹🇭 泰国 (Thailand) 01
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

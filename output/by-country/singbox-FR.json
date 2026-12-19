@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇫🇷 法国 (France) 02",
-      "server": "38.109.228.110",
+      "server": "178.92.58.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,31 +22,72 @@
     {
       "type": "shadowsocks",
       "tag": "🇫🇷 法国 (France) 03",
-      "server": "167.17.64.27",
+      "server": "38.109.228.244",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇫🇷 法国 (France) 04",
-      "server": "51.89.194.151",
-      "server_port": 8445,
-      "password": "capadm402393c2:nAtbMaTZhREvAsAS1afUty5W",
+      "server": "172.99.189.79",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇫🇷 法国 (France) 05",
+      "server": "38.109.228.74",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇫🇷 法国 (France) 06",
+      "server": "38.109.228.46",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 07",
+      "server": "172.99.189.34",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "vpn.local",
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇫🇷 法国 (France) 08",
+      "server": "62.210.7.139",
+      "server_port": 60111,
+      "password": "github.com/Alvin9999-newpac/fanqiang",
+      "tls": {
+        "enabled": true,
+        "server_name": "62.210.7.139",
         "insecure": true
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "rmPifBmgj3g17UcS"
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 05",
-      "server": "178.92.58.7",
+      "tag": "🇫🇷 法国 (France) 09",
+      "server": "38.109.228.180",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -65,28 +106,9 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇫🇷 法国 (France) 06",
-      "server": "38.109.228.143",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
-      "tag": "🇫🇷 法国 (France) 07",
-      "server": "152.228.162.19",
-      "server_port": 80,
-      "uuid": "25f86cb1-2140-4085-abcb-c3a0ea7a4be0",
-      "transport": {
-        "type": "ws",
-        "path": "/vless/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 08",
-      "server": "172.99.189.35",
+      "tag": "🇫🇷 法国 (France) 10",
+      "server": "38.109.228.9",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -95,7 +117,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -116,7 +138,9 @@
         "🇫🇷 法国 (France) 05",
         "🇫🇷 法国 (France) 06",
         "🇫🇷 法国 (France) 07",
-        "🇫🇷 法国 (France) 08"
+        "🇫🇷 法国 (France) 08",
+        "🇫🇷 法国 (France) 09",
+        "🇫🇷 法国 (France) 10"
       ]
     },
     {
@@ -130,7 +154,9 @@
         "🇫🇷 法国 (France) 05",
         "🇫🇷 法国 (France) 06",
         "🇫🇷 法国 (France) 07",
-        "🇫🇷 法国 (France) 08"
+        "🇫🇷 法国 (France) 08",
+        "🇫🇷 法国 (France) 09",
+        "🇫🇷 法国 (France) 10"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -6,23 +6,25 @@ log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01
   server: 195.238.126.20
-  port: 9086
+  port: 9008
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 37Z4TFCYhfxcpc9Q
+  password: y9VURyNzJWNRYEGQ
 - name: 🇱🇹 立陶宛 (Lithuania) 02
-  server: 45.15.179.54
-  port: 443
+  server: 195.238.126.20
+  port: 9011
   udp: true
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  tls: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-cfb
+  password: M3t2ZEQcMGRWBjRa
+- name: 🇱🇹 立陶宛 (Lithuania) 03
+  server: 195.238.126.20
+  port: 9045
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: Lp27rqyJq72bZsqX
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +33,7 @@ proxy-groups:
   - DIRECT
   - 🇱🇹 立陶宛 (Lithuania) 01
   - 🇱🇹 立陶宛 (Lithuania) 02
+  - 🇱🇹 立陶宛 (Lithuania) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -38,6 +41,7 @@ proxy-groups:
   proxies:
   - 🇱🇹 立陶宛 (Lithuania) 01
   - 🇱🇹 立陶宛 (Lithuania) 02
+  - 🇱🇹 立陶宛 (Lithuania) 03
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
