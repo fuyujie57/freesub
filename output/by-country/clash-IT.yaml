@@ -5,7 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01
-  server: 185.164.175.134
+  server: 202.50.253.119
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 02
+  server: 202.50.253.25
   port: 52014
   udp: true
   type: vless
@@ -17,8 +24,15 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 02
-  server: 202.50.253.124
+- name: 🇮🇹 意大利 (Italy) 03
+  server: 91.201.65.122
+  port: 9039
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: qYEN5HX4JKeVCdEC
+- name: 🇮🇹 意大利 (Italy) 04
+  server: 202.50.253.7
   port: 52014
   udp: true
   type: vless
@@ -38,6 +52,8 @@ proxy-groups:
   - DIRECT
   - 🇮🇹 意大利 (Italy) 01
   - 🇮🇹 意大利 (Italy) 02
+  - 🇮🇹 意大利 (Italy) 03
+  - 🇮🇹 意大利 (Italy) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -45,6 +61,8 @@ proxy-groups:
   proxies:
   - 🇮🇹 意大利 (Italy) 01
   - 🇮🇹 意大利 (Italy) 02
+  - 🇮🇹 意大利 (Italy) 03
+  - 🇮🇹 意大利 (Italy) 04
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
