@@ -5,34 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01
-  server: 202.50.253.119
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 02
-  server: 202.50.253.25
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 03
-  server: 91.201.65.122
-  port: 9039
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: qYEN5HX4JKeVCdEC
-- name: 🇮🇹 意大利 (Italy) 04
-  server: 202.50.253.7
+  server: 202.50.253.106
   port: 52014
   udp: true
   type: vless
@@ -51,18 +24,12 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇮🇹 意大利 (Italy) 01
-  - 🇮🇹 意大利 (Italy) 02
-  - 🇮🇹 意大利 (Italy) 03
-  - 🇮🇹 意大利 (Italy) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇹 意大利 (Italy) 01
-  - 🇮🇹 意大利 (Italy) 02
-  - 🇮🇹 意大利 (Italy) 03
-  - 🇮🇹 意大利 (Italy) 04
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
