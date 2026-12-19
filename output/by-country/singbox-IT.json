@@ -6,7 +6,28 @@
     {
       "type": "vless",
       "tag": "🇮🇹 意大利 (Italy) 01",
-      "server": "202.50.253.133",
+      "server": "185.164.175.134",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇹 意大利 (Italy) 02",
+      "server": "202.50.253.124",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -29,14 +50,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇹 意大利 (Italy) 01"
+        "🇮🇹 意大利 (Italy) 01",
+        "🇮🇹 意大利 (Italy) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇹 意大利 (Italy) 01"
+        "🇮🇹 意大利 (Italy) 01",
+        "🇮🇹 意大利 (Italy) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

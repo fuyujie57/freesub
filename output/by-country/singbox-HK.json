@@ -4,14 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
+      "type": "vmess",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01",
-      "server": "peaceful-lamprey.otter826.click",
-      "server_port": 443,
-      "password": "UX82473651",
+      "server": "151.247.44.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "peaceful-lamprey.otter826.click",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
