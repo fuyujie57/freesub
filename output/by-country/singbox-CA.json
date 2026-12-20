@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇨🇦 加拿大 (Canada) 01",
-      "server": "178.93.212.187",
+      "server": "178.93.212.232",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -27,8 +27,8 @@
     {
       "type": "vmess",
       "tag": "🇨🇦 加拿大 (Canada) 02",
-      "server": "178.93.212.89",
-      "server_port": 1270,
+      "server": "178.93.212.105",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -38,30 +38,22 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇨🇦 加拿大 (Canada) 03",
-      "server": "51.222.12.127",
-      "server_port": 445,
-      "method": "aes-256-gcm",
-      "password": "zDNVedRFPQexG9v"
+      "server": "178.93.212.161",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vmess",
       "tag": "🇨🇦 加拿大 (Canada) 04",
-      "server": "178.93.212.35",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇦 加拿大 (Canada) 05",
-      "server": "178.93.212.152",
+      "server": "178.93.212.62",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -79,8 +71,7 @@
         "🇨🇦 加拿大 (Canada) 01",
         "🇨🇦 加拿大 (Canada) 02",
         "🇨🇦 加拿大 (Canada) 03",
-        "🇨🇦 加拿大 (Canada) 04",
-        "🇨🇦 加拿大 (Canada) 05"
+        "🇨🇦 加拿大 (Canada) 04"
       ]
     },
     {
@@ -90,8 +81,7 @@
         "🇨🇦 加拿大 (Canada) 01",
         "🇨🇦 加拿大 (Canada) 02",
         "🇨🇦 加拿大 (Canada) 03",
-        "🇨🇦 加拿大 (Canada) 04",
-        "🇨🇦 加拿大 (Canada) 05"
+        "🇨🇦 加拿大 (Canada) 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

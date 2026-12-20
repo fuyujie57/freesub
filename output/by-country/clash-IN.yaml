@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01
-  server: 155.117.141.9
+  server: 155.117.141.18
   port: 19999
   udp: true
   type: ss

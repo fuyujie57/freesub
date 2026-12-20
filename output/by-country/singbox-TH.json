@@ -4,12 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 01",
-      "server": "158.173.247.130",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "8.213.195.38",
+      "server_port": 31674,
+      "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/111"
+      }
     },
     {
       "type": "selector",
