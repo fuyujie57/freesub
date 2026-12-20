@@ -5,35 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01
-  server: 95.155.131.135
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 02
-  server: 217.217.212.36
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰 (Netherlands) 03
-  server: 82.38.31.35
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 04
-  server: 82.38.31.195
+  server: 82.38.31.180
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 05
-  server: 82.23.165.16
+- name: 🇳🇱 荷兰 (Netherlands) 02
+  server: 82.38.31.219
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 荷兰 (Netherlands) 03
+  server: 82.38.31.182
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 荷兰 (Netherlands) 04
+  server: 147.90.31.7
   port: 52014
   udp: true
   type: vless
@@ -45,7 +38,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 06
+- name: 🇳🇱 荷兰 (Netherlands) 05
   server: 95.155.131.69
   port: 11371
   udp: true
@@ -56,8 +49,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇳🇱 荷兰 (Netherlands) 06
+  server: 147.90.31.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇳🇱 荷兰 (Netherlands) 07
-  server: 95.155.131.7
+  server: 95.155.131.88
   port: 52014
   udp: true
   type: vless
@@ -70,56 +74,35 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇳🇱 荷兰 (Netherlands) 08
-  server: 196.245.153.104
+  server: 82.24.145.31
   port: 443
   udp: true
   type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: adeaaf7a-bb8c-48d6-b1cc-0645a3a619b6
   tls: true
   reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  servername: 15b171g.nl7.h1clayd.click
+    public-key: Dkot74uZTbKvQ0_NcPHgdb8pq9j_RxigEMZUxeelDFY
+    short-id: b562c58e1a4c8839
+  servername: 64fcdag.nl28.hopnode.icu
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: 5b79e8a94241
+    grpc-service-name: 320cf91358c1
 - name: 🇳🇱 荷兰 (Netherlands) 09
-  server: 164.5.225.125
+  server: vip12.farvyboy.ir
   port: 443
   udp: true
   type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  uuid: 722cb4b1-4121-4a0f-980a-289452493b59
   tls: true
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 10
-  server: 189.73.45.217
-  port: 2083
-  udp: true
-  type: vless
-  uuid: 730eb8ee-703a-4796-9794-fab68c82381e
-  network: grpc
-  grpc-opts:
-    grpc-service-name: service-a109ab3baa4b
-- name: 🇳🇱 荷兰 (Netherlands) 11
-  server: 1c.hlclub.tech
-  port: 8446
-  udp: true
-  type: vless
-  uuid: dac0e736-5c69-4b7c-8b1d-27cbbc3bd948
-  tls: true
-  reality-opts:
-    public-key: XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA
-    short-id: 555ac69b22424282
-  servername: 1c.hlclub.tech
+  servername: vip12.farvyboy.ir
+  skip-cert-verify: false
   client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vip12.farvyboy.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -135,8 +118,6 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 07
   - 🇳🇱 荷兰 (Netherlands) 08
   - 🇳🇱 荷兰 (Netherlands) 09
-  - 🇳🇱 荷兰 (Netherlands) 10
-  - 🇳🇱 荷兰 (Netherlands) 11
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -151,8 +132,6 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 07
   - 🇳🇱 荷兰 (Netherlands) 08
   - 🇳🇱 荷兰 (Netherlands) 09
-  - 🇳🇱 荷兰 (Netherlands) 10
-  - 🇳🇱 荷兰 (Netherlands) 11
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
