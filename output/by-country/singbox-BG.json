@@ -4,8 +4,24 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 01",
+      "server": "213.183.63.60",
+      "server_port": 9098,
+      "method": "aes-256-cfb",
+      "password": "aLpQtfEZe445QyHk"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 02",
+      "server": "213.183.63.60",
+      "server_port": 9066,
+      "method": "aes-256-cfb",
+      "password": "2KUaE2a8NWTvuCZ3"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 03",
       "server": "82.22.99.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -21,14 +37,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇬 保加利亚 (Bulgaria) 01"
+        "🇧🇬 保加利亚 (Bulgaria) 01",
+        "🇧🇬 保加利亚 (Bulgaria) 02",
+        "🇧🇬 保加利亚 (Bulgaria) 03"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇬 保加利亚 (Bulgaria) 01"
+        "🇧🇬 保加利亚 (Bulgaria) 01",
+        "🇧🇬 保加利亚 (Bulgaria) 02",
+        "🇧🇬 保加利亚 (Bulgaria) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
