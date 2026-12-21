@@ -4,30 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇰🇷 韩国 (South Korea) 01 (家宽)",
-      "server": "f01.fzvip1.com",
-      "server_port": 27190,
-      "password": "5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
-      }
+      "type": "vmess",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽)",
+      "server": "dog-tw.kunlun01dns.com",
+      "server_port": 21034,
+      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
+      "security": "auto"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 (家宽)"
+        "🇹🇼 中国台湾 (Taiwan) 01 (家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 (家宽)"
+        "🇹🇼 中国台湾 (Taiwan) 01 (家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

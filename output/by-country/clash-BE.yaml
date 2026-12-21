@@ -5,7 +5,47 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇪 比利时 (Belgium) 01
-  server: 82.152.192.183
+  server: 82.152.192.53
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 02
+  server: 188.191.111.48
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 03
+  server: 188.191.111.18
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 04
+  server: 195.86.42.144
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 05
+  server: 188.191.111.56
   port: 11371
   udp: true
   type: vmess
@@ -15,8 +55,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 02
-  server: 188.191.111.27
+- name: 🇧🇪 比利时 (Belgium) 06
+  server: 82.152.192.208
   port: 52014
   udp: true
   type: vless
@@ -27,7 +67,20 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
+- name: 🇧🇪 比利时 (Belgium) 07
+  server: leviko-be0574.shopingggg.ir
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -36,6 +89,11 @@ proxy-groups:
   - DIRECT
   - 🇧🇪 比利时 (Belgium) 01
   - 🇧🇪 比利时 (Belgium) 02
+  - 🇧🇪 比利时 (Belgium) 03
+  - 🇧🇪 比利时 (Belgium) 04
+  - 🇧🇪 比利时 (Belgium) 05
+  - 🇧🇪 比利时 (Belgium) 06
+  - 🇧🇪 比利时 (Belgium) 07
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -43,6 +101,11 @@ proxy-groups:
   proxies:
   - 🇧🇪 比利时 (Belgium) 01
   - 🇧🇪 比利时 (Belgium) 02
+  - 🇧🇪 比利时 (Belgium) 03
+  - 🇧🇪 比利时 (Belgium) 04
+  - 🇧🇪 比利时 (Belgium) 05
+  - 🇧🇪 比利时 (Belgium) 06
+  - 🇧🇪 比利时 (Belgium) 07
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
