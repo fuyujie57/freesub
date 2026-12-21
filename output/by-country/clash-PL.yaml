@@ -6,23 +6,50 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
   server: 217.30.10.44
-  port: 9095
+  port: 9052
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: N7j3pdTYkKmsy8CR
+  password: jt2ekBNc9HuVtm2a
 - name: 🇵🇱 波兰 (Poland) 02
-  server: 144.31.171.1
+  server: 82.24.154.10
   port: 443
   udp: true
   type: vless
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
   tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
+  reality-opts:
+    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+    short-id: 4fe1be6dc5eb3a59
+  servername: c739cet.pl6.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 03
+  server: 178.95.224.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 04
+  server: 54.37.131.126
+  port: 80
+  udp: true
+  type: vmess
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +58,8 @@ proxy-groups:
   - DIRECT
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
+  - 🇵🇱 波兰 (Poland) 03
+  - 🇵🇱 波兰 (Poland) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -38,6 +67,8 @@ proxy-groups:
   proxies:
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
+  - 🇵🇱 波兰 (Poland) 03
+  - 🇵🇱 波兰 (Poland) 04
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

@@ -5,16 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01
-  server: 151.247.44.15
-  port: 11371
+  server: 187.54.52.254
+  port: 30115
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: bm0OMtdY8v/SOYzAqxukrpdVELY5HyuGwyw5kc4MsDI=
+- name: 🇭🇰 中国香港 (Hong Kong) 02
+  server: 46.8.224.142
+  port: 2087
+  udp: true
+  type: vless
+  uuid: 1e842b6b-fb14-41a1-8e77-d14a52b5eaf1
   tls: true
-  servername: xmfhlpy.com
+  servername: a32cb7c4be5e1dd1.vlessvx.ir
   skip-cert-verify: false
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -22,12 +32,14 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇭🇰 中国香港 (Hong Kong) 01
+  - 🇭🇰 中国香港 (Hong Kong) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01
+  - 🇭🇰 中国香港 (Hong Kong) 02
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
