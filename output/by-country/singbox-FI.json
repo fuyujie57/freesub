@@ -4,52 +4,44 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 01",
-      "server": "107.149.35.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "46.62.159.153",
+      "server_port": 443,
+      "uuid": "b6f2f614-c456-489d-9560-c58f0e2c07cb",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇫🇮 芬兰 (Finland) 02",
-      "server": "95.216.27.15",
-      "server_port": 8446,
-      "password": "capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO",
-      "tls": {
-        "enabled": true,
-        "server_name": "vpn.local",
-        "insecure": true
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "RdUhzis2KPCYxV3y"
+        "server_name": "static.152.3.18.78.clients.your-server.de",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 03",
-      "server": "fin5.starmy.store",
+      "tag": "🇫🇮 芬兰 (Finland) 02",
+      "server": "177.202.69.225",
       "server_port": 443,
-      "uuid": "9e5ca0ff-2d8d-139b-9e4f-c3a82231cfc2",
+      "uuid": "01cc1d60-a71f-448f-a460-95106d6df8e8",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fin5.starmy.store",
+        "server_name": "wyeu.pashalloh.org",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg",
-          "short_id": "4ea7e74904da4c0f"
+          "public_key": "0Qc9ljCKpCmChVy5zlCiaXPeegD3N1Gfr6tQ3-cBCng",
+          "short_id": "da4d87fa"
         }
       }
     },
@@ -59,8 +51,7 @@
       "outbounds": [
         "auto",
         "🇫🇮 芬兰 (Finland) 01",
-        "🇫🇮 芬兰 (Finland) 02",
-        "🇫🇮 芬兰 (Finland) 03"
+        "🇫🇮 芬兰 (Finland) 02"
       ]
     },
     {
@@ -68,8 +59,7 @@
       "tag": "auto",
       "outbounds": [
         "🇫🇮 芬兰 (Finland) 01",
-        "🇫🇮 芬兰 (Finland) 02",
-        "🇫🇮 芬兰 (Finland) 03"
+        "🇫🇮 芬兰 (Finland) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
