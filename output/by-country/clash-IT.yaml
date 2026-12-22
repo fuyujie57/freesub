@@ -5,31 +5,34 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01
-  server: 185.164.175.81
+  server: 202.50.253.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 02
-  server: 81.22.36.18
+  server: 202.50.253.47
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 03
-  server: 57.131.38.163
-  port: 8444
+  server: 202.50.253.16
+  port: 52014
   udp: true
-  type: hysteria2
-  password: capadm7792ee98:bcyrI3aUI0DywVcBD169DxfA
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: gRYeRyVrYOvGGOxi
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇮🇹 意大利 (Italy) 04
-  server: 202.50.253.106
+  server: 81.22.36.16
   port: 52014
   udp: true
   type: vless
@@ -41,6 +44,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇮🇹 意大利 (Italy) 05
+  server: leviko-it7543.shopingggg.ir
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,6 +65,7 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 02
   - 🇮🇹 意大利 (Italy) 03
   - 🇮🇹 意大利 (Italy) 04
+  - 🇮🇹 意大利 (Italy) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,6 +75,7 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 02
   - 🇮🇹 意大利 (Italy) 03
   - 🇮🇹 意大利 (Italy) 04
+  - 🇮🇹 意大利 (Italy) 05
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
