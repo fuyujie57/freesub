@@ -5,8 +5,16 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 01",
-      "server": "171.244.3.121",
+      "tag": "🇵🇪 秘鲁 (Peru) 01",
+      "server": "82.47.13.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇪 秘鲁 (Peru) 02",
+      "server": "82.47.13.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -16,14 +24,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 越南 (Vietnam) 01"
+        "🇵🇪 秘鲁 (Peru) 01",
+        "🇵🇪 秘鲁 (Peru) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 越南 (Vietnam) 01"
+        "🇵🇪 秘鲁 (Peru) 01",
+        "🇵🇪 秘鲁 (Peru) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

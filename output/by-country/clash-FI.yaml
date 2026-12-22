@@ -5,29 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01
-  server: 46.62.159.153
-  port: 443
+  server: 95.216.27.15
+  port: 8447
   udp: true
-  type: vless
-  uuid: b6f2f614-c456-489d-9560-c58f0e2c07cb
-  flow: xtls-rprx-vision
-  tls: true
-  servername: static.152.3.18.78.clients.your-server.de
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 02
-  server: 177.202.69.225
-  port: 443
-  udp: true
-  type: vless
-  uuid: 01cc1d60-a71f-448f-a460-95106d6df8e8
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 0Qc9ljCKpCmChVy5zlCiaXPeegD3N1Gfr6tQ3-cBCng
-    short-id: da4d87fa
-  servername: wyeu.pashalloh.org
-  client-fingerprint: firefox
+  type: hysteria2
+  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: RdUhzis2KPCYxV3y
 proxy-groups:
 - name: PROXIES
   type: select
@@ -35,14 +21,12 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇫🇮 芬兰 (Finland) 01
-  - 🇫🇮 芬兰 (Finland) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇫🇮 芬兰 (Finland) 01
-  - 🇫🇮 芬兰 (Finland) 02
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

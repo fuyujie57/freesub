@@ -25,18 +25,13 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇰🇷 韩国 (South Korea) 03
-  server: 141.164.34.105
-  port: 8443
+  server: 152.69.231.175
+  port: 50160
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: adfstat.yandex.ru
-  client-fingerprint: chrome
+  type: hysteria2
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  sni: 152.69.231.175
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select

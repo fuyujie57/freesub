@@ -5,27 +5,33 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: 178.95.224.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇱 波兰 (Poland) 02
-  server: dc56f0g.pl6.hopnode.icu
+  server: c739cet.pl6.hopnode.icu
   port: 443
   udp: true
   type: vless
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
-    short-id: 943707aa6d8f9300
-  servername: dc56f0g.pl6.hopnode.icu
+    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+    short-id: 4fe1be6dc5eb3a59
+  servername: c739cet.pl6.hopnode.icu
   client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 02
+  server: 79.182.72.75
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
+  tls: true
+  reality-opts:
+    public-key: ZUG7UYVNvrsxI4szeAUKOiMUoRuzijXnH5nJ_21QmmI
+    short-id: b1f3c52ec06c575a
+  servername: 5f3c83g.pl14.hopnode.icu
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: f285e2f0f29d
+    grpc-service-name: a3f57891e6a5
 proxy-groups:
 - name: PROXIES
   type: select

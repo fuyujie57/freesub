@@ -5,9 +5,9 @@
   "outbounds": [
     {
       "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 01",
-      "server": "168.222.66.15",
-      "server_port": 11371,
+      "tag": "🇹🇲 TM 01",
+      "server": "212.60.154.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -21,14 +21,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01"
+        "🇹🇲 TM 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01"
+        "🇹🇲 TM 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

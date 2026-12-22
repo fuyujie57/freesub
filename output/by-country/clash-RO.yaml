@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 罗马尼亚 (Romania) 01
-  server: leviko-ro5240.shopingggg.ir
+  server: 172.111.130.9
   port: 19999
   udp: true
   type: ss
