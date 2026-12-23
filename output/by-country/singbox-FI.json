@@ -4,31 +4,34 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "hysteria2",
       "tag": "🇫🇮 芬兰 (Finland) 01",
-      "server": "leviko-fi2124.shopingggg.ir",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "31.76.19.245",
+      "server_port": 24446,
+      "password": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
+      "tls": {
+        "enabled": true,
+        "server_name": "31.76.19.245",
+        "insecure": true
+      }
     },
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 02",
-      "server": "77.83.247.149",
-      "server_port": 443,
-      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
-      "flow": "xtls-rprx-vision",
+      "server": "p11real2.greewebservices.ir",
+      "server_port": 1030,
+      "uuid": "8fa3d4cb-35eb-4cae-96f1-3180ee30c44f",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "play.googleapis.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
-          "short_id": "1b430b2d"
+          "public_key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
+          "short_id": "9b60d3"
         }
       }
     },

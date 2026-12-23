@@ -5,23 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: 217.30.10.44
-  port: 9062
+  server: 178.95.224.18
+  port: 19999
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇱 波兰 (Poland) 02
-  server: 178.95.224.15
-  port: 11371
+  server: 82.24.154.9
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
+    short-id: a617e095283c19d1
+  servername: 1907f0t.pl14.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

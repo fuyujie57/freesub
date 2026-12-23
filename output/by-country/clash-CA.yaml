@@ -5,21 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇦 加拿大 (Canada) 01
-  server: 178.93.212.234
+  server: 178.93.212.63
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇦 加拿大 (Canada) 02
-  server: 178.93.212.81
+  server: 178.93.212.198
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇦 加拿大 (Canada) 03
-  server: 178.93.212.124
+  server: 178.93.212.151
   port: 52014
   udp: true
   type: vless
@@ -32,18 +32,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇨🇦 加拿大 (Canada) 04
-  server: 178.93.212.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 05
-  server: 178.93.212.35
+  server: 178.93.212.44
   port: 1270
   udp: true
   type: vmess
@@ -53,35 +42,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 06
-  server: 178.93.212.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 07
-  server: 178.93.212.222
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 08
-  server: 51.79.64.198
-  port: 8119
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
 proxy-groups:
 - name: PROXIES
   type: select
@@ -92,10 +52,6 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 02
   - 🇨🇦 加拿大 (Canada) 03
   - 🇨🇦 加拿大 (Canada) 04
-  - 🇨🇦 加拿大 (Canada) 05
-  - 🇨🇦 加拿大 (Canada) 06
-  - 🇨🇦 加拿大 (Canada) 07
-  - 🇨🇦 加拿大 (Canada) 08
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -105,10 +61,6 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 02
   - 🇨🇦 加拿大 (Canada) 03
   - 🇨🇦 加拿大 (Canada) 04
-  - 🇨🇦 加拿大 (Canada) 05
-  - 🇨🇦 加拿大 (Canada) 06
-  - 🇨🇦 加拿大 (Canada) 07
-  - 🇨🇦 加拿大 (Canada) 08
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

@@ -5,24 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01
-  server: 158.173.18.208
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇦🇺 澳大利亚 (Australia) 02
-  server: glad-mallard.otter826.click
+  server: liked-doe.otter826.click
   port: 443
   udp: true
   type: trojan
   password: UX82473651
-  sni: glad-mallard.otter826.click
-  skip-cert-verify: false
+  sni: liked-doe.otter826.click
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -30,14 +19,12 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇦🇺 澳大利亚 (Australia) 01
-  - 🇦🇺 澳大利亚 (Australia) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇦🇺 澳大利亚 (Australia) 01
-  - 🇦🇺 澳大利亚 (Australia) 02
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

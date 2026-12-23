@@ -5,36 +5,35 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01
-  server: 87.82.61.117
+  server: 172.99.190.228
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 (United Kingdom) 02
-  server: 172.99.190.83
+  server: 87.82.61.81
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 (United Kingdom) 03
-  server: 146.70.61.37
-  port: 8080
+  server: 87.82.61.72
+  port: 19999
   udp: true
   type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 (United Kingdom) 04
-  server: 128.254.186.80
-  port: 13337
+  server: 87.82.61.45
+  port: 19999
   udp: true
-  type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: uk-tube-01.stre4m.net
-  skip-cert-verify: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 (United Kingdom) 05
-  server: 38.114.120.242
+  server: 87.82.61.89
   port: 1270
   udp: true
   type: vmess
@@ -45,7 +44,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇬🇧 英国 (United Kingdom) 06
-  server: 38.114.120.8
+  server: 87.82.61.124
   port: 52014
   udp: true
   type: vless
@@ -58,25 +57,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇬🇧 英国 (United Kingdom) 07
-  server: 98.98.207.163
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 08
-  server: 185.176.206.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 09
-  server: 38.114.120.4
+  server: 212.135.83.7
   port: 52014
   udp: true
   type: vless
@@ -88,23 +69,39 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 10
-  server: 104.21.84.217
-  port: 443
+- name: 🇬🇧 英国 (United Kingdom) 08
+  server: 146.70.46.199
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇬🇧 英国 (United Kingdom) 09
+  server: 172.99.190.240
+  port: 52014
   udp: true
   type: vless
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: ws.holograms.media
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇬🇧 英国 (United Kingdom) 10
+  server: 87.82.61.114
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ws.holograms.media
 - name: 🇬🇧 英国 (United Kingdom) 11
-  server: 87.82.61.72
+  server: 38.114.120.125
   port: 19999
   udp: true
   type: ss

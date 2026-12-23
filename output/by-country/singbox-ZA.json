@@ -6,34 +6,22 @@
     {
       "type": "vless",
       "tag": "🇿🇦 南非 (South Africa) 01",
-      "server": "187.55.160.118",
-      "server_port": 443,
-      "uuid": "03d92e9d-fded-4cde-85a8-619bec6cfe1c",
+      "server": "217.217.207.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "quartz-nook.cdn.cachefleet.com",
-        "insecure": false,
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "c8x3crmft37rre36"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇿🇦 南非 (South Africa) 02",
-      "server": "217.217.207.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
       }
     },
     {
@@ -41,16 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇿🇦 南非 (South Africa) 01",
-        "🇿🇦 南非 (South Africa) 02"
+        "🇿🇦 南非 (South Africa) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇿🇦 南非 (South Africa) 01",
-        "🇿🇦 南非 (South Africa) 02"
+        "🇿🇦 南非 (South Africa) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
