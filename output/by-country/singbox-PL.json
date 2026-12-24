@@ -6,25 +6,22 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 01",
-      "server": "5f3c83g.pl14.hopnode.icu",
+      "server": "82.118.22.161",
       "server_port": 443,
-      "uuid": "2fd63417-41cd-49a4-837f-19b897ac218f",
+      "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "5f3c83g.pl14.hopnode.icu",
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "safari"
         },
         "reality": {
           "enabled": true,
-          "public_key": "ZUG7UYVNvrsxI4szeAUKOiMUoRuzijXnH5nJ_21QmmI",
-          "short_id": "b1f3c52ec06c575a"
+          "public_key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
+          "short_id": "fa3ea655619a3e78"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "a3f57891e6a5"
       }
     },
     {

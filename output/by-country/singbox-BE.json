@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇪 比利时 (Belgium) 01",
-      "server": "82.152.192.9",
+      "server": "82.152.192.103",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,23 +14,15 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇪 比利时 (Belgium) 02",
-      "server": "82.152.192.53",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇪 比利时 (Belgium) 03",
-      "server": "188.191.111.29",
+      "server": "188.191.111.39",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇧🇪 比利时 (Belgium) 04",
-      "server": "188.191.111.46",
+      "tag": "🇧🇪 比利时 (Belgium) 03",
+      "server": "82.152.192.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -41,9 +33,35 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 (Belgium) 04",
+      "server": "188.191.111.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
       "tag": "🇧🇪 比利时 (Belgium) 05",
-      "server": "82.152.192.51",
+      "server": "82.152.192.209",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇪 比利时 (Belgium) 06",
+      "server": "82.152.192.44",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -62,22 +80,9 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇧🇪 比利时 (Belgium) 06",
-      "server": "82.152.192.225",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
       "tag": "🇧🇪 比利时 (Belgium) 07",
-      "server": "82.152.192.200",
+      "server": "82.152.192.168",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -98,7 +103,7 @@
     {
       "type": "vless",
       "tag": "🇧🇪 比利时 (Belgium) 08",
-      "server": "leviko-be5260.shopingggg.ir",
+      "server": "82.152.192.248",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -107,7 +112,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -115,14 +120,6 @@
           "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇪 比利时 (Belgium) 09",
-      "server": "leviko-be3413.shopingggg.ir",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
@@ -136,8 +133,7 @@
         "🇧🇪 比利时 (Belgium) 05",
         "🇧🇪 比利时 (Belgium) 06",
         "🇧🇪 比利时 (Belgium) 07",
-        "🇧🇪 比利时 (Belgium) 08",
-        "🇧🇪 比利时 (Belgium) 09"
+        "🇧🇪 比利时 (Belgium) 08"
       ]
     },
     {
@@ -151,8 +147,7 @@
         "🇧🇪 比利时 (Belgium) 05",
         "🇧🇪 比利时 (Belgium) 06",
         "🇧🇪 比利时 (Belgium) 07",
-        "🇧🇪 比利时 (Belgium) 08",
-        "🇧🇪 比利时 (Belgium) 09"
+        "🇧🇪 比利时 (Belgium) 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

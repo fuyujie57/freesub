@@ -5,18 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01
-  server: 185.223.57.104
+  server: 139.28.168.43
   port: 443
   udp: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: 1c34f8b9-7be0-49ed-a14d-c68ead03fd31
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-    short-id: 2c88f347d4db6b6c
-  servername: 9a7c6ct.msk5.hopnode.icu
-  client-fingerprint: random
+    public-key: bgbnnD7uVu7TZgCrvoHk_L0V9JWIlZ8t2NcveJU_ozQ
+    short-id: 082acc9011422b06
+  servername: hk.shtora-vpn.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

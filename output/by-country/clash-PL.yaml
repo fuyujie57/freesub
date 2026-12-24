@@ -5,20 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: 5f3c83g.pl14.hopnode.icu
+  server: 82.118.22.161
   port: 443
   udp: true
   type: vless
-  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: ZUG7UYVNvrsxI4szeAUKOiMUoRuzijXnH5nJ_21QmmI
-    short-id: b1f3c52ec06c575a
-  servername: 5f3c83g.pl14.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: a3f57891e6a5
+    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
+    short-id: fa3ea655619a3e78
+  servername: www.cloudflare.com
+  client-fingerprint: safari
 proxy-groups:
 - name: PROXIES
   type: select
