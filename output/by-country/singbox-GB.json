@@ -6,39 +6,79 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 英国 (United Kingdom) 01",
-      "server": "87.82.61.117",
+      "server": "38.114.120.100",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇬🇧 英国 (United Kingdom) 02",
-      "server": "87.82.61.72",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "142.202.51.47",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇬🇧 英国 (United Kingdom) 03",
-      "server": "149.7.16.241",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "38.114.120.97",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇬🇧 英国 (United Kingdom) 04",
-      "server": "142.202.51.52",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "87.82.61.125",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇬🇧 英国 (United Kingdom) 05",
+      "server": "128.254.186.38",
+      "server_port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "tls": {
+        "enabled": true,
+        "server_name": "mother-earth.fyi",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇬🇧 英国 (United Kingdom) 06",
+      "server": "87.83.1.33",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 05",
-      "server": "87.82.61.16",
+      "tag": "🇬🇧 英国 (United Kingdom) 07",
+      "server": "87.85.245.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -57,9 +97,17 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 (United Kingdom) 08",
+      "server": "149.7.16.85",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 06",
-      "server": "87.82.61.61",
+      "tag": "🇬🇧 英国 (United Kingdom) 09",
+      "server": "87.82.61.25",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -68,7 +116,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -79,8 +127,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇬🇧 英国 (United Kingdom) 07",
-      "server": "38.114.120.221",
+      "tag": "🇬🇧 英国 (United Kingdom) 10",
+      "server": "87.82.61.35",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -92,7 +140,38 @@
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 08",
+      "tag": "🇬🇧 英国 (United Kingdom) 11",
+      "server": "154.9.227.100",
+      "server_port": 443,
+      "uuid": "fda89998-7e9a-4494-857a-cd0d00661b58",
+      "tls": {
+        "enabled": true,
+        "server_name": "uk1.connectsuite.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/cdn-cgi/ws",
+        "headers": {
+          "Host": "uk1.connectsuite.org"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 (United Kingdom) 12",
+      "server": "87.82.61.72",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 13",
       "server": "149.7.16.72",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -123,7 +202,12 @@
         "🇬🇧 英国 (United Kingdom) 05",
         "🇬🇧 英国 (United Kingdom) 06",
         "🇬🇧 英国 (United Kingdom) 07",
-        "🇬🇧 英国 (United Kingdom) 08"
+        "🇬🇧 英国 (United Kingdom) 08",
+        "🇬🇧 英国 (United Kingdom) 09",
+        "🇬🇧 英国 (United Kingdom) 10",
+        "🇬🇧 英国 (United Kingdom) 11",
+        "🇬🇧 英国 (United Kingdom) 12",
+        "🇬🇧 英国 (United Kingdom) 13"
       ]
     },
     {
@@ -137,7 +221,12 @@
         "🇬🇧 英国 (United Kingdom) 05",
         "🇬🇧 英国 (United Kingdom) 06",
         "🇬🇧 英国 (United Kingdom) 07",
-        "🇬🇧 英国 (United Kingdom) 08"
+        "🇬🇧 英国 (United Kingdom) 08",
+        "🇬🇧 英国 (United Kingdom) 09",
+        "🇬🇧 英国 (United Kingdom) 10",
+        "🇬🇧 英国 (United Kingdom) 11",
+        "🇬🇧 英国 (United Kingdom) 12",
+        "🇬🇧 英国 (United Kingdom) 13"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

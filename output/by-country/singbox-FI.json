@@ -1,0 +1,55 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 01",
+      "server": "85ce30g.fi25.corvelin.icu",
+      "server_port": 443,
+      "uuid": "5a193882-3672-41cc-aef9-bb69bf6fa353",
+      "tls": {
+        "enabled": true,
+        "server_name": "85ce30g.fi25.corvelin.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "b2dkDsIAoID3aekqKpYjZjmttlOmlU6WPDpBYxJ68js",
+          "short_id": "ec5a21844640f6e0"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "fbb56003a50e"
+      }
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇫🇮 芬兰 (Finland) 01"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇫🇮 芬兰 (Finland) 01"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
