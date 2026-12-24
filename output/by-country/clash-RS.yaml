@@ -5,16 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇸 塞尔维亚 (Serbia) 01
-  server: 87.86.210.8
-  port: 1270
+  server: 150.40.126.64
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI
+  servername: rs01.importmsk.org
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
