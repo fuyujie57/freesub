@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 巴西 (Brazil) 01
-  server: 103.14.27.185
+  server: 151.244.213.54
   port: 19999
   udp: true
   type: ss

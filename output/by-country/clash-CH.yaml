@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇭 瑞士 (Switzerland) 01
-  server: 79.127.184.108
+  server: 149.50.214.4
   port: 19999
   udp: true
   type: ss
@@ -19,56 +19,28 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭 瑞士 (Switzerland) 03
-  server: 79.127.184.104
+  server: 23.166.88.189
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭 瑞士 (Switzerland) 04
-  server: 82.153.233.45
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 05
-  server: 186.190.215.60
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 06
-  server: 23.166.88.134
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 07
   server: 178.83.209.126
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 08
-  server: 23.166.88.7
+- name: 🇨🇭 瑞士 (Switzerland) 05
+  server: 178.83.209.36
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 09
-  server: 186.190.215.171
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 10
-  server: 82.153.233.79
+- name: 🇨🇭 瑞士 (Switzerland) 06
+  server: 178.83.209.61
   port: 52014
   udp: true
   type: vless
@@ -80,8 +52,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇨🇭 瑞士 (Switzerland) 11
-  server: 82.153.233.35
+- name: 🇨🇭 瑞士 (Switzerland) 07
+  server: 178.94.213.8
   port: 1270
   udp: true
   type: vmess
@@ -91,20 +63,38 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 12
-  server: 171.22.136.144
-  port: 443
+- name: 🇨🇭 瑞士 (Switzerland) 08
+  server: 178.83.209.169
+  port: 52014
   udp: true
   type: vless
-  uuid: 67eb6b17-7797-4ded-bf52-423c4c5f6cbd
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY
-    short-id: 91af08b1ce1f
-  servername: www.foxsports.com
-  client-fingerprint: chrome
-- name: 🇨🇭 瑞士 (Switzerland) 13
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇨🇭 瑞士 (Switzerland) 09
+  server: 178.83.209.69
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇭 瑞士 (Switzerland) 10
+  server: 79.127.184.104
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 11
   server: 185.223.57.113
   port: 443
   udp: true
@@ -133,8 +123,6 @@ proxy-groups:
   - 🇨🇭 瑞士 (Switzerland) 09
   - 🇨🇭 瑞士 (Switzerland) 10
   - 🇨🇭 瑞士 (Switzerland) 11
-  - 🇨🇭 瑞士 (Switzerland) 12
-  - 🇨🇭 瑞士 (Switzerland) 13
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -151,8 +139,6 @@ proxy-groups:
   - 🇨🇭 瑞士 (Switzerland) 09
   - 🇨🇭 瑞士 (Switzerland) 10
   - 🇨🇭 瑞士 (Switzerland) 11
-  - 🇨🇭 瑞士 (Switzerland) 12
-  - 🇨🇭 瑞士 (Switzerland) 13
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
