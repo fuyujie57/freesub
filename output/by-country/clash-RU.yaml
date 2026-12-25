@@ -5,18 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01
-  server: 139.28.168.43
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
+- name: 🇷🇺 俄罗斯 (Russia) 02
+  server: 3ac64dg.msk5.hopnode.icu
   port: 443
   udp: true
   type: vless
-  uuid: 1c34f8b9-7be0-49ed-a14d-c68ead03fd31
-  flow: xtls-rprx-vision
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   tls: true
   reality-opts:
-    public-key: bgbnnD7uVu7TZgCrvoHk_L0V9JWIlZ8t2NcveJU_ozQ
-    short-id: 082acc9011422b06
-  servername: hk.shtora-vpn.com
-  client-fingerprint: firefox
+    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
+    short-id: 36042356472229fd
+  servername: 3ac64dg.msk5.hopnode.icu
+  client-fingerprint: ios
+  network: grpc
+  grpc-opts:
+    grpc-service-name: df15f9ab7ee1
 proxy-groups:
 - name: PROXIES
   type: select
@@ -24,12 +33,14 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇷🇺 俄罗斯 (Russia) 01
+  - 🇷🇺 俄罗斯 (Russia) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01
+  - 🇷🇺 俄罗斯 (Russia) 02
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

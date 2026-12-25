@@ -4,24 +4,35 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 01",
-      "server": "139.28.168.43",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02",
+      "server": "3ac64dg.msk5.hopnode.icu",
       "server_port": 443,
-      "uuid": "1c34f8b9-7be0-49ed-a14d-c68ead03fd31",
-      "flow": "xtls-rprx-vision",
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "tls": {
         "enabled": true,
-        "server_name": "hk.shtora-vpn.com",
+        "server_name": "3ac64dg.msk5.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "ios"
         },
         "reality": {
           "enabled": true,
-          "public_key": "bgbnnD7uVu7TZgCrvoHk_L0V9JWIlZ8t2NcveJU_ozQ",
-          "short_id": "082acc9011422b06"
+          "public_key": "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0",
+          "short_id": "36042356472229fd"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "df15f9ab7ee1"
       }
     },
     {
@@ -29,14 +40,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01"
+        "🇷🇺 俄罗斯 (Russia) 01",
+        "🇷🇺 俄罗斯 (Russia) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01"
+        "🇷🇺 俄罗斯 (Russia) 01",
+        "🇷🇺 俄罗斯 (Russia) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
