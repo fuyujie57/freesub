@@ -7,46 +7,17 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 01",
       "server": "213.183.63.60",
-      "server_port": 9064,
+      "server_port": 9030,
       "method": "aes-256-cfb",
-      "password": "cp8pRSUAyLhTfVWH"
+      "password": "GeregetR8cvQHzYr"
     },
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 02",
       "server": "213.183.63.60",
-      "server_port": 9054,
-      "method": "aes-256-cfb",
-      "password": "VcFuyXvND2yQWSFY"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 03",
-      "server": "213.183.63.60",
       "server_port": 9049,
       "method": "aes-256-cfb",
       "password": "PRBf4BS2HvJqtWxY"
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 04",
-      "server": "195.123.227.30",
-      "server_port": 4443,
-      "uuid": "729fb096-fbee-11f1-8229-2b51a9fc0fbf",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.chatgpt.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "RUEbF1_5M5q5FOruXFAS30LXXsVYijYCrZnvLksTRyo",
-          "short_id": "c12684306c7cd4ec"
-        }
-      }
     },
     {
       "type": "selector",
@@ -54,9 +25,7 @@
       "outbounds": [
         "auto",
         "🇧🇬 保加利亚 (Bulgaria) 01",
-        "🇧🇬 保加利亚 (Bulgaria) 02",
-        "🇧🇬 保加利亚 (Bulgaria) 03",
-        "🇧🇬 保加利亚 (Bulgaria) 04"
+        "🇧🇬 保加利亚 (Bulgaria) 02"
       ]
     },
     {
@@ -64,9 +33,7 @@
       "tag": "auto",
       "outbounds": [
         "🇧🇬 保加利亚 (Bulgaria) 01",
-        "🇧🇬 保加利亚 (Bulgaria) 02",
-        "🇧🇬 保加利亚 (Bulgaria) 03",
-        "🇧🇬 保加利亚 (Bulgaria) 04"
+        "🇧🇬 保加利亚 (Bulgaria) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

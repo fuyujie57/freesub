@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 01",
-      "server": "149.50.214.4",
+      "server": "82.153.233.81",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 02",
-      "server": "82.153.233.63",
+      "server": "23.166.88.206",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,31 +22,15 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 03",
-      "server": "23.166.88.189",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 04",
-      "server": "178.83.209.126",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 05",
-      "server": "178.83.209.36",
+      "server": "23.166.88.74",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 06",
-      "server": "178.83.209.61",
+      "tag": "🇨🇭 瑞士 (Switzerland) 04",
+      "server": "178.94.213.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -55,7 +39,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -65,9 +49,21 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇨🇭 瑞士 (Switzerland) 05",
+      "server": "140.238.213.114",
+      "server_port": 50160,
+      "password": "84a506ca5aca505696a454d828420b3f",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "insecure": true
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "🇨🇭 瑞士 (Switzerland) 07",
-      "server": "178.94.213.8",
+      "tag": "🇨🇭 瑞士 (Switzerland) 06",
+      "server": "82.153.233.80",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -79,8 +75,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 08",
-      "server": "178.83.209.169",
+      "tag": "🇨🇭 瑞士 (Switzerland) 07",
+      "server": "178.83.209.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -100,8 +96,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇨🇭 瑞士 (Switzerland) 09",
-      "server": "178.83.209.69",
+      "tag": "🇨🇭 瑞士 (Switzerland) 08",
+      "server": "178.83.209.51",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -112,17 +108,9 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 10",
-      "server": "79.127.184.104",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 11",
-      "server": "185.223.57.113",
+      "tag": "🇨🇭 瑞士 (Switzerland) 09",
+      "server": "db66aft.ch1.h1clayd.click",
       "server_port": 443,
       "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
       "tls": {
@@ -152,9 +140,7 @@
         "🇨🇭 瑞士 (Switzerland) 06",
         "🇨🇭 瑞士 (Switzerland) 07",
         "🇨🇭 瑞士 (Switzerland) 08",
-        "🇨🇭 瑞士 (Switzerland) 09",
-        "🇨🇭 瑞士 (Switzerland) 10",
-        "🇨🇭 瑞士 (Switzerland) 11"
+        "🇨🇭 瑞士 (Switzerland) 09"
       ]
     },
     {
@@ -169,9 +155,7 @@
         "🇨🇭 瑞士 (Switzerland) 06",
         "🇨🇭 瑞士 (Switzerland) 07",
         "🇨🇭 瑞士 (Switzerland) 08",
-        "🇨🇭 瑞士 (Switzerland) 09",
-        "🇨🇭 瑞士 (Switzerland) 10",
-        "🇨🇭 瑞士 (Switzerland) 11"
+        "🇨🇭 瑞士 (Switzerland) 09"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
