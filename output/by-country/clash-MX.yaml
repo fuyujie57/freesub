@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 墨西哥 (Mexico) 01
-  server: 151.242.20.15
+  server: 151.242.20.33
   port: 11371
   udp: true
   type: vmess

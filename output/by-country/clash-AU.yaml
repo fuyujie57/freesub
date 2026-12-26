@@ -5,14 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01
-  server: 82.117.225.12
+  server: 172.64.150.17
   port: 443
   udp: true
   type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   tls: true
-  servername: kuruish.org
-  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select

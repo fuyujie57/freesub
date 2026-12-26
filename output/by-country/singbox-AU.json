@@ -6,13 +6,20 @@
     {
       "type": "vless",
       "tag": "🇦🇺 澳大利亚 (Australia) 01",
-      "server": "82.117.225.12",
+      "server": "172.64.150.17",
       "server_port": 443,
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
       "tls": {
         "enabled": true,
-        "server_name": "kuruish.org",
-        "insecure": true
+        "server_name": "xx.jimobenpao.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "xx.jimobenpao.com"
+        }
       }
     },
     {

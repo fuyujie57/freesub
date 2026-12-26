@@ -5,15 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01
-  server: 81.163.22.114
-  port: 443
+  server: xinnusvpn.duckdns.org
+  port: 8443
   udp: true
   type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
   tls: true
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
+  servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
   client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
 proxy-groups:
 - name: PROXIES
   type: select

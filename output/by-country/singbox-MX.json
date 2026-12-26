@@ -6,7 +6,7 @@
     {
       "type": "vmess",
       "tag": "🇲🇽 墨西哥 (Mexico) 01",
-      "server": "151.242.20.15",
+      "server": "151.242.20.33",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
