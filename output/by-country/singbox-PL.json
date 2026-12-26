@@ -6,10 +6,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01",
-      "server": "217.30.10.44",
-      "server_port": 9052,
-      "method": "aes-256-cfb",
-      "password": "jt2ekBNc9HuVtm2a"
+      "server": "178.95.224.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
@@ -20,12 +20,81 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 03",
+      "server": "103.112.70.144",
+      "server_port": 32812,
+      "uuid": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.jetstoreapp.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E",
+          "short_id": "d43a51d6b0196f97"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "9d0812dacc59"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 04",
+      "server": "109.66.98.207",
+      "server_port": 443,
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "c739cet.pl6.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI",
+          "short_id": "4fe1be6dc5eb3a59"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 05",
+      "server": "app-sh-1.worlds-aii-agents.com",
+      "server_port": 443,
+      "uuid": "2c6a3a26-6971-4011-8f09-3caa3338d775",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "assets-sh-1.worlds-aii-agents.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "dHi5I5cJwSA87A6dOgt5opttqpXudUDt1tg3JX98tE8",
+          "short_id": "546e8403f5ba85cc"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02"
+        "🇵🇱 波兰 (Poland) 02",
+        "🇵🇱 波兰 (Poland) 03",
+        "🇵🇱 波兰 (Poland) 04",
+        "🇵🇱 波兰 (Poland) 05"
       ]
     },
     {
@@ -33,7 +102,10 @@
       "tag": "auto",
       "outbounds": [
         "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02"
+        "🇵🇱 波兰 (Poland) 02",
+        "🇵🇱 波兰 (Poland) 03",
+        "🇵🇱 波兰 (Poland) 04",
+        "🇵🇱 波兰 (Poland) 05"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇹 葡萄牙 (Portugal) 01
-  server: 185.222.203.18
+  server: 185.231.233.146
   port: 19999
   udp: true
   type: ss
