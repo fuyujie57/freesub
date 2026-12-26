@@ -5,6 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01
+  server: 194.61.31.126
+  port: 8446
+  udp: true
+  type: hysteria2
+  password: capadmf1d2526a:kLv257VD0xaNnv8Zni55g7dC
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 4Aq0dfygV4UbmCmN
+- name: 🇮🇳 印度 (India) 02
   server: 155.117.141.17
   port: 1270
   udp: true
@@ -22,12 +32,14 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇮🇳 印度 (India) 01
+  - 🇮🇳 印度 (India) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇳 印度 (India) 01
+  - 🇮🇳 印度 (India) 02
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
