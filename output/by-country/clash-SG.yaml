@@ -5,77 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01
-  server: 149.88.23.202
-  port: 18000
+  server: 140.245.113.33
+  port: 443
   udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
+    short-id: c940a3b6d60b8611
+  servername: learn.microsoft.com
+  client-fingerprint: chrome
 - name: 🇸🇬 新加坡 (Singapore) 02
-  server: 149.88.106.72
-  port: 52014
+  server: 146.235.18.14
+  port: 47776
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 03
-  server: 178.83.114.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 04
-  server: 203.27.106.51
-  port: 443
-  udp: true
-  type: vless
-  uuid: e75a9a41-8a5b-4856-b374-cba1b4e31c38
-  tls: true
-  reality-opts:
-    public-key: ea6ODQW7vOyKr7Xz9fp1hkHIQr-IiR1Id97kocOE4js
-    short-id: 61c7ad85793e9bb4
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 05
-  server: 149.88.106.67
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: adfstat.yandex.ru
+    public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
+    short-id: d819a4be9016
+  servername: yahoo.com
   client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 06
-  server: 104.18.113.47
-  port: 443
-  udp: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,10 +38,6 @@ proxy-groups:
   - DIRECT
   - 🇸🇬 新加坡 (Singapore) 01
   - 🇸🇬 新加坡 (Singapore) 02
-  - 🇸🇬 新加坡 (Singapore) 03
-  - 🇸🇬 新加坡 (Singapore) 04
-  - 🇸🇬 新加坡 (Singapore) 05
-  - 🇸🇬 新加坡 (Singapore) 06
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -95,10 +45,6 @@ proxy-groups:
   proxies:
   - 🇸🇬 新加坡 (Singapore) 01
   - 🇸🇬 新加坡 (Singapore) 02
-  - 🇸🇬 新加坡 (Singapore) 03
-  - 🇸🇬 新加坡 (Singapore) 04
-  - 🇸🇬 新加坡 (Singapore) 05
-  - 🇸🇬 新加坡 (Singapore) 06
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

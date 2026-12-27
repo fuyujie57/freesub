@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 墨西哥 (Mexico) 01
-  server: 151.242.20.9
+  server: 151.242.20.27
   port: 19999
   udp: true
   type: ss
