@@ -4,41 +4,34 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇬 保加利亚 (Bulgaria) 01
-  server: 213.183.63.60
-  port: 9028
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 9eeJ2fwnZA5Fxgz8
-- name: 🇧🇬 保加利亚 (Bulgaria) 02
-  server: 195.123.226.21
+- name: 🇹🇼 中国台湾 (Taiwan) 01
+  server: bestcf.030101.xyz
   port: 443
   udp: true
   type: vless
-  uuid: 6589c320-db68-43cd-a273-b46299bab355
-  flow: xtls-rprx-vision
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   tls: true
-  reality-opts:
-    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
-    short-id: 77bb0d07bddbc832
-  servername: gateway.icloud.com
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
   client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇧🇬 保加利亚 (Bulgaria) 01
-  - 🇧🇬 保加利亚 (Bulgaria) 02
+  - 🇹🇼 中国台湾 (Taiwan) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇬 保加利亚 (Bulgaria) 01
-  - 🇧🇬 保加利亚 (Bulgaria) 02
+  - 🇹🇼 中国台湾 (Taiwan) 01
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

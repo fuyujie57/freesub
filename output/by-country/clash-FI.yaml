@@ -5,17 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01
-  server: 65.109.185.243
+  server: 66.151.34.234
   port: 443
   udp: true
   type: vless
-  uuid: 27fb8d25-a21d-4e15-98b9-63d2ca718255
+  uuid: c5499b59-f1f5-4245-83b7-dcc057ca4971
   tls: true
   reality-opts:
-    public-key: s_L52Wkdpv-5Tig23qCF0_BMrpE5BGUA2k4MKljfBg8
-    short-id: fba8
-  servername: yahoo.com
-  client-fingerprint: firefox
+    public-key: 4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY
+    short-id: '92'
+  servername: 5post-gate.x5.ru
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

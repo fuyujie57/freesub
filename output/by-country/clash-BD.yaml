@@ -4,45 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇩 印尼 (Indonesia) 01
-  server: 87.229.48.7
-  port: 52014
+- name: 🇧🇩 孟加拉 (Bangladesh) 01
+  server: 155.117.215.17
+  port: 1270
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇩 印尼 (Indonesia) 02
-  server: 23.27.98.35
-  port: 443
-  udp: true
-  type: vless
-  uuid: d50a4001-5263-4e79-be17-9a8e39aa2bcc
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ins.burmy.xyz
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇮🇩 印尼 (Indonesia) 01
-  - 🇮🇩 印尼 (Indonesia) 02
+  - 🇧🇩 孟加拉 (Bangladesh) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩 印尼 (Indonesia) 01
-  - 🇮🇩 印尼 (Indonesia) 02
+  - 🇧🇩 孟加拉 (Bangladesh) 01
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
