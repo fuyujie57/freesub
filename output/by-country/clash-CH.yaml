@@ -5,37 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇭 瑞士 (Switzerland) 01
-  server: 79.127.184.78
+  server: 79.127.184.76
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭 瑞士 (Switzerland) 02
-  server: 23.166.88.92
+  server: 79.127.184.89
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭 瑞士 (Switzerland) 03
-  server: 23.166.88.113
+  server: 178.83.209.54
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭 瑞士 (Switzerland) 04
-  server: 152.67.75.161
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 3a702d4d1de4949005d8431220e040fb
-  sni: www.bing.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: c13f29db6a638ad2b211b9ce2669ef27
-- name: 🇨🇭 瑞士 (Switzerland) 05
   server: 82.153.233.26
   port: 1270
   udp: true
@@ -46,8 +36,21 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇨🇭 瑞士 (Switzerland) 05
+  server: 82.153.233.70
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇨🇭 瑞士 (Switzerland) 06
-  server: 178.83.209.52
+  server: 82.153.233.61
   port: 52014
   udp: true
   type: vless
@@ -60,8 +63,34 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇨🇭 瑞士 (Switzerland) 07
-  server: 178.94.213.8
-  port: 1270
+  server: 82.153.233.43
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇨🇭 瑞士 (Switzerland) 08
+  server: 178.83.209.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇨🇭 瑞士 (Switzerland) 09
+  server: 178.83.209.69
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -70,6 +99,13 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇨🇭 瑞士 (Switzerland) 10
+  server: leviko-ch9538.shopingggg.ir
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,6 +119,9 @@ proxy-groups:
   - 🇨🇭 瑞士 (Switzerland) 05
   - 🇨🇭 瑞士 (Switzerland) 06
   - 🇨🇭 瑞士 (Switzerland) 07
+  - 🇨🇭 瑞士 (Switzerland) 08
+  - 🇨🇭 瑞士 (Switzerland) 09
+  - 🇨🇭 瑞士 (Switzerland) 10
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -95,6 +134,9 @@ proxy-groups:
   - 🇨🇭 瑞士 (Switzerland) 05
   - 🇨🇭 瑞士 (Switzerland) 06
   - 🇨🇭 瑞士 (Switzerland) 07
+  - 🇨🇭 瑞士 (Switzerland) 08
+  - 🇨🇭 瑞士 (Switzerland) 09
+  - 🇨🇭 瑞士 (Switzerland) 10
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

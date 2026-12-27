@@ -5,21 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01
-  server: 93.177.115.54
-  port: 19999
+  server: 5.188.181.201
+  port: 9054
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-cfb
+  password: VcFuyXvND2yQWSFY
 - name: 🇪🇸 西班牙 (Spain) 02
-  server: 93.177.115.63
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇸 西班牙 (Spain) 03
-  server: 151.247.78.16
+  server: 151.247.78.25
   port: 52014
   udp: true
   type: vless
@@ -31,13 +24,27 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇪🇸 西班牙 (Spain) 04
+- name: 🇪🇸 西班牙 (Spain) 03
   server: 45.86.229.170
   port: 56019
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: ObtKsL3n3IqPZqXC1G8FmR
+- name: 🇪🇸 西班牙 (Spain) 04
+  server: 140.235.169.8
+  port: 8443
+  udp: true
+  type: vless
+  uuid: b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c
+  tls: true
+  reality-opts:
+    public-key: hwwiWVqYq5b7S0JaXNSxjWSEv_1OUFMaWJGHzeAGyRM
+  servername: cdn.steamstatic.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: TunService
 proxy-groups:
 - name: PROXIES
   type: select
