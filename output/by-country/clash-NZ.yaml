@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇿 新西兰 (New Zealand) 01
-  server: 151.241.36.18
+  server: 151.241.36.9
   port: 19999
   udp: true
   type: ss

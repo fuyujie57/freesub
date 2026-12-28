@@ -6,13 +6,22 @@
     {
       "type": "vless",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01",
-      "server": "156.226.168.118",
-      "server_port": 56045,
-      "uuid": "d482e657-ef11-45d1-8fc9-1533a26ae35a",
+      "server": "181.215.18.22",
+      "server_port": 443,
+      "uuid": "b0f584cf-d5a1-41db-92a5-aa5b22b24bed",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "156.226.168.118",
-        "insecure": false
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE",
+          "short_id": "fac2b6838ebd77f9"
+        }
       }
     },
     {

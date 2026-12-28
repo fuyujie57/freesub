@@ -5,14 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01
-  server: 156.226.168.118
-  port: 56045
+  server: 181.215.18.22
+  port: 443
   udp: true
   type: vless
-  uuid: d482e657-ef11-45d1-8fc9-1533a26ae35a
+  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
+  flow: xtls-rprx-vision
   tls: true
-  servername: 156.226.168.118
-  skip-cert-verify: false
+  reality-opts:
+    public-key: nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE
+    short-id: fac2b6838ebd77f9
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

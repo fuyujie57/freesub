@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇱 以色列 (Israel) 01
-  server: 79.176.255.18
+  server: 169.150.248.97
   port: 19999
   udp: true
   type: ss

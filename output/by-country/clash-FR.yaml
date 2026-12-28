@@ -5,98 +5,120 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01
-  server: 79.127.134.247
+  server: 79.137.99.183
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 02
-  server: 198.244.167.90
+  server: 167.17.64.78
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 03
-  server: 198.244.202.121
+  server: 172.99.189.181
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 04
-  server: 38.109.228.37
+  server: 167.17.64.14
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 05
-  server: 38.109.228.202
+  server: 38.109.228.89
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 06
-  server: 172.99.189.49
+  server: 38.109.228.232
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 07
-  server: 23.162.152.65
+  server: 57.129.76.233
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 08
-  server: 167.17.64.137
+  server: 38.109.228.162
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 09
-  server: 167.17.64.175
+  server: 167.17.64.3
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 10
-  server: 172.99.189.50
-  port: 19999
+  server: 38.109.228.43
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
 - name: 🇫🇷 法国 (France) 11
-  server: 23.162.152.22
-  port: 19999
+  server: 172.99.189.50
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇫🇷 法国 (France) 12
-  server: 172.99.189.142
-  port: 19999
+  server: 172.99.189.174
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 13
-  server: 167.17.64.189
-  port: 19999
+  server: 172.99.189.49
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
 - name: 🇫🇷 法国 (France) 14
-  server: 178.93.91.7
+  server: 38.109.228.223
   port: 52014
   udp: true
   type: vless
@@ -109,7 +131,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇫🇷 法国 (France) 15
-  server: 167.17.64.89
+  server: 38.109.228.21
   port: 52014
   udp: true
   type: vless
@@ -120,9 +142,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: ''
+  client-fingerprint: random
 - name: 🇫🇷 法国 (France) 16
-  server: 38.109.228.43
+  server: 172.99.189.64
   port: 52014
   udp: true
   type: vless
@@ -135,7 +157,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇫🇷 法国 (France) 17
-  server: 167.17.64.195
+  server: 46.105.222.155
   port: 52014
   udp: true
   type: vless
@@ -148,18 +170,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇫🇷 法国 (France) 18
-  server: 38.109.228.67
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 19
-  server: 172.99.189.13
+  server: 23.162.152.65
   port: 52014
   udp: true
   type: vless
@@ -171,32 +182,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇫🇷 法国 (France) 20
-  server: 172.99.189.60
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 21
-  server: 164.138.2.35
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: 6ba85179e30d4fc2
-  servername: apple.com
-  client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 22
-  server: 172.99.189.7
+- name: 🇫🇷 法国 (France) 19
+  server: 172.99.189.184
   port: 8443
   udp: true
   type: vless
@@ -208,28 +195,45 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: adfstat.yandex.ru
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 23
-  server: 108.138.32.110
-  port: 443
+- name: 🇫🇷 法国 (France) 20
+  server: 201.58.153.66
+  port: 2095
   udp: true
   type: vless
-  uuid: d1d7e61a-c000-439f-b352-a6ee084569a2
+  uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
+  flow: xtls-rprx-vision
   tls: true
-  servername: d14jyezfrcyf60.cloudfront.net
-  skip-cert-verify: false
+  reality-opts:
+    public-key: rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs
+    short-id: 4cc13b9ea2272f0e
+  servername: igra.njservice.ru
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d14jyezfrcyf60.cloudfront.net
-- name: 🇫🇷 法国 (France) 24
-  server: 172.99.189.48
-  port: 19999
+- name: 🇫🇷 法国 (France) 21
+  server: 167.17.64.239
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 22
+  server: 178.92.58.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -258,8 +262,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 20
   - 🇫🇷 法国 (France) 21
   - 🇫🇷 法国 (France) 22
-  - 🇫🇷 法国 (France) 23
-  - 🇫🇷 法国 (France) 24
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -287,8 +289,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 20
   - 🇫🇷 法国 (France) 21
   - 🇫🇷 法国 (France) 22
-  - 🇫🇷 法国 (France) 23
-  - 🇫🇷 法国 (France) 24
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
