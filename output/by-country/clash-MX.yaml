@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇮 芬兰 (Finland) 01
-  server: 85d7c15fb5b2.xorvia.ir
-  port: 443
+- name: 🇲🇽 墨西哥 (Mexico) 01
+  server: 151.242.20.33
+  port: 11371
   udp: true
-  type: vless
-  uuid: 194ae8b9-0426-43ac-9bd5-6da9ea92857c
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: static.214.145.90.157.clients.your-server.de
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇫🇮 芬兰 (Finland) 01
+  - 🇲🇽 墨西哥 (Mexico) 01
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇮 芬兰 (Finland) 01
+  - 🇲🇽 墨西哥 (Mexico) 01
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 01",
-      "server": "178.93.212.180",
+      "server": "178.93.212.126",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,15 +14,44 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 02",
-      "server": "178.93.212.81",
+      "server": "178.93.212.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 03",
-      "server": "178.93.212.214",
+      "server": "134.195.198.163",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "PmCqK98WqhSC"
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇦 加拿大 (Canada) 04",
+      "server": "178.93.212.196",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇦 加拿大 (Canada) 05",
+      "server": "178.93.212.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -42,8 +71,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇦 加拿大 (Canada) 04",
-      "server": "178.93.212.16",
+      "tag": "🇨🇦 加拿大 (Canada) 06",
+      "server": "178.93.212.124",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -52,7 +81,28 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇦 加拿大 (Canada) 07",
+      "server": "178.93.212.187",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -63,8 +113,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇨🇦 加拿大 (Canada) 05",
-      "server": "178.93.212.150",
+      "tag": "🇨🇦 加拿大 (Canada) 08",
+      "server": "178.93.212.87",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -76,8 +126,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇨🇦 加拿大 (Canada) 06",
-      "server": "178.93.212.42",
+      "tag": "🇨🇦 加拿大 (Canada) 09",
+      "server": "178.93.212.231",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -89,8 +139,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇨🇦 加拿大 (Canada) 07",
-      "server": "178.93.212.204",
+      "tag": "🇨🇦 加拿大 (Canada) 10",
+      "server": "178.93.212.141",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -98,6 +148,79 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇨🇦 加拿大 (Canada) 11",
+      "server": "66.70.179.198",
+      "server_port": 8444,
+      "password": "capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl",
+      "tls": {
+        "enabled": true,
+        "server_name": "vpn.local",
+        "insecure": true
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "KCxd7iT2uwrrWvLM"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇦 加拿大 (Canada) 12",
+      "server": "155.138.156.13",
+      "server_port": 8443,
+      "uuid": "75689fde-9424-4005-aece-5718bb202b8a",
+      "tls": {
+        "enabled": true,
+        "server_name": "lfk45ky1.zibayeman.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "lfk45ky1.zibayeman.com"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇦 加拿大 (Canada) 13",
+      "server": "178.93.212.105",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇦 加拿大 (Canada) 14",
+      "server": "209.200.246.148",
+      "server_port": 443,
+      "uuid": "ca52e2b6-fb9f-4dac-b6dc-49da9923f251",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk",
+          "short_id": "f98843107912e782"
+        }
       }
     },
     {
@@ -111,7 +234,14 @@
         "🇨🇦 加拿大 (Canada) 04",
         "🇨🇦 加拿大 (Canada) 05",
         "🇨🇦 加拿大 (Canada) 06",
-        "🇨🇦 加拿大 (Canada) 07"
+        "🇨🇦 加拿大 (Canada) 07",
+        "🇨🇦 加拿大 (Canada) 08",
+        "🇨🇦 加拿大 (Canada) 09",
+        "🇨🇦 加拿大 (Canada) 10",
+        "🇨🇦 加拿大 (Canada) 11",
+        "🇨🇦 加拿大 (Canada) 12",
+        "🇨🇦 加拿大 (Canada) 13",
+        "🇨🇦 加拿大 (Canada) 14"
       ]
     },
     {
@@ -124,7 +254,14 @@
         "🇨🇦 加拿大 (Canada) 04",
         "🇨🇦 加拿大 (Canada) 05",
         "🇨🇦 加拿大 (Canada) 06",
-        "🇨🇦 加拿大 (Canada) 07"
+        "🇨🇦 加拿大 (Canada) 07",
+        "🇨🇦 加拿大 (Canada) 08",
+        "🇨🇦 加拿大 (Canada) 09",
+        "🇨🇦 加拿大 (Canada) 10",
+        "🇨🇦 加拿大 (Canada) 11",
+        "🇨🇦 加拿大 (Canada) 12",
+        "🇨🇦 加拿大 (Canada) 13",
+        "🇨🇦 加拿大 (Canada) 14"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

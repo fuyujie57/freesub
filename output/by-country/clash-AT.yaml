@@ -5,18 +5,34 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇹 奥地利 (Austria) 01
-  server: 82.110.60.6
-  port: 11371
+  server: 154.47.19.33
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇹 奥地利 (Austria) 02
-  server: 154.47.19.44
+  server: leviko-at8952.shopingggg.ir
+  port: 8388
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+- name: 🇦🇹 奥地利 (Austria) 03
+  server: 152.53.50.8
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ZTPAqietRqO4G5WlzTTwtIeOZGeh9xn9JbPvjSBo_ms
+    short-id: 109d360e9a957b8e
+  servername: entry.mykey.center
+  client-fingerprint: firefox
+- name: 🇦🇹 奥地利 (Austria) 04
+  server: 82.110.60.25
   port: 52014
   udp: true
   type: vless
@@ -28,17 +44,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇦🇹 奥地利 (Austria) 03
-  server: 82.110.60.33
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -48,6 +53,7 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 01
   - 🇦🇹 奥地利 (Austria) 02
   - 🇦🇹 奥地利 (Austria) 03
+  - 🇦🇹 奥地利 (Austria) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -56,6 +62,7 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 01
   - 🇦🇹 奥地利 (Austria) 02
   - 🇦🇹 奥地利 (Austria) 03
+  - 🇦🇹 奥地利 (Austria) 04
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

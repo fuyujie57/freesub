@@ -4,46 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇹🇭 泰国 (Thailand) 01",
-      "server": "13.249.74.69",
-      "server_port": 80,
-      "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
-      "transport": {
-        "type": "ws",
-        "path": "/put",
-        "headers": {
-          "Host": "ds6fb3q8fg3nh.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇭 泰国 (Thailand) 02",
-      "server": "8.213.195.38",
-      "server_port": 31674,
-      "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/111"
-      }
+      "server": "82.110.49.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 泰国 (Thailand) 01",
-        "🇹🇭 泰国 (Thailand) 02"
+        "🇹🇭 泰国 (Thailand) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 泰国 (Thailand) 01",
-        "🇹🇭 泰国 (Thailand) 02"
+        "🇹🇭 泰国 (Thailand) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

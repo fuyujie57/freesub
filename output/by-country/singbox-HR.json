@@ -4,18 +4,10 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 01",
-      "server": "213.183.63.60",
-      "server_port": 9064,
-      "method": "aes-256-cfb",
-      "password": "cp8pRSUAyLhTfVWH"
-    },
-    {
       "type": "vmess",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 02",
-      "server": "82.22.99.15",
-      "server_port": 11371,
+      "tag": "🇭🇷 克罗地亚 (Croatia) 01",
+      "server": "82.47.142.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -29,16 +21,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇬 保加利亚 (Bulgaria) 01",
-        "🇧🇬 保加利亚 (Bulgaria) 02"
+        "🇭🇷 克罗地亚 (Croatia) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇬 保加利亚 (Bulgaria) 01",
-        "🇧🇬 保加利亚 (Bulgaria) 02"
+        "🇭🇷 克罗地亚 (Croatia) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
