@@ -5,37 +5,46 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: 217.30.10.44
-  port: 9076
+  server: 84.20.4.84
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S2zDyyPcmZN2h8EC
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇵🇱 波兰 (Poland) 02
-  server: app-sh-1.worlds-aii-agents.com
+  server: 82.24.145.26
   port: 443
   udp: true
   type: vless
-  uuid: 2c6a3a26-6971-4011-8f09-3caa3338d775
-  flow: xtls-rprx-vision
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   tls: true
   reality-opts:
-    public-key: dHi5I5cJwSA87A6dOgt5opttqpXudUDt1tg3JX98tE8
-    short-id: 546e8403f5ba85cc
-  servername: assets-sh-1.worlds-aii-agents.com
-  client-fingerprint: chrome
+    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
+    short-id: 943707aa6d8f9300
+  servername: dc56f0g.pl6.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: f285e2f0f29d
 - name: 🇵🇱 波兰 (Poland) 03
-  server: 3642abt.pl4.fernpath.top
+  server: bcfac2g.pl4.fernpath.top
   port: 443
   udp: true
   type: vless
   uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
   tls: true
   reality-opts:
-    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
-    short-id: 1fd40b10222db7e5
-  servername: 3642abt.pl4.fernpath.top
+    public-key: dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY
+    short-id: ed2826587d6cd9a7
+  servername: bcfac2g.pl4.fernpath.top
   client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: a3bc68a87656
 proxy-groups:
 - name: PROXIES
   type: select
