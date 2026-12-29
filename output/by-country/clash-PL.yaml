@@ -6,37 +6,44 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
   server: 217.30.10.44
-  port: 9095
+  port: 9052
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: N7j3pdTYkKmsy8CR
+  password: jt2ekBNc9HuVtm2a
 - name: 🇵🇱 波兰 (Poland) 02
-  server: 178.95.224.16
-  port: 52014
+  server: 84.20.4.84
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇱 波兰 (Poland) 03
-  server: get-84.antiviruses.cc
+  server: 188.132.174.143
   port: 443
   udp: true
   type: vless
-  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 13gaRgcnBGygbn2LLz8NPOXEgDSIGVbVqPeijiWo3Hk
-    short-id: f0893d2020594e2d
-  servername: get-84.antiviruses.cc
-  client-fingerprint: qq
+    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+    short-id: 4fe1be6dc5eb3a59
+  servername: c739cet.pl6.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 04
+  server: app-sh-1.worlds-aii-agents.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2c6a3a26-6971-4011-8f09-3caa3338d775
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: dHi5I5cJwSA87A6dOgt5opttqpXudUDt1tg3JX98tE8
+    short-id: 546e8403f5ba85cc
+  servername: assets-sh-1.worlds-aii-agents.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,6 +53,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
   - 🇵🇱 波兰 (Poland) 03
+  - 🇵🇱 波兰 (Poland) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,6 +62,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 01
   - 🇵🇱 波兰 (Poland) 02
   - 🇵🇱 波兰 (Poland) 03
+  - 🇵🇱 波兰 (Poland) 04
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

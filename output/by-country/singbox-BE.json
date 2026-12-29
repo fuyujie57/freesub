@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇪 比利时 (Belgium) 01",
-      "server": "82.152.192.95",
+      "server": "82.152.192.162",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,8 +14,21 @@
     {
       "type": "vmess",
       "tag": "🇧🇪 比利时 (Belgium) 02",
-      "server": "82.152.192.66",
-      "server_port": 1270,
+      "server": "188.191.111.36",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 (Belgium) 03",
+      "server": "82.152.192.223",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -30,7 +43,8 @@
       "outbounds": [
         "auto",
         "🇧🇪 比利时 (Belgium) 01",
-        "🇧🇪 比利时 (Belgium) 02"
+        "🇧🇪 比利时 (Belgium) 02",
+        "🇧🇪 比利时 (Belgium) 03"
       ]
     },
     {
@@ -38,7 +52,8 @@
       "tag": "auto",
       "outbounds": [
         "🇧🇪 比利时 (Belgium) 01",
-        "🇧🇪 比利时 (Belgium) 02"
+        "🇧🇪 比利时 (Belgium) 02",
+        "🇧🇪 比利时 (Belgium) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
