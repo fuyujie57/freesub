@@ -6,7 +6,22 @@
     {
       "type": "vmess",
       "tag": "🇰🇷 韩国 (South Korea) 01",
-      "server": "141.164.34.105",
+      "server": "140.238.2.81",
+      "server_port": 39892,
+      "uuid": "2f05e358-0758-45ef-98c0-23e975ad2c46",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/2f05e358-0758-45ef-98c0-23e975ad2c46-vm",
+        "headers": {
+          "Host": "www.bing.com"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇷 韩国 (South Korea) 02",
+      "server": "158.247.225.206",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -21,14 +36,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01"
+        "🇰🇷 韩国 (South Korea) 01",
+        "🇰🇷 韩国 (South Korea) 02"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01"
+        "🇰🇷 韩国 (South Korea) 01",
+        "🇰🇷 韩国 (South Korea) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

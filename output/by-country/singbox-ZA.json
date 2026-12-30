@@ -4,25 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 01 (家宽)",
-      "server": "86.110.41.28",
-      "server_port": 825,
-      "uuid": "d8b42cd5-b149-4356-9e61-111111111111"
+      "type": "shadowsocks",
+      "tag": "🇿🇦 南非 (South Africa) 01",
+      "server": "102.37.156.224",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "aduB9HGxQHjA2SBMRjkHX6"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽)"
+        "🇿🇦 南非 (South Africa) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽)"
+        "🇿🇦 南非 (South Africa) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

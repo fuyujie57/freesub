@@ -6,36 +6,36 @@
     {
       "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01",
-      "server": "152.32.254.68",
-      "server_port": 5010,
-      "password": "eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ",
+      "server": "149.104.3.16",
+      "server_port": 43474,
+      "password": "vhujj2s8lhdqi0i5",
       "tls": {
         "enabled": true,
-        "server_name": "152.32.254.68",
-        "insecure": true
+        "server_name": "149.104.3.16",
+        "insecure": false
       },
       "obfs": {
         "type": "salamander",
-        "password": "7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9"
+        "password": "sk5qeik477no18ep"
       }
     },
     {
       "type": "vless",
       "tag": "🇭🇰 中国香港 (Hong Kong) 02",
       "server": "103.238.227.211",
-      "server_port": 21003,
+      "server_port": 21002,
       "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
       "tls": {
         "enabled": true,
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo",
-          "short_id": "eb9539689690d35c"
+          "short_id": "f0e6a8bb98db3efd"
         }
       }
     },
