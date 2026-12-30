@@ -4,66 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇵🇱 波兰 (Poland) 01",
-      "server": "177.202.71.170",
-      "server_port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
-      "flow": "xtls-rprx-vision",
+      "server": "178.95.224.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "plcdn-a1.msemse.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA",
-          "short_id": "58b281371fb21d07"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 02",
-      "server": "109.66.98.207",
-      "server_port": 443,
-      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "c739cet.pl6.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI",
-          "short_id": "4fe1be6dc5eb3a59"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 03",
-      "server": "4d6052t.pl9.pellwick.top",
-      "server_port": 443,
-      "uuid": "f7fb58cc-dd38-437f-8186-c87f9d91c243",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "4d6052t.pl9.pellwick.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vdHhtZCkLFkZyedpcVTdNHEyyw6K5-a7r6z4QZvlZEU",
-          "short_id": "99c0b6d518c42f89"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -71,18 +21,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02",
-        "🇵🇱 波兰 (Poland) 03"
+        "🇵🇱 波兰 (Poland) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 波兰 (Poland) 01",
-        "🇵🇱 波兰 (Poland) 02",
-        "🇵🇱 波兰 (Poland) 03"
+        "🇵🇱 波兰 (Poland) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

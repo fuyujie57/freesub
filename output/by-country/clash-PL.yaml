@@ -5,44 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01
-  server: 177.202.71.170
-  port: 443
+  server: 178.95.224.6
+  port: 11371
   udp: true
-  type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
-  servername: plcdn-a1.msemse.ru
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 02
-  server: 109.66.98.207
-  port: 443
-  udp: true
-  type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
-    short-id: 4fe1be6dc5eb3a59
-  servername: c739cet.pl6.hopnode.icu
-  client-fingerprint: random
-- name: 🇵🇱 波兰 (Poland) 03
-  server: 4d6052t.pl9.pellwick.top
-  port: 443
-  udp: true
-  type: vless
-  uuid: f7fb58cc-dd38-437f-8186-c87f9d91c243
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: vdHhtZCkLFkZyedpcVTdNHEyyw6K5-a7r6z4QZvlZEU
-    short-id: 99c0b6d518c42f89
-  servername: 4d6052t.pl9.pellwick.top
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -50,16 +22,12 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇵🇱 波兰 (Poland) 01
-  - 🇵🇱 波兰 (Poland) 02
-  - 🇵🇱 波兰 (Poland) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇵🇱 波兰 (Poland) 01
-  - 🇵🇱 波兰 (Poland) 02
-  - 🇵🇱 波兰 (Poland) 03
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

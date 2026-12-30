@@ -4,40 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽)",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-      "tls": {
-        "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 (移动家宽)",
-      "server": "trtn.fusetea.ir",
-      "server_port": 4050,
-      "method": "chacha20-ietf-poly1305",
-      "password": "0tOUnml_H3lHtCC4DUt6FQIt4V3aU452"
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 01 (家宽)",
+      "server": "86.110.41.28",
+      "server_port": 825,
+      "uuid": "d8b42cd5-b149-4356-9e61-111111111111"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽)",
-        "🇹🇷 土耳其 (Turkey) 02 (移动家宽)"
+        "🇺🇸 美国 (United States) 01 (家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽)",
-        "🇹🇷 土耳其 (Turkey) 02 (移动家宽)"
+        "🇺🇸 美国 (United States) 01 (家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

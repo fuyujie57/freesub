@@ -4,36 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
-  server: iikk.j7qe.47mb.a.rros.cc
-  port: 9444
+- name: 🇺🇸 美国 (United States) 01 (家宽)
+  server: 86.110.41.28
+  port: 825
   udp: true
-  type: trojan
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  sni: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽)
-  server: trtn.fusetea.ir
-  port: 4050
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 0tOUnml_H3lHtCC4DUt6FQIt4V3aU452
+  type: vless
+  uuid: d8b42cd5-b149-4356-9e61-111111111111
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
-  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽)
+  - 🇺🇸 美国 (United States) 01 (家宽)
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽)
-  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽)
+  - 🇺🇸 美国 (United States) 01 (家宽)
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
