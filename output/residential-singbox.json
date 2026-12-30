@@ -4,39 +4,40 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 01 (家宽)",
-      "server": "157.173.18.91",
-      "server_port": 443,
-      "uuid": "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa",
-      "flow": "xtls-rprx-vision",
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽)",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
       "tls": {
         "enabled": true,
-        "server_name": "rheinmode.rtxownerez.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE",
-          "short_id": "569eb4ca6edbd45f"
-        }
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 (移动家宽)",
+      "server": "trtn.fusetea.ir",
+      "server_port": 4050,
+      "method": "chacha20-ietf-poly1305",
+      "password": "0tOUnml_H3lHtCC4DUt6FQIt4V3aU452"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 德国 (Germany) 01 (家宽)"
+        "🇹🇼 中国台湾 (Taiwan) 01 (家宽)",
+        "🇹🇷 土耳其 (Turkey) 02 (移动家宽)"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 德国 (Germany) 01 (家宽)"
+        "🇹🇼 中国台湾 (Taiwan) 01 (家宽)",
+        "🇹🇷 土耳其 (Turkey) 02 (移动家宽)"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

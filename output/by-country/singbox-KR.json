@@ -4,41 +4,42 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇰🇷 韩国 (South Korea) 01",
-      "server": "158.247.233.85",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "141.164.37.134",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇰🇷 韩国 (South Korea) 02",
-      "server": "141.164.34.105",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇰🇷 韩国 (South Korea) 03",
-      "server": "158.247.197.93",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇷 韩国 (South Korea) 04",
-      "server": "140.238.2.81",
-      "server_port": 39892,
-      "uuid": "2f05e358-0758-45ef-98c0-23e975ad2c46",
-      "security": "auto",
+      "server": "104.21.72.148",
+      "server_port": 443,
+      "uuid": "f975886f-e0e5-4b19-8c2d-e837be502d1a",
+      "tls": {
+        "enabled": true,
+        "server_name": "app1.xive.org",
+        "insecure": false
+      },
       "transport": {
         "type": "ws",
-        "path": "/2f05e358-0758-45ef-98c0-23e975ad2c46-vm",
+        "path": "/ws-d3612bae",
         "headers": {
-          "Host": "www.bing.com"
+          "Host": "app1.xive.org"
         }
       }
     },
@@ -48,9 +49,7 @@
       "outbounds": [
         "auto",
         "🇰🇷 韩国 (South Korea) 01",
-        "🇰🇷 韩国 (South Korea) 02",
-        "🇰🇷 韩国 (South Korea) 03",
-        "🇰🇷 韩国 (South Korea) 04"
+        "🇰🇷 韩国 (South Korea) 02"
       ]
     },
     {
@@ -58,9 +57,7 @@
       "tag": "auto",
       "outbounds": [
         "🇰🇷 韩国 (South Korea) 01",
-        "🇰🇷 韩国 (South Korea) 02",
-        "🇰🇷 韩国 (South Korea) 03",
-        "🇰🇷 韩国 (South Korea) 04"
+        "🇰🇷 韩国 (South Korea) 02"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
