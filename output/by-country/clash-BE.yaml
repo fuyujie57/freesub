@@ -5,32 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇪 比利时 (Belgium) 01
-  server: 188.191.111.49
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 02
-  server: 82.152.192.226
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时 (Belgium) 03
-  server: 82.152.192.64
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 04
-  server: 82.152.192.217
+  server: 82.152.192.153
   port: 1270
   udp: true
   type: vmess
@@ -40,8 +15,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 05
-  server: 188.191.111.47
+- name: 🇧🇪 比利时 (Belgium) 02
+  server: 188.191.111.57
   port: 52014
   udp: true
   type: vless
@@ -52,7 +27,29 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
+- name: 🇧🇪 比利时 (Belgium) 03
+  server: 82.152.192.201
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 04
+  server: 82.152.192.233
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -63,7 +60,6 @@ proxy-groups:
   - 🇧🇪 比利时 (Belgium) 02
   - 🇧🇪 比利时 (Belgium) 03
   - 🇧🇪 比利时 (Belgium) 04
-  - 🇧🇪 比利时 (Belgium) 05
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,7 +69,6 @@ proxy-groups:
   - 🇧🇪 比利时 (Belgium) 02
   - 🇧🇪 比利时 (Belgium) 03
   - 🇧🇪 比利时 (Belgium) 04
-  - 🇧🇪 比利时 (Belgium) 05
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
