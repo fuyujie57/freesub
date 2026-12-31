@@ -5,12 +5,29 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01
-  server: 185.135.86.175
-  port: 9007
+  server: 87.82.206.8
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: kSPmvwdFzGMMW5pY
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇻 拉脱维亚 (Latvia) 02
+  server: 46.28.64.160
+  port: 443
+  udp: true
+  type: vless
+  uuid: 351955cd-fcd8-437a-85fa-1e8f223aa662
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: UdORWupnFMb9iXNe961xx4QrCuVwuEg9XCkLOE5eRSg
+    short-id: 532e18d89700dc9b
+  servername: www.ubuntu.com
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -18,12 +35,14 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇱🇻 拉脱维亚 (Latvia) 01
+  - 🇱🇻 拉脱维亚 (Latvia) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇱🇻 拉脱维亚 (Latvia) 01
+  - 🇱🇻 拉脱维亚 (Latvia) 02
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

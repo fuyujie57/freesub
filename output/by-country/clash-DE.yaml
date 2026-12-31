@@ -5,34 +5,59 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01
-  server: 64.204.147.117
-  port: 19999
+  server: 47.87.182.67
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
 - name: 🇩🇪 德国 (Germany) 02
-  server: 64.204.147.198
+  server: 82.153.62.108
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 03
-  server: 82.153.62.143
-  port: 52014
+  server: 64.204.147.234
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 04
-  server: 64.204.147.106
+  server: 82.153.62.81
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 05
+  server: 54.75.52.57
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
+- name: 🇩🇪 德国 (Germany) 06
+  server: 152.233.20.227
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 07
+  server: 89.163.239.238
+  port: 8444
+  udp: true
+  type: hysteria2
+  password: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 3EVwb0oCVHdstdqF
+- name: 🇩🇪 德国 (Germany) 08
+  server: 64.204.147.196
   port: 52014
   udp: true
   type: vless
@@ -44,19 +69,21 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 05
-  server: 64.204.147.177
-  port: 11371
+- name: 🇩🇪 德国 (Germany) 09
+  server: 151.242.31.43
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 06
-  server: 151.242.31.188
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 10
+  server: 82.153.62.107
   port: 1270
   udp: true
   type: vmess
@@ -66,7 +93,57 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 07
+- name: 🇩🇪 德国 (Germany) 11
+  server: 178.208.178.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
+- name: 🇩🇪 德国 (Germany) 12
+  server: 151.242.31.98
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 13
+  server: 195.252.179.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2af1d1f7-aabf-0004-9827-2a5d263bd59e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  servername: key-master-saver.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 14
+  server: 64.204.147.115
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇩🇪 德国 (Germany) 15
   server: 82.153.62.61
   port: 52014
   udp: true
@@ -79,8 +156,30 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 08
-  server: 82.153.62.152
+- name: 🇩🇪 德国 (Germany) 16
+  server: 151.242.31.150
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 17
+  server: 82.153.62.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 18
+  server: 95.177.109.35
   port: 52014
   udp: true
   type: vless
@@ -91,55 +190,88 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 09
-  server: 64.204.147.134
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 10
-  server: 45.129.242.56
-  port: 443
-  udp: true
-  type: vless
-  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
-    short-id: abcdef
-  servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 11
-  server: 91.107.169.224
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
-  alterId: 0
-  cipher: auto
-  network: httpupgrade
-- name: 🇩🇪 德国 (Germany) 12
-  server: 151.241.173.122
+- name: 🇩🇪 德国 (Germany) 19
+  server: 91.98.98.152
   port: 443
   udp: true
   type: vless
-  uuid: 61e05716-d2dd-47e0-914e-8d1eb6e7f952
+  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: IkfL34MRRnevuuUTIL21FaLNPO5YycYiMlSykwu6_FA
-    short-id: 4fc5cca298754087
-  servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇩🇪 德国 (Germany) 13
-  server: leviko-de2826.shopingggg.ir
+    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
+    short-id: 158e0d07275f5969
+  servername: www.asus.com
+  client-fingerprint: ''
+- name: 🇩🇪 德国 (Germany) 20
+  server: 31.56.214.236
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0139a115-6885-4a78-85f4-cca41306b416
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: TDYUzMjtAUkbHkTYQr2hBZ9CBrf2hRhRmkC1mDNlWQg
+    short-id: e6ca1c6d68a99ce6
+  servername: de.autoparts244.net
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 21
+  server: aws28-0cb6.ir-learn.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7105fc6b-928b-4526-936b-1ee8eb154796
+  tls: true
+  servername: aws28-0cb6.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
+- name: 🇩🇪 德国 (Germany) 22
+  server: 104.224.47.158
+  port: 443
+  udp: true
+  type: vless
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 23
+  server: 65.9.95.124
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8b2768b4-6568-4bb5-a8eb-4f854e811447
+  tls: true
+  servername: d23br0fn2cyr09.cloudfront.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: d23br0fn2cyr09.cloudfront.net
+- name: 🇩🇪 德国 (Germany) 24
+  server: 157.22.192.233
+  port: 443
+  udp: true
+  type: vless
+  uuid: 235235d8-698d-4d1e-8174-f81d8ec0991d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
+    short-id: 843f1527bf032568
+  servername: www.wildberries.ru
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 25
+  server: 79.127.141.120
   port: 1270
   udp: true
   type: vmess
@@ -149,30 +281,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 14
-  server: 172.67.156.116
-  port: 2052
+- name: 🇩🇪 德国 (Germany) 26
+  server: 178.105.180.142
+  port: 4443
   udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🇩🇪 德国 (Germany) 15
-  server: 94.103.90.148
-  port: 8111
-  udp: true
-  type: vless
-  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
-  tls: true
-  servername: cascade-va304.axolab.org
-  skip-cert-verify: false
-  client-fingerprint: android
-  network: ws
-  ws-opts:
-    path: /pilot-ws
+  type: vmess
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  alterId: 0
+  cipher: auto
 proxy-groups:
 - name: PROXIES
   type: select
@@ -194,6 +310,17 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 13
   - 🇩🇪 德国 (Germany) 14
   - 🇩🇪 德国 (Germany) 15
+  - 🇩🇪 德国 (Germany) 16
+  - 🇩🇪 德国 (Germany) 17
+  - 🇩🇪 德国 (Germany) 18
+  - 🇩🇪 德国 (Germany) 19
+  - 🇩🇪 德国 (Germany) 20
+  - 🇩🇪 德国 (Germany) 21
+  - 🇩🇪 德国 (Germany) 22
+  - 🇩🇪 德国 (Germany) 23
+  - 🇩🇪 德国 (Germany) 24
+  - 🇩🇪 德国 (Germany) 25
+  - 🇩🇪 德国 (Germany) 26
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -214,6 +341,17 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 13
   - 🇩🇪 德国 (Germany) 14
   - 🇩🇪 德国 (Germany) 15
+  - 🇩🇪 德国 (Germany) 16
+  - 🇩🇪 德国 (Germany) 17
+  - 🇩🇪 德国 (Germany) 18
+  - 🇩🇪 德国 (Germany) 19
+  - 🇩🇪 德国 (Germany) 20
+  - 🇩🇪 德国 (Germany) 21
+  - 🇩🇪 德国 (Germany) 22
+  - 🇩🇪 德国 (Germany) 23
+  - 🇩🇪 德国 (Germany) 24
+  - 🇩🇪 德国 (Germany) 25
+  - 🇩🇪 德国 (Germany) 26
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

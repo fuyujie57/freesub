@@ -6,8 +6,8 @@
     {
       "type": "vmess",
       "tag": "🇵🇹 葡萄牙 (Portugal) 01",
-      "server": "185.222.203.15",
-      "server_port": 11371,
+      "server": "185.231.233.146",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {

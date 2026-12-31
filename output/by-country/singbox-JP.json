@@ -4,28 +4,64 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "hysteria2",
       "tag": "🇯🇵 日本 (Japan) 01",
-      "server": "47.74.49.154",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
+      "server": "156.231.116.252",
+      "server_port": 10646,
+      "password": "vn6ur865fuguzrhm",
+      "tls": {
+        "enabled": true,
+        "server_name": "156.231.116.252",
+        "insecure": false
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "bstvav34c52yyiry"
+      }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇯🇵 日本 (Japan) 02",
-      "server": "8.216.8.135",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
+      "server": "34.97.192.182",
+      "server_port": 9443,
+      "uuid": "a3fd9d65-b722-46e6-9146-86403da6a7f8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "uGtkgyv02HtXiaSs3DQAbppV7Q_aBD_CyDewvp91eVU",
+          "short_id": "eea305656a0567d4"
+        }
+      }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇯🇵 日本 (Japan) 03",
-      "server": "8.209.199.75",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
+      "server": "188.114.99.137",
+      "server_port": 443,
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp3.yohototo.top",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/tyxyws",
+        "headers": {
+          "Host": "jp3.yohototo.top"
+        }
+      }
     },
     {
       "type": "selector",
