@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 01",
-      "server": "178.93.212.63",
+      "server": "178.93.212.117",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "vless",
       "tag": "🇨🇦 加拿大 (Canada) 02",
-      "server": "178.93.212.25",
+      "server": "178.93.212.196",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -33,32 +33,35 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇨🇦 加拿大 (Canada) 03",
-      "server": "aws21-d83b.ir-learn.com",
-      "server_port": 443,
-      "uuid": "f08dd7d5-13d4-4bfa-9796-248feb4d1796",
+      "server": "178.93.212.62",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "aws21-d83b.ir-learn.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2"
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
       "type": "vmess",
       "tag": "🇨🇦 加拿大 (Canada) 04",
-      "server": "178.93.212.24",
+      "server": "178.93.212.188",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇦 加拿大 (Canada) 05",
+      "server": "178.93.212.105",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -69,6 +72,121 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇨🇦 加拿大 (Canada) 06",
+      "server": "178.93.212.61",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇦 加拿大 (Canada) 07",
+      "server": "178.93.212.170",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇦 加拿大 (Canada) 08",
+      "server": "178.93.212.177",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇦 加拿大 (Canada) 09",
+      "server": "178.93.212.125",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇦 加拿大 (Canada) 10",
+      "server": "178.93.212.161",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇦 加拿大 (Canada) 11",
+      "server": "178.93.212.150",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇦 加拿大 (Canada) 12",
+      "server": "178.93.212.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇦 加拿大 (Canada) 13",
+      "server": "148.113.196.75",
+      "server_port": 8443,
+      "uuid": "08f96221-9b7b-4e6f-8ffe-aee8b9c9b504",
+      "tls": {
+        "enabled": true,
+        "server_name": "ov-canada1.09vpn.com",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless/"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -76,7 +194,16 @@
         "🇨🇦 加拿大 (Canada) 01",
         "🇨🇦 加拿大 (Canada) 02",
         "🇨🇦 加拿大 (Canada) 03",
-        "🇨🇦 加拿大 (Canada) 04"
+        "🇨🇦 加拿大 (Canada) 04",
+        "🇨🇦 加拿大 (Canada) 05",
+        "🇨🇦 加拿大 (Canada) 06",
+        "🇨🇦 加拿大 (Canada) 07",
+        "🇨🇦 加拿大 (Canada) 08",
+        "🇨🇦 加拿大 (Canada) 09",
+        "🇨🇦 加拿大 (Canada) 10",
+        "🇨🇦 加拿大 (Canada) 11",
+        "🇨🇦 加拿大 (Canada) 12",
+        "🇨🇦 加拿大 (Canada) 13"
       ]
     },
     {
@@ -86,7 +213,16 @@
         "🇨🇦 加拿大 (Canada) 01",
         "🇨🇦 加拿大 (Canada) 02",
         "🇨🇦 加拿大 (Canada) 03",
-        "🇨🇦 加拿大 (Canada) 04"
+        "🇨🇦 加拿大 (Canada) 04",
+        "🇨🇦 加拿大 (Canada) 05",
+        "🇨🇦 加拿大 (Canada) 06",
+        "🇨🇦 加拿大 (Canada) 07",
+        "🇨🇦 加拿大 (Canada) 08",
+        "🇨🇦 加拿大 (Canada) 09",
+        "🇨🇦 加拿大 (Canada) 10",
+        "🇨🇦 加拿大 (Canada) 11",
+        "🇨🇦 加拿大 (Canada) 12",
+        "🇨🇦 加拿大 (Canada) 13"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

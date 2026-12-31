@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇭 菲律宾 (Philippines) 01
-  server: 217.119.143.20
+  server: 217.119.143.11
   port: 19999
   udp: true
   type: ss

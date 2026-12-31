@@ -6,8 +6,8 @@
     {
       "type": "vmess",
       "tag": "🇧🇷 巴西 (Brazil) 01",
-      "server": "151.244.213.51",
-      "server_port": 11371,
+      "server": "151.244.213.26",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -19,7 +19,7 @@
     {
       "type": "vless",
       "tag": "🇧🇷 巴西 (Brazil) 02",
-      "server": "151.245.115.7",
+      "server": "151.244.213.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -38,12 +38,40 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇧🇷 巴西 (Brazil) 03",
+      "server": "151.244.213.62",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇷 巴西 (Brazil) 04",
+      "server": "151.244.213.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇧🇷 巴西 (Brazil) 01",
-        "🇧🇷 巴西 (Brazil) 02"
+        "🇧🇷 巴西 (Brazil) 02",
+        "🇧🇷 巴西 (Brazil) 03",
+        "🇧🇷 巴西 (Brazil) 04"
       ]
     },
     {
@@ -51,7 +79,9 @@
       "tag": "auto",
       "outbounds": [
         "🇧🇷 巴西 (Brazil) 01",
-        "🇧🇷 巴西 (Brazil) 02"
+        "🇧🇷 巴西 (Brazil) 02",
+        "🇧🇷 巴西 (Brazil) 03",
+        "🇧🇷 巴西 (Brazil) 04"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

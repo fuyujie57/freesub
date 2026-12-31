@@ -16,41 +16,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇺🇦 乌克兰 (Ukraine) 02
-  server: 178.93.231.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇺🇦 乌克兰 (Ukraine) 03
-  server: 217.12.210.29
-  port: 443
-  udp: true
-  type: vless
-  uuid: ea536de8-b654-44f4-b5f4-64f21d4c74a4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I
-    short-id: 7c6ddbd9d5a814ad
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇺🇦 乌克兰 (Ukraine) 04
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  type: trojan
-  password: e9f9014a-5c7e-4110-92bf-3823df3d1398
-  sni: www.biliimg.com
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -58,18 +24,12 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇺🇦 乌克兰 (Ukraine) 01
-  - 🇺🇦 乌克兰 (Ukraine) 02
-  - 🇺🇦 乌克兰 (Ukraine) 03
-  - 🇺🇦 乌克兰 (Ukraine) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇺🇦 乌克兰 (Ukraine) 01
-  - 🇺🇦 乌克兰 (Ukraine) 02
-  - 🇺🇦 乌克兰 (Ukraine) 03
-  - 🇺🇦 乌克兰 (Ukraine) 04
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
