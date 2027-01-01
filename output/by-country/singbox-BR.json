@@ -6,44 +6,15 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 01",
-      "server": "151.244.213.63",
+      "server": "103.88.232.55",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇧🇷 巴西 (Brazil) 02",
-      "server": "151.244.213.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇷 巴西 (Brazil) 03",
-      "server": "151.243.137.69",
-      "server_port": 443,
-      "uuid": "93cd0a98-d0f4-4d4b-87af-e026bdf3d131",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI",
-          "short_id": "6e2db02bd362b772"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇷 巴西 (Brazil) 04",
-      "server": "151.244.213.16",
+      "server": "151.244.213.34",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -62,14 +33,26 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇧🇷 巴西 (Brazil) 03",
+      "server": "151.244.213.51",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇧🇷 巴西 (Brazil) 01",
         "🇧🇷 巴西 (Brazil) 02",
-        "🇧🇷 巴西 (Brazil) 03",
-        "🇧🇷 巴西 (Brazil) 04"
+        "🇧🇷 巴西 (Brazil) 03"
       ]
     },
     {
@@ -78,8 +61,7 @@
       "outbounds": [
         "🇧🇷 巴西 (Brazil) 01",
         "🇧🇷 巴西 (Brazil) 02",
-        "🇧🇷 巴西 (Brazil) 03",
-        "🇧🇷 巴西 (Brazil) 04"
+        "🇧🇷 巴西 (Brazil) 03"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

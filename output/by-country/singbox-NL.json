@@ -6,15 +6,15 @@
     {
       "type": "shadowsocks",
       "tag": "🇳🇱 荷兰 (Netherlands) 01",
-      "server": "95.155.131.27",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "82.38.31.194",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
       "type": "shadowsocks",
       "tag": "🇳🇱 荷兰 (Netherlands) 02",
-      "server": "82.38.31.182",
+      "server": "82.38.31.181",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
@@ -22,23 +22,36 @@
     {
       "type": "shadowsocks",
       "tag": "🇳🇱 荷兰 (Netherlands) 03",
-      "server": "82.38.31.220",
-      "server_port": 8080,
+      "server": "108.181.124.226",
+      "server_port": 443,
       "method": "chacha20-ietf-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+      "password": "6daLqV3AjUb3"
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇳🇱 荷兰 (Netherlands) 04",
-      "server": "82.38.31.204",
-      "server_port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+      "server": "95.155.131.61",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
     },
     {
       "type": "vless",
       "tag": "🇳🇱 荷兰 (Netherlands) 05",
-      "server": "217.217.212.25",
+      "server": "95.155.131.88",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -59,68 +72,76 @@
     {
       "type": "vless",
       "tag": "🇳🇱 荷兰 (Netherlands) 06",
-      "server": "swi-mws.msemse.ru",
+      "server": "82.41.188.73",
       "server_port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "uuid": "9b3c2648-fc92-4f29-bfbd-c1e34bbfb744",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "swi-mws.msemse.ru",
+        "server_name": "bd5ba9t.nl7.fenwould.pics",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw",
-          "short_id": "eb13cdb2a5bce514"
+          "public_key": "1MaVTrmBYQN8aejEdIL-bbvzId9MVtk6elBuC0pU7Cc",
+          "short_id": "8ba45f443b3b7fb9"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇳🇱 荷兰 (Netherlands) 07",
-      "server": "72.56.38.83",
+      "server": "84.75.64.78",
       "server_port": 443,
-      "uuid": "Fluffy_VPN-zKZUa4Ie",
+      "uuid": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "absolute-disaster.org",
+        "server_name": "3635cct.nl20.h1clayd.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "ZzIetLcQtENjIXQ9XZqFo8p3J81p8Emj0wi51Uy07n8",
-          "short_id": ""
+          "public_key": "3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c",
+          "short_id": "ba451acdec853fb8"
         }
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇳🇱 荷兰 (Netherlands) 08",
-      "server": "84.75.64.190",
-      "server_port": 443,
-      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "server": "leviko-nl1333.shopingggg.ir",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇳🇱 荷兰 (Netherlands) 09",
+      "server": "147.45.149.88",
+      "server_port": 8443,
+      "password": "NL2026hy",
       "tls": {
         "enabled": true,
-        "server_name": "717252g.nl8.h1clayd.click",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU",
-          "short_id": "d3bd772514c87d28"
-        }
+        "server_name": "nl.nobelchat.ru",
+        "insecure": false
       },
-      "transport": {
-        "type": "grpc",
-        "service_name": "204adda7e3da"
+      "obfs": {
+        "type": "salamander",
+        "password": "SalamanderNL2026"
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇳🇱 荷兰 (Netherlands) 10",
+      "server": "82.38.31.213",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
       "type": "selector",
@@ -134,7 +155,9 @@
         "🇳🇱 荷兰 (Netherlands) 05",
         "🇳🇱 荷兰 (Netherlands) 06",
         "🇳🇱 荷兰 (Netherlands) 07",
-        "🇳🇱 荷兰 (Netherlands) 08"
+        "🇳🇱 荷兰 (Netherlands) 08",
+        "🇳🇱 荷兰 (Netherlands) 09",
+        "🇳🇱 荷兰 (Netherlands) 10"
       ]
     },
     {
@@ -148,7 +171,9 @@
         "🇳🇱 荷兰 (Netherlands) 05",
         "🇳🇱 荷兰 (Netherlands) 06",
         "🇳🇱 荷兰 (Netherlands) 07",
-        "🇳🇱 荷兰 (Netherlands) 08"
+        "🇳🇱 荷兰 (Netherlands) 08",
+        "🇳🇱 荷兰 (Netherlands) 09",
+        "🇳🇱 荷兰 (Netherlands) 10"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

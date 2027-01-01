@@ -6,47 +6,15 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 01",
-      "server": "82.153.233.45",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 02",
-      "server": "82.153.233.81",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 03",
-      "server": "82.153.233.72",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 04",
-      "server": "82.153.233.63",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 05",
-      "server": "178.83.209.54",
+      "server": "79.127.184.72",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 06",
-      "server": "178.83.209.79",
+      "tag": "🇨🇭 瑞士 (Switzerland) 02",
+      "server": "82.153.233.25",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -55,7 +23,67 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇭 瑞士 (Switzerland) 03",
+      "server": "178.94.213.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇭 瑞士 (Switzerland) 04",
+      "server": "178.94.213.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇭 瑞士 (Switzerland) 05",
+      "server": "82.153.233.42",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇭 瑞士 (Switzerland) 06",
+      "server": "178.83.209.52",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -67,20 +95,7 @@
     {
       "type": "vmess",
       "tag": "🇨🇭 瑞士 (Switzerland) 07",
-      "server": "178.83.209.60",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇭 瑞士 (Switzerland) 08",
-      "server": "178.83.209.141",
+      "server": "178.83.209.51",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -92,35 +107,25 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 09",
-      "server": "185.186.76.37",
+      "tag": "🇨🇭 瑞士 (Switzerland) 08",
+      "server": "104.18.2.92",
       "server_port": 443,
-      "uuid": "ef52d135-09a8-4a4d-990b-c63a1df4dda1",
-      "flow": "xtls-rprx-vision",
+      "uuid": "538193f3-8f09-483f-9a0c-4ee2b2af9d0e",
       "tls": {
         "enabled": true,
-        "server_name": "www.googletagmanager.com",
+        "server_name": "abibas.nl.eu.org",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "8-DLo66aDgcliFsdGULhe5QYOJf0cG6WpHvRF8i_h2E",
-          "short_id": "fcea5dee"
         }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇨🇭 瑞士 (Switzerland) 10",
-      "server": "140.238.213.114",
-      "server_port": 50160,
-      "password": "84a506ca5aca505696a454d828420b3f",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.bing.com",
-        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/l33tLhx0SFASG4l9FERJ1g",
+        "headers": {
+          "Host": "abibas.nl.eu.org"
+        }
       }
     },
     {
@@ -135,9 +140,7 @@
         "🇨🇭 瑞士 (Switzerland) 05",
         "🇨🇭 瑞士 (Switzerland) 06",
         "🇨🇭 瑞士 (Switzerland) 07",
-        "🇨🇭 瑞士 (Switzerland) 08",
-        "🇨🇭 瑞士 (Switzerland) 09",
-        "🇨🇭 瑞士 (Switzerland) 10"
+        "🇨🇭 瑞士 (Switzerland) 08"
       ]
     },
     {
@@ -151,9 +154,7 @@
         "🇨🇭 瑞士 (Switzerland) 05",
         "🇨🇭 瑞士 (Switzerland) 06",
         "🇨🇭 瑞士 (Switzerland) 07",
-        "🇨🇭 瑞士 (Switzerland) 08",
-        "🇨🇭 瑞士 (Switzerland) 09",
-        "🇨🇭 瑞士 (Switzerland) 10"
+        "🇨🇭 瑞士 (Switzerland) 08"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

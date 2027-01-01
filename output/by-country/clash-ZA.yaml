@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 南非 (South Africa) 01
-  server: 102.209.116.7
+  server: 217.217.207.18
   port: 19999
   udp: true
   type: ss
