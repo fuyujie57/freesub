@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇲 TM 01
-  server: 212.60.154.16
+  server: 212.60.154.7
   port: 52014
   udp: true
   type: vless

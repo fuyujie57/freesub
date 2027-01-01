@@ -5,16 +5,29 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01
-  server: 18.238.217.32
-  port: 80
+  server: 82.110.49.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇭 泰国 (Thailand) 02
+  server: 103.27.202.82
+  port: 443
   udp: true
   type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
+  uuid: b44f9be6-c8e0-4cc9-8d5e-b63976d16e22
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw
+    short-id: 4cb9141a44121f49
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -22,12 +35,14 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇹🇭 泰国 (Thailand) 01
+  - 🇹🇭 泰国 (Thailand) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇭 泰国 (Thailand) 01
+  - 🇹🇭 泰国 (Thailand) 02
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

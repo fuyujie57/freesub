@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇬 尼日利亚 (Nigeria) 01
-  server: 31.57.98.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇳🇬 尼日利亚 (Nigeria) 02
   server: 31.57.98.18
   port: 19999
   udp: true
@@ -31,14 +18,12 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇳🇬 尼日利亚 (Nigeria) 01
-  - 🇳🇬 尼日利亚 (Nigeria) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇳🇬 尼日利亚 (Nigeria) 01
-  - 🇳🇬 尼日利亚 (Nigeria) 02
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

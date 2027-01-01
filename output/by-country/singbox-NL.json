@@ -6,52 +6,39 @@
     {
       "type": "shadowsocks",
       "tag": "🇳🇱 荷兰 (Netherlands) 01",
-      "server": "82.38.31.194",
-      "server_port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+      "server": "217.217.212.54",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
       "tag": "🇳🇱 荷兰 (Netherlands) 02",
-      "server": "82.38.31.181",
+      "server": "188.221.171.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇳🇱 荷兰 (Netherlands) 03",
+      "server": "82.38.31.213",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇳🇱 荷兰 (Netherlands) 03",
-      "server": "108.181.124.226",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "6daLqV3AjUb3"
-    },
-    {
-      "type": "vless",
       "tag": "🇳🇱 荷兰 (Netherlands) 04",
-      "server": "95.155.131.61",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
+      "server": "leviko-nl1768.shopingggg.ir",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
       "type": "vless",
       "tag": "🇳🇱 荷兰 (Netherlands) 05",
-      "server": "95.155.131.88",
+      "server": "95.155.131.124",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -72,76 +59,120 @@
     {
       "type": "vless",
       "tag": "🇳🇱 荷兰 (Netherlands) 06",
-      "server": "82.41.188.73",
-      "server_port": 443,
-      "uuid": "9b3c2648-fc92-4f29-bfbd-c1e34bbfb744",
+      "server": "95.155.131.151",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "bd5ba9t.nl7.fenwould.pics",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "1MaVTrmBYQN8aejEdIL-bbvzId9MVtk6elBuC0pU7Cc",
-          "short_id": "8ba45f443b3b7fb9"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇳🇱 荷兰 (Netherlands) 07",
-      "server": "84.75.64.78",
-      "server_port": 443,
-      "uuid": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
+      "server": "95.155.131.69",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱 荷兰 (Netherlands) 08",
+      "server": "95.155.131.34",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "3635cct.nl20.h1clayd.shop",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c",
-          "short_id": "ba451acdec853fb8"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇳🇱 荷兰 (Netherlands) 08",
-      "server": "leviko-nl1333.shopingggg.ir",
-      "server_port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ"
-    },
-    {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇳🇱 荷兰 (Netherlands) 09",
-      "server": "147.45.149.88",
-      "server_port": 8443,
-      "password": "NL2026hy",
+      "server": "217.217.212.43",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "nl.nobelchat.ru",
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇳🇱 荷兰 (Netherlands) 10",
+      "server": "147.90.31.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
         "insecure": false
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "SalamanderNL2026"
       }
     },
     {
       "type": "shadowsocks",
-      "tag": "🇳🇱 荷兰 (Netherlands) 10",
-      "server": "82.38.31.213",
+      "tag": "🇳🇱 荷兰 (Netherlands) 11",
+      "server": "leviko-nl7768.shopingggg.ir",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱 荷兰 (Netherlands) 12",
+      "server": "45.141.119.149",
+      "server_port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "swi-mws.msemse.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw",
+          "short_id": "eb13cdb2a5bce514"
+        }
+      }
     },
     {
       "type": "selector",
@@ -157,7 +188,9 @@
         "🇳🇱 荷兰 (Netherlands) 07",
         "🇳🇱 荷兰 (Netherlands) 08",
         "🇳🇱 荷兰 (Netherlands) 09",
-        "🇳🇱 荷兰 (Netherlands) 10"
+        "🇳🇱 荷兰 (Netherlands) 10",
+        "🇳🇱 荷兰 (Netherlands) 11",
+        "🇳🇱 荷兰 (Netherlands) 12"
       ]
     },
     {
@@ -173,7 +206,9 @@
         "🇳🇱 荷兰 (Netherlands) 07",
         "🇳🇱 荷兰 (Netherlands) 08",
         "🇳🇱 荷兰 (Netherlands) 09",
-        "🇳🇱 荷兰 (Netherlands) 10"
+        "🇳🇱 荷兰 (Netherlands) 10",
+        "🇳🇱 荷兰 (Netherlands) 11",
+        "🇳🇱 荷兰 (Netherlands) 12"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,21 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 01",
-      "server": "78.105.114.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 02",
+      "tag": "🇨🇴 哥伦比亚 (Colombia) 01",
       "server": "78.105.114.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -42,16 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇴 哥伦比亚 (Colombia) 01",
-        "🇨🇴 哥伦比亚 (Colombia) 02"
+        "🇨🇴 哥伦比亚 (Colombia) 01"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇴 哥伦比亚 (Colombia) 01",
-        "🇨🇴 哥伦比亚 (Colombia) 02"
+        "🇨🇴 哥伦比亚 (Colombia) 01"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
