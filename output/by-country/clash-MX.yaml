@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 墨西哥 (Mexico) 01
-  server: 151.242.20.7
+  server: 151.242.20.25
   port: 52014
   udp: true
   type: vless

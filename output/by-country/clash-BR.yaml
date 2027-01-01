@@ -5,33 +5,34 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 巴西 (Brazil) 01
-  server: 151.244.213.52
-  port: 52014
+  server: 151.244.213.63
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇷 巴西 (Brazil) 02
-  server: 151.244.213.16
-  port: 52014
+  server: 151.244.213.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 (Brazil) 03
+  server: 151.243.137.69
+  port: 443
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇧🇷 巴西 (Brazil) 03
-  server: 151.244.213.43
+    public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
+    short-id: 6e2db02bd362b772
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇧🇷 巴西 (Brazil) 04
+  server: 151.244.213.16
   port: 52014
   udp: true
   type: vless
@@ -52,6 +53,7 @@ proxy-groups:
   - 🇧🇷 巴西 (Brazil) 01
   - 🇧🇷 巴西 (Brazil) 02
   - 🇧🇷 巴西 (Brazil) 03
+  - 🇧🇷 巴西 (Brazil) 04
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,6 +62,7 @@ proxy-groups:
   - 🇧🇷 巴西 (Brazil) 01
   - 🇧🇷 巴西 (Brazil) 02
   - 🇧🇷 巴西 (Brazil) 03
+  - 🇧🇷 巴西 (Brazil) 04
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

@@ -5,39 +5,30 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01
-  server: 95.216.27.15
-  port: 8444
-  udp: true
-  type: hysteria2
-  password: capadm258b1ab7:8RdoQaU08L9NVHgURjbzIxER
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: DWDmNNRqwYLowEfP
-- name: 🇫🇮 芬兰 (Finland) 02
-  server: 66.151.34.234
-  port: 443
+  server: 107.149.35.16
+  port: 52014
   udp: true
   type: vless
-  uuid: c5499b59-f1f5-4245-83b7-dcc057ca4971
-  tls: true
-  reality-opts:
-    public-key: 4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY
-    short-id: '92'
-  servername: 5post-gate.x5.ru
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 03
-  server: 5.101.51.142
-  port: 446
-  udp: true
-  type: vless
-  uuid: cfdece4b-8f92-42ef-a9ff-ccc48dc92125
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: NQ__VnmQm-_2ax7umAngaDDV1ibVg6fY2c5GIVQKxnE
-  servername: fi.noctuservice.work
-  client-fingerprint: edge
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 02
+  server: bulba.xatabvpn.cc
+  port: 9897
+  udp: true
+  type: vless
+  uuid: ce14d2ec-fc18-4a8e-a541-c28e6a16a73d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: PnTYqmpiUAnCuM96AtjxJEV2Hd1vPpy7ty9VMQFvnX4
+  servername: bulba.xatabvpn.cc
+  client-fingerprint: qq
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,7 +37,6 @@ proxy-groups:
   - DIRECT
   - 🇫🇮 芬兰 (Finland) 01
   - 🇫🇮 芬兰 (Finland) 02
-  - 🇫🇮 芬兰 (Finland) 03
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,7 +44,6 @@ proxy-groups:
   proxies:
   - 🇫🇮 芬兰 (Finland) 01
   - 🇫🇮 芬兰 (Finland) 02
-  - 🇫🇮 芬兰 (Finland) 03
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
