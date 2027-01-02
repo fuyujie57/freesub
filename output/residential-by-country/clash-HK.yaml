@@ -5,26 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽)
-  server: b0022937-tmm5c0-tvb36r-1qwom.hk3.hyhuawei.com
+  server: 39c48c32-tlsio0-trdynx-1rk9y.hk3.hyhuawei.com
   port: 443
   udp: true
   type: hysteria2
-  password: 8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9
-  sni: b0022937-tmm5c0-tvb36r-1qwom.hk3.hyhuawei.com
-  skip-cert-verify: true
+  password: 88f6e3c4-1d01-11ef-812c-f23c91cfbbc9
+  sni: 39c48c32-tlsio0-trdynx-1rk9y.hk3.hyhuawei.com
+  skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽)
-  server: 103.225.22.54
-  port: 56780
+  server: 9e5f5c4b-tomdc0-tpolhi-1rgxu.hk2.hyhuawei.com
+  port: 443
   udp: true
-  type: vmess
-  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
-    headers:
-      Host: www.bing.com
+  type: vless
+  uuid: ea93064c-176c-11f0-885d-f23c91cfbbc9
+  tls: true
+  reality-opts:
+    public-key: c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo
+  servername: download.windowsupdate.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

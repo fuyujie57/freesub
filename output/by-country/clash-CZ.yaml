@@ -5,25 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01
-  server: 91.146.124.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇿 捷克 (Czech) 02
   server: 153.76.190.31
   port: 2083
   udp: true
   type: vless
-  uuid: 351a6c8f-82cd-4f0e-a91b-d94a03878d3e
+  uuid: d65fb384-5029-4edf-bdc7-0f5960600e3d
   tls: true
   servername: speedtestmark.com
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /vless-ws
@@ -34,14 +24,12 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇨🇿 捷克 (Czech) 01
-  - 🇨🇿 捷克 (Czech) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 捷克 (Czech) 01
-  - 🇨🇿 捷克 (Czech) 02
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve

@@ -4,26 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇮🇪 爱尔兰 (Ireland) 01",
-      "server": "3.10.88.113",
-      "server_port": 443,
-      "uuid": "dc928b4f-eb57-4323-922f-431402cfb5b6",
+      "server": "151.245.149.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "aws22-55f9.ir-learn.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=kpstb9kellqitkw6ozatix4tljfm503fbha83r6ei3jcc7me00zz1p285s2kphdj"
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
