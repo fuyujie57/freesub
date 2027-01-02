@@ -4,12 +4,24 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 01",
-      "server": "217.30.10.44",
-      "server_port": 9076,
-      "method": "aes-256-cfb",
-      "password": "S2zDyyPcmZN2h8EC"
+      "server": "82.41.188.67",
+      "server_port": 443,
+      "uuid": "97095dcd-28c1-40c6-be6f-aa1679119586",
+      "tls": {
+        "enabled": true,
+        "server_name": "9adc8ft.pl14.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc",
+          "short_id": "a617e095283c19d1"
+        }
+      }
     },
     {
       "type": "selector",

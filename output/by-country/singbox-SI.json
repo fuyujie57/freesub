@@ -1,0 +1,65 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "🇸🇮 斯洛文尼亚 (Slovenia) 01",
+      "server": "208.67.106.6",
+      "server_port": 443,
+      "uuid": "ae8ab809-c822-46d7-83a3-e79d7e6ce42e",
+      "tls": {
+        "enabled": true,
+        "server_name": "media04a2e246.fyralix.ir",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇮 斯洛文尼亚 (Slovenia) 02",
+      "server": "163.123.143.13",
+      "server_port": 443,
+      "uuid": "dfe49a89-1d79-4261-8d2b-0a0a0f226f5c",
+      "tls": {
+        "enabled": true,
+        "server_name": "media2d0d06a9.luivert.ir",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇸🇮 斯洛文尼亚 (Slovenia) 01",
+        "🇸🇮 斯洛文尼亚 (Slovenia) 02"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇸🇮 斯洛文尼亚 (Slovenia) 01",
+        "🇸🇮 斯洛文尼亚 (Slovenia) 02"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

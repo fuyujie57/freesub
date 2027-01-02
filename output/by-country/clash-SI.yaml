@@ -1,0 +1,56 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇸🇮 斯洛文尼亚 (Slovenia) 01
+  server: 208.67.106.6
+  port: 443
+  udp: true
+  type: vless
+  uuid: ae8ab809-c822-46d7-83a3-e79d7e6ce42e
+  tls: true
+  servername: media04a2e246.fyralix.ir
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇸🇮 斯洛文尼亚 (Slovenia) 02
+  server: 163.123.143.13
+  port: 443
+  udp: true
+  type: vless
+  uuid: dfe49a89-1d79-4261-8d2b-0a0a0f226f5c
+  tls: true
+  servername: media2d0d06a9.luivert.ir
+  skip-cert-verify: false
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - DIRECT
+  - 🇸🇮 斯洛文尼亚 (Slovenia) 01
+  - 🇸🇮 斯洛文尼亚 (Slovenia) 02
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇸🇮 斯洛文尼亚 (Slovenia) 01
+  - 🇸🇮 斯洛文尼亚 (Slovenia) 02
+rules:
+- DOMAIN-SUFFIX,local,DIRECT
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+- IP-CIDR,169.254.0.0/16,DIRECT,no-resolve
+- IP-CIDR6,::1/128,DIRECT,no-resolve
+- IP-CIDR6,fc00::/7,DIRECT,no-resolve
+- IP-CIDR6,fe80::/10,DIRECT,no-resolve
+- GEOIP,LAN,DIRECT,no-resolve
+- GEOSITE,cn,DIRECT
+- GEOIP,CN,DIRECT,no-resolve
+- MATCH,PROXIES

@@ -5,29 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01
-  server: 5.42.106.78
-  port: 10443
+  server: 130.49.189.158
+  port: 43558
   udp: true
-  type: vless
-  uuid: 8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd
-  flow: xtls-rprx-vision
-  tls: true
-  servername: mart.de-popular-cars.bar
-  skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 (Russia) 02
-  server: cdn.dobrotogether.fun
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: cdn.dobrotogether.fun
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: PCyKkjmzYMFpBAi+2jh7tV1KXpYvHEr2eKkPQwJLWmU=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -35,14 +18,12 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇷🇺 俄罗斯 (Russia) 01
-  - 🇷🇺 俄罗斯 (Russia) 02
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01
-  - 🇷🇺 俄罗斯 (Russia) 02
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
